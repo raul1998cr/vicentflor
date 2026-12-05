@@ -719,6 +719,136 @@
           }
         ]
       }
+    ],
+    "topics": [
+      {
+        "id": "llengua-identitat",
+        "label": "Llengua i identitat",
+        "keywords": [
+          "\\bllengu",
+          "\\b(el|del|al|pel|en|contra el) valencià\\b",
+          "catalanis",
+          "anticatal",
+          "identitat",
+          "blaver",
+          "lingüístic",
+          "ninyoles",
+          "en castellà"
+        ]
+      },
+      {
+        "id": "politica-valenciana",
+        "label": "Política valenciana",
+        "keywords": [
+          "\\bpp\\b",
+          "\\bvox\\b",
+          "mazón",
+          "compromís",
+          "\\bconsell\\b",
+          "generalitat",
+          "mompó",
+          "diputació",
+          "alcaldessa",
+          "ajuntament",
+          "eleccions",
+          "abascal",
+          "feijóo",
+          "presidenta",
+          "dreta (bruta )?valenciana",
+          "\\bvota",
+          "societat civil valenciana"
+        ]
+      },
+      {
+        "id": "extrema-dreta-democracia",
+        "label": "Extrema dreta i democràcia",
+        "keywords": [
+          "extrema dreta",
+          "ultradret",
+          "\\bultres\\b",
+          "feixis",
+          "populis",
+          "democràci",
+          "autoritari",
+          "\\bodi\\b",
+          "intolerància",
+          "trump",
+          "putin",
+          "vladímir",
+          "corrupció",
+          "they are here",
+          "difamació",
+          "justícia"
+        ]
+      },
+      {
+        "id": "cultura-museus",
+        "label": "Cultura i museus",
+        "keywords": [
+          "cultur",
+          "muvim",
+          "museu",
+          "\\betno\\b"
+        ]
+      },
+      {
+        "id": "llibres-lectura",
+        "label": "Llibres i lectura",
+        "keywords": [
+          "llibre",
+          "lectur",
+          "llegir",
+          "literatur",
+          "narrativ",
+          "novel",
+          "escriptor",
+          "ressenya",
+          "assaig",
+          "\\beditor"
+        ]
+      },
+      {
+        "id": "societat-desigualtat",
+        "label": "Societat i desigualtat",
+        "keywords": [
+          "pobresa",
+          "\\bpobres\\b",
+          "desigualtat",
+          "\\bjoves\\b",
+          "xiquet",
+          "sense sostre",
+          "sense llar",
+          "\\bsalut\\b",
+          "\\bdones\\b",
+          "migrant",
+          "benestar",
+          "habitatge",
+          "emancipació",
+          "educatiu",
+          "secularització",
+          "despoblament",
+          "\\brenda\\b",
+          "exclusió social",
+          "\\bmort\\b"
+        ]
+      },
+      {
+        "id": "espanya-memoria",
+        "label": "Espanya i memòria històrica",
+        "keywords": [
+          "espany",
+          "\\bmadrid",
+          "franquis",
+          "\\bfranco\\b",
+          "inquisició",
+          "memòria",
+          "país basc",
+          "transició",
+          "centralisme",
+          "eta-pm",
+          "contradiccions"
+        ]
+      }
     ]
   },
   "en_parlen": {

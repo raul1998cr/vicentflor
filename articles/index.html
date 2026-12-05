@@ -57,15 +57,24 @@
   <p class="text-xl text-neutral-600 max-w-3xl mx-auto">Articles d&#x27;opinió, anàlisi i ressenyes literàries en els mitjans on escriu Vicent Flor</p>
 </div>
     <nav class="flex flex-wrap justify-center gap-3 mb-16" aria-label="Subseccions"><a href="#la-veu" class="px-5 py-2 rounded-full bg-white border border-neutral-200 text-neutral-700 font-medium hover:border-orange-500 hover:text-orange-600 transition-colors">Diari La Veu</a><a href="#eldiario" class="px-5 py-2 rounded-full bg-white border border-neutral-200 text-neutral-700 font-medium hover:border-orange-500 hover:text-orange-600 transition-colors">elDiario.es</a><a href="#la-veu-dels-llibres" class="px-5 py-2 rounded-full bg-white border border-neutral-200 text-neutral-700 font-medium hover:border-orange-500 hover:text-orange-600 transition-colors">La Veu dels Llibres</a></nav>
+    <div class="article-filters" id="filtres" data-reveal>
+  <label class="search-box">
+    <svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+    <input type="search" id="article-search" placeholder="Cerca: MuVIM, pobresa, Vox…" autocomplete="off" aria-label="Cerca als articles">
+  </label>
+  <div class="filter-chips" role="group" aria-label="Filtra per tema"><button type="button" class="filter-chip is-active" data-filter="">Tots <span>66</span></button><button type="button" class="filter-chip" data-filter="llengua-identitat">Llengua i identitat <span>9</span></button><button type="button" class="filter-chip" data-filter="politica-valenciana">Política valenciana <span>14</span></button><button type="button" class="filter-chip" data-filter="extrema-dreta-democracia">Extrema dreta i democràcia <span>17</span></button><button type="button" class="filter-chip" data-filter="cultura-museus">Cultura i museus <span>11</span></button><button type="button" class="filter-chip" data-filter="llibres-lectura">Llibres i lectura <span>15</span></button><button type="button" class="filter-chip" data-filter="societat-desigualtat">Societat i desigualtat <span>19</span></button><button type="button" class="filter-chip" data-filter="espanya-memoria">Espanya i memòria històrica <span>14</span></button></div>
+  <p class="filter-status" id="filter-status" aria-live="polite"></p>
+  <p class="filter-empty" id="filter-empty" hidden>Cap article coincideix amb la cerca. Prova amb una altra paraula o tria «Tots».</p>
+</div>
     <div class="space-y-20">
-<section id="la-veu">
+<section id="la-veu" data-article-section>
   <div class="flex items-center gap-4 mb-8 border-b border-neutral-200 pb-4" data-reveal>
     <svg width="28" height="28" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"></path><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"></path><path d="m2.3 2.3 7.286 7.286"></path><circle cx="11" cy="11" r="2"></circle></svg>
     <h2 class="text-3xl font-bold text-neutral-900 tracking-tight uppercase">Diari La Veu</h2>
   </div>
   <p class="text-neutral-500 -mt-4 mb-8">Opinió (#dicelquepense)</p>
   <div class="flex flex-col gap-6">
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana extrema-dreta-democracia" data-search="als ultres, tambe se&#x27;ls combat votant als ultradretans, d&#x27;una banda, i als ultrarics, d&#x27;una altra, els irriten les dificultats per a dur endavant el seu programa de destruccio mediambiental i d&#x27;eliminacio de conquestes politiques i socials en les democracies liberals. a ells, que es creuen… diari la veu politica valenciana extrema dreta i democracia">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>25/11/2026</time></div>
@@ -75,9 +84,10 @@
       <a href="https://www.diarilaveu.cat/opinio/als-ultres-tambe-sels-combat-votant-659285/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Als ultres, també se’ls combat votant</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Als ultradretans, d’una banda, i als ultrarics, d’una altra, els irriten les dificultats per a dur endavant el seu programa de destrucció mediambiental i d’eliminació de conquestes polítiques i socials en les democràcies liberals. A ells, que es creuen…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia cultura-museus espanya-memoria" data-search="la momia de franco, i de la regio valenciana, encara l&#x27;espanya actual, agrade o no, esta condicionada pel pes del franquisme. quatre decades d&#x27;autoritarisme nacionalcatolic han deixat empremta en l&#x27;ambit economic, cultural i politic. no ho dic jo. entre altres, el socioleg salvador giner afirma que «la… diari la veu extrema dreta i democracia cultura i museus espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>11/11/2026</time></div>
@@ -87,9 +97,10 @@
       <a href="https://www.diarilaveu.cat/opinio/la-momia-de-franco-i-de-la-regio-valenciana-encara-657308/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La mòmia de Franco, i de la regió valenciana, encara</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">L’Espanya actual, agrade o no, està condicionada pel pes del franquisme. Quatre dècades d’autoritarisme nacionalcatòlic han deixat empremta en l’àmbit econòmic, cultural i polític. No ho dic jo. Entre altres, el sociòleg Salvador Giner afirmà que «la…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button><button type="button" class="topic-chip" data-topic="cultura-museus">#Cultura i museus</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana espanya-memoria" data-search="votar entre la ingenuitat i el cinisme em sorprengue sentir una persona que afirmava estar decebut amb compromis per tenir una politica massa espanyolista (ja m&#x27;enteneu) i reconeixer tot seguit que havia votat el psoe. cap on enfocava la seua bruixola? no penseu que es un tarambana. es una persona… diari la veu politica valenciana espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>28/10/2026</time></div>
@@ -99,9 +110,10 @@
       <a href="https://www.diarilaveu.cat/opinio/votar-entre-la-ingenuitat-i-el-cinisme-655207/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Votar entre la ingenuïtat i el cinisme</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Em sorprengué sentir una persona que afirmava estar decebut amb Compromís per tenir una política massa espanyolista (ja m’enteneu) i reconéixer tot seguit que havia votat el PSOE. Cap on enfocava la seua brúixola? No penseu que és un tarambana. És una persona…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana cultura-museus espanya-memoria" data-search="l&#x27;espanya que mes exclou molts votants i dirigents del pp i vox no entenen espanya com un estat integrador de la diversitat ideologica i cultural del territori que reclamen. contrariament, defensen que nomes ells conformen l&#x27;espanya vertadera i tota la resta pertanyen a formes de… diari la veu politica valenciana cultura i museus espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>14/10/2026</time></div>
@@ -111,9 +123,10 @@
       <a href="https://www.diarilaveu.cat/opinio/lespanya-que-mes-exclou-653222/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">L’Espanya que més exclou</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Molts votants i dirigents del PP i Vox no entenen Espanya com un estat integrador de la diversitat ideològica i cultural del territori que reclamen. Contràriament, defensen que només ells conformen l’Espanya vertadera i tota la resta pertanyen a formes de…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button><button type="button" class="topic-chip" data-topic="cultura-museus">#Cultura i museus</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llengua-identitat politica-valenciana llibres-lectura" data-search="una alcaldessa contra el valencia (i contra la tolerancia) imagineu que l&#x27;ajuntament de valencia prohibira l&#x27;us d&#x27;una placa de la ciutat per a acollir una fira del llibre en castella? es el que ha fet l&#x27;alcaldessa actual amb la placa del llibre, la fira del llibre en valencia. l&#x27;equip de maria jose catala ha… diari la veu llengua i identitat politica valenciana llibres i lectura">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>30/09/2026</time></div>
@@ -123,9 +136,10 @@
       <a href="https://www.diarilaveu.cat/opinio/una-alcaldessa-contra-el-valencia-i-contra-la-tolerancia-651398/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Una alcaldessa contra el valencià (i contra la tolerància)</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Imagineu que l’Ajuntament de València prohibira l’ús d’una plaça de la ciutat per a acollir una fira del llibre en castellà? És el que ha fet l’alcaldessa actual amb la Plaça del Llibre, la fira del llibre en valencià. L’equip de María José Catalá ha…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llengua-identitat">#Llengua i identitat</button><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura societat-desigualtat" data-search="llegir… per a entendre el mon tenim un problema educatiu molt greu, gravissim. en molts ambits, en matematiques, en ciencies i, particularment, en comprensio lectora, que es del que escriure. el darrer informe pisa ha posat xifres al que molts anem notant fa temps. he fet servir la… diari la veu llibres i lectura societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>16/09/2026</time></div>
@@ -135,9 +149,10 @@
       <a href="https://www.diarilaveu.cat/opinio/llegir-per-a-entendre-el-mon-649513/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Llegir… per a entendre el món</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Tenim un problema educatiu molt greu, gravíssim. En molts àmbits, en matemàtiques, en ciències i, particularment, en comprensió lectora, que és del que escriuré. El darrer informe Pisa ha posat xifres al que molts anem notant fa temps. He fet servir la…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana extrema-dreta-democracia societat-desigualtat espanya-memoria" data-search="l&#x27;odi tambe arriba a les valls insultar i agredir dues xiquetes de catorze anys nomes perque es besen? es el que van fer, al crit de ¡viva franco! i ¡viva vox! (quina casualitat!), una colla de joves, menors d&#x27;edat, encegats per l&#x27;odi i potser per la camaraderia de la testosterona, a… diari la veu politica valenciana extrema dreta i democracia societat i desigualtat espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>02/09/2026</time></div>
@@ -147,9 +162,10 @@
       <a href="https://www.diarilaveu.cat/opinio/lodi-tambe-arriba-a-les-valls-647663/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">L’odi també arriba a les valls</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Insultar i agredir dues xiquetes de catorze anys només perquè es besen? És el que van fer, al crit de ¡Viva Franco! i ¡Viva Vox! (quina casualitat!), una colla de joves, menors d’edat, encegats per l’odi i potser per la camaraderia de la testosterona, a…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat" data-search="l&#x27;amistat i la perdua la mort dels nostres colpeix. es una trompada brutal. tot i que en alguns casos vinga anunciada, i malgrat les creences en relats religiosos mes o menys compensatoris, la perdua dels qui estimem es devastadora. restem desorientats, corbats, a la intemperie.… diari la veu societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>22/07/2026</time></div>
@@ -159,9 +175,10 @@
       <a href="https://www.diarilaveu.cat/opinio/lamistat-i-la-perdua-643116/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">L’amistat i la pèrdua</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">La mort dels nostres colpeix. És una trompada brutal. Tot i que en alguns casos vinga anunciada, i malgrat les creences en relats religiosos més o menys compensatoris, la pèrdua dels qui estimem és devastadora. Restem desorientats, corbats, a la intempèrie.…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana cultura-museus" data-search="la voladura d&#x27;un museu de les idees el 2 de juliol el museu valencia de la il·lustracio i de la modernitat feu vint-i-cinc anys. l&#x27;efemeride es limita a un “concert extraordinari” del cor de la generalitat. no hi havia molt a celebrar. la historia del muvim, en el millor dels casos, es… diari la veu politica valenciana cultura i museus">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>08/07/2026</time></div>
@@ -171,9 +188,10 @@
       <a href="https://www.diarilaveu.cat/opinio/la-voladura-dun-museu-de-les-idees-641228/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La voladura d’un museu de les idees</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">El 2 de juliol el Museu Valencià de la Il·lustració i de la Modernitat feu vint-i-cinc anys. L’efemèride es limità a un “concert extraordinari” del Cor de la Generalitat. No hi havia molt a celebrar. La història del MuVIM, en el millor dels casos, és…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button><button type="button" class="topic-chip" data-topic="cultura-museus">#Cultura i museus</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llengua-identitat espanya-memoria" data-search="no som el pais basc…, ni tampoc murcia sovint sentim a dir que nosaltres, els valencians no som com catalunya o el pais basc. segons com, es cert. els valencians, de mitjana, son menys valencianistes que els catalans catalanistes i que els bascos basquistes. amb independencia del que li agradaria… diari la veu llengua i identitat espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>24/06/2026</time></div>
@@ -183,9 +201,10 @@
       <a href="https://www.diarilaveu.cat/opinio/no-som-el-pais-basc-ni-tampoc-murcia-639531/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">No som el País Basc…, ni tampoc Múrcia</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Sovint sentim a dir que nosaltres, els valencians no som com Catalunya o el País Basc. Segons com, és cert. Els valencians, de mitjana, són menys valencianistes que els catalans catalanistes i que els bascos basquistes. Amb independència del que li agradaria…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llengua-identitat">#Llengua i identitat</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana" data-search="el pp, noquejat per la mobilitzacio no se senten molts elogis d&#x27;allo que, en absencia d&#x27;un mot mes acurat, podem anomenar societat civil valenciana. tanmateix, tot i els intents de bandejar-la, de frenar-la, de silenciar-la, de tant en tant es mobilitza, amb resultats notables. fariem be de no… diari la veu politica valenciana">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>10/06/2026</time></div>
@@ -195,9 +214,10 @@
       <a href="https://www.diarilaveu.cat/opinio/el-pp-noquejat-per-la-mobilitzacio-637760/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">El PP, noquejat per la mobilització</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">No se senten molts elogis d’allò que, en absència d’un mot més acurat, podem anomenar societat civil valenciana. Tanmateix, tot i els intents de bandejar-la, de frenar-la, de silenciar-la, de tant en tant es mobilitza, amb resultats notables. Faríem bé de no…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat" data-search="xiquets desapareguts i violentats segons missing children europe, una federacio continental d&#x27;organitzacions no governamentals especifiques, a la unio europea es denuncien cada any al voltant de 250.000 xiquets desapareguts. es una dada esgarrifadora. si fa no fa, es com si tota la poblacio… diari la veu societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>27/05/2026</time></div>
@@ -207,9 +227,10 @@
       <a href="https://www.diarilaveu.cat/opinio/xiquets-desapareguts-i-violentats-636034/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Xiquets desapareguts i violentats</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Segons Missing Children Europe, una federació continental d’organitzacions no governamentals específiques, a la Unió Europea es denuncien cada any al voltant de 250.000 xiquets desapareguts. És una dada esgarrifadora. Si fa no fa, és com si tota la població…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia societat-desigualtat" data-search="professionals de la difamacio maria consuelo reyna assumi durant uns llargs vint-i-set anys la subdireccio i, despres de la mort de jose ombuena, la direccio de las provincias. durant molt de temps fou el diari valencia amb mes audiencia. i n&#x27;era molta! reyna es considerava periodista… diari la veu extrema dreta i democracia societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>13/05/2026</time></div>
@@ -219,9 +240,10 @@
       <a href="https://www.diarilaveu.cat/opinio/professionals-de-la-difamacio-634194/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Professionals de la difamació</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">María Consuelo Reyna assumí durant uns llargs vint-i-set anys la subdirecció i, després de la mort de José Ombuena, la direcció de Las Provincias. Durant molt de temps fou el diari valencià amb més audiència. I n’era molta! Reyna es considerava periodista…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura" data-search="dies de llibres a valencia i barcelona en arribar la primavera valencia i barcelona s&#x27;omplin de llibres. i de lectors. i d&#x27;escriptors tambe, per al ritual, de vegades cruel, de les signatures. les dues ciutats fan goig en aquesta epoca, per mes d&#x27;un motiu. barcelona s&#x27;inunda de casetes amb… diari la veu llibres i lectura">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>29/04/2026</time></div>
@@ -231,9 +253,10 @@
       <a href="https://www.diarilaveu.cat/opinio/dies-de-llibres-a-valencia-i-barcelona-632809/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Dies de llibres a València i Barcelona</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">En arribar la primavera València i Barcelona s’omplin de llibres. I de lectors. I d’escriptors també, per al ritual, de vegades cruel, de les signatures. Les dues ciutats fan goig en aquesta època, per més d’un motiu. Barcelona s’inunda de casetes amb…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana extrema-dreta-democracia" data-search="la dreta bruta valenciana la dreta radical o extrema dreta no creu en la democracia ni en els drets humans. ni en la igualtat entre les persones. accepta jugar dins dels sistemes democratics i liberals com a estrategia per a erosionar-los. pero no son ni una cosa, ni l&#x27;altra, ni… diari la veu politica valenciana extrema dreta i democracia">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>15/04/2026</time></div>
@@ -243,9 +266,10 @@
       <a href="https://www.diarilaveu.cat/opinio/la-dreta-bruta-valenciana-631374/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La dreta bruta valenciana</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">La dreta radical o extrema dreta no creu en la democràcia ni en els drets humans. Ni en la igualtat entre les persones. Accepta jugar dins dels sistemes democràtics i liberals com a estratègia per a erosionar-los. Però no són ni una cosa, ni l’altra, ni…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llengua-identitat politica-valenciana" data-search="el sectarisme de mompo vicente jose (en valencia del bo!) mompo aledo, el flamenc president de la diputacio de valencia, es un emprenedor. l&#x27;alcalde de gavarda el 2011 munta una empresa, gestio serveis mompo aledo sl (per a originalitat, tambe en noms, va just), de la qual era… diari la veu llengua i identitat politica valenciana">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>01/04/2026</time></div>
@@ -255,9 +279,10 @@
       <a href="https://www.diarilaveu.cat/opinio/el-sectarisme-de-mompo-630049/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">El sectarisme de Mompó</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Vicente José (en valencià del bo!) Mompó Aledo, el flamenc president de la Diputació de València, és un emprenedor. L’alcalde de Gavarda el 2011 muntà una empresa, Gestió Serveis Mompó Aledo SL (per a originalitat, també en noms, va just), de la qual era…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llengua-identitat">#Llengua i identitat</button><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat" data-search="valencia es de tothom la ciutat de valencia pertany a tothom. valencia es dels homens i de les dones. es dels adults, dels jovens i de la gent gran. i dels xiquets, per descomptat. es dels rics i dels pobres. certament, les dones, els menors i els pobres han comptat menys en la… diari la veu societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>18/03/2026</time></div>
@@ -267,9 +292,10 @@
       <a href="https://www.diarilaveu.cat/opinio/valencia-es-de-tothom-628408/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">València és de tothom</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">La ciutat de València pertany a tothom. València és dels hòmens i de les dones. És dels adults, dels jóvens i de la gent gran. I dels xiquets, per descomptat. És dels rics i dels pobres. Certament, les dones, els menors i els pobres han comptat menys en la…</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="cultura-museus societat-desigualtat" data-search="afonar el muvim per un nou museu d&#x27;art a valencia? l&#x27;article critica el projecte politic de transformar el muvim i denuncia la falta d&#x27;un projecte museografic solid. defensa el valor cultural i educatiu que el museu ha tingut durant decades. diari la veu cultura i museus societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>04/03/2026</time></div>
@@ -279,9 +305,10 @@
       <a href="https://www.diarilaveu.cat/opinio/afonar-el-muvim-per-un-nou-museu-dart-a-valencia-626587/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Afonar el MuVIM per un nou museu d&#x27;art a València?</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">L&#x27;article critica el projecte polític de transformar el MuVIM i denuncia la falta d&#x27;un projecte museogràfic sòlid. Defensa el valor cultural i educatiu que el museu ha tingut durant dècades.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="cultura-museus">#Cultura i museus</button><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llengua-identitat" data-search="una armadura rovellada contra el valencia reflexio sobre les estrategies politiques i socials que continuen menystenint la llengua valenciana. l&#x27;autor critica la instrumentalitzacio del debat linguistic amb finalitats ideologiques. diari la veu llengua i identitat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>18/02/2026</time></div>
@@ -291,9 +318,10 @@
       <a href="https://www.diarilaveu.cat/opinio/una-armadura-rovellada-contra-el-valencia-624858/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Una armadura rovellada contra el valencià</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Reflexió sobre les estratègies polítiques i socials que continuen menystenint la llengua valenciana. L&#x27;autor critica la instrumentalització del debat lingüístic amb finalitats ideològiques.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llengua-identitat">#Llengua i identitat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia" data-search="la corrupcio, dinamita de la democracia l&#x27;autor examina com la corrupcio erosiona la confianca en les institucions democratiques. tambe connecta aquest descredit amb el creixement de l&#x27;extrema dreta. diari la veu extrema dreta i democracia">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>04/02/2026</time></div>
@@ -303,9 +331,10 @@
       <a href="https://www.diarilaveu.cat/opinio/la-corrupcio-dinamita-de-la-democracia-622928/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La corrupció, dinamita de la democràcia</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">L&#x27;autor examina com la corrupció erosiona la confiança en les institucions democràtiques. També connecta aquest descrèdit amb el creixement de l&#x27;extrema dreta.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat" data-search="els sense sostre i els sense vergonya denuncia de la situacio de les persones sense llar i de les politiques socials insuficients. l&#x27;article contraposa la vulnerabilitat dels afectats amb la indiferencia institucional. diari la veu societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>21/01/2026</time></div>
@@ -315,9 +344,10 @@
       <a href="https://www.diarilaveu.cat/opinio/els-sense-sostre-i-els-sense-vergonya-621110/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Els sense sostre i els sense vergonya</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Denúncia de la situació de les persones sense llar i de les polítiques socials insuficients. L&#x27;article contraposa la vulnerabilitat dels afectats amb la indiferència institucional.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia" data-search="el &quot;puto&quot; amo trump (i algunes obvietats) reflexio critica sobre la figura de donald trump i la politica internacional basada en la forca. l&#x27;autor destaca la fragilitat de les regles democratiques davant lideratges autoritaris. diari la veu extrema dreta i democracia">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>07/01/2026</time></div>
@@ -327,9 +357,10 @@
       <a href="https://www.diarilaveu.cat/opinio/el-puto-amo-trump-i-algunes-obvietats-619410/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">El &quot;puto&quot; amo Trump (i algunes obvietats)</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Reflexió crítica sobre la figura de Donald Trump i la política internacional basada en la força. L&#x27;autor destaca la fragilitat de les regles democràtiques davant lideratges autoritaris.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia" data-search="llicons extremenyes de l&#x27;extremisme analisi del creixement de l&#x27;extrema dreta i de les seues estrategies politiques. l&#x27;article adverteix sobre la normalitzacio del discurs radical. diari la veu extrema dreta i democracia">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>24/12/2025</time></div>
@@ -339,9 +370,10 @@
       <a href="https://www.diarilaveu.cat/opinio/llicons-extremenyes-de-lextremisme-618117/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Lliçons extremenyes de l&#x27;extremisme</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Anàlisi del creixement de l&#x27;extrema dreta i de les seues estratègies polítiques. L&#x27;article adverteix sobre la normalització del discurs radical.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llengua-identitat" data-search="tan malament esta el valencia a valencia? reflexio sobre l&#x27;us social del valencia a la ciutat de valencia. l&#x27;autor defensa que identitat i llengua estan estretament vinculades. diari la veu llengua i identitat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>10/12/2025</time></div>
@@ -351,9 +383,10 @@
       <a href="https://www.diarilaveu.cat/opinio/tan-malament-esta-el-valencia-a-valencia-616538/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Tan malament està el valencià a València?</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Reflexió sobre l&#x27;ús social del valencià a la ciutat de València. L&#x27;autor defensa que identitat i llengua estan estretament vinculades.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llengua-identitat">#Llengua i identitat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="espanya-memoria" data-search="una especie contradictoria article que reflexiona sobre les contradiccions de les societats contemporanies. analitza la tensio entre avencos democratics i regressions politiques. diari la veu espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>26/11/2025</time></div>
@@ -363,9 +396,10 @@
       <a href="https://www.diarilaveu.cat/opinio/una-especie-contradictoria-614537/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Una espècie contradictòria</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Article que reflexiona sobre les contradiccions de les societats contemporànies. Analitza la tensió entre avenços democràtics i regressions polítiques.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana extrema-dreta-democracia" data-search="un consell en mans d&#x27;abascal critica a la influencia de l&#x27;extrema dreta en la politica valenciana. l&#x27;autor analitza les consequencies d&#x27;aquesta dependencia politica. diari la veu politica valenciana extrema dreta i democracia">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>12/11/2025</time></div>
@@ -375,9 +409,10 @@
       <a href="https://www.diarilaveu.cat/opinio/un-consell-en-mans-dabascal-612766/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Un Consell en mans d&#x27;Abascal</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Crítica a la influència de l&#x27;extrema dreta en la política valenciana. L&#x27;autor analitza les conseqüències d&#x27;aquesta dependència política.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana" data-search="els sostenidors de mazon reflexio sobre les complicitats politiques que sostenen el govern valencia. l&#x27;article apunta als aliats i estructures que permeten mantenir el poder. diari la veu politica valenciana">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>29/10/2025</time></div>
@@ -387,9 +422,10 @@
       <a href="https://www.diarilaveu.cat/opinio/els-sostenidors-de-mazon-610639/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Els sostenidors de Mazón</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Reflexió sobre les complicitats polítiques que sostenen el govern valencià. L&#x27;article apunta als aliats i estructures que permeten mantenir el poder.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia" data-search="they are here advertencia sobre l&#x27;avenc de l&#x27;autoritarisme i la intolerancia politica. l&#x27;autor subratlla la necessitat de defensar els valors democratics. diari la veu extrema dreta i democracia">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>15/10/2025</time></div>
@@ -399,9 +435,10 @@
       <a href="https://www.diarilaveu.cat/opinio/they-are-here%ef%bf%bc-608848/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">They are here</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Advertència sobre l&#x27;avenç de l&#x27;autoritarisme i la intolerància política. L&#x27;autor subratlla la necessitat de defensar els valors democràtics.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llengua-identitat" data-search="els &quot;antivacunes&quot; del valencia comparacio entre el negacionisme cientific i el discurs antivalencia. l&#x27;article critica els arguments pseudocientifics contra la llengua. diari la veu llengua i identitat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>01/10/2025</time></div>
@@ -411,9 +448,10 @@
       <a href="https://www.diarilaveu.cat/opinio/els-antivacunes-del-valencia-607052/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Els &quot;antivacunes&quot; del valencià</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Comparació entre el negacionisme científic i el discurs antivalencià. L&#x27;article critica els arguments pseudocientífics contra la llengua.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llengua-identitat">#Llengua i identitat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura" data-search="a maria no li agrada llegir… ni entendre el mon critica ironica a l&#x27;antiintel·lectualisme en el debat public. l&#x27;autor defensa la lectura i el pensament critic com a base de la ciutadania. diari la veu llibres i lectura">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>17/09/2025</time></div>
@@ -423,9 +461,10 @@
       <a href="https://www.diarilaveu.cat/opinio/a-maria-no-li-agrada-llegir-ni-entendre-el-mon-605087/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">A Maria no li agrada llegir… ni entendre el món</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Crítica irònica a l&#x27;antiintel·lectualisme en el debat públic. L&#x27;autor defensa la lectura i el pensament crític com a base de la ciutadania.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="cultura-museus societat-desigualtat" data-search="la infelicitat dels joves analisi de l&#x27;augment de l&#x27;ansietat i la frustracio entre els joves. l&#x27;autor assenyala factors socials, economics i culturals. diari la veu cultura i museus societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>03/09/2025</time></div>
@@ -435,9 +474,10 @@
       <a href="https://www.diarilaveu.cat/opinio/la-infelicitat-dels-joves-603124/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La infelicitat dels joves</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Anàlisi de l&#x27;augment de l&#x27;ansietat i la frustració entre els joves. L&#x27;autor assenyala factors socials, econòmics i culturals.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="cultura-museus">#Cultura i museus</button><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="cultura-museus" data-search="desprestigiar les institucions culturals l&#x27;article denuncia les estrategies de descredit contra institucions culturals valencianes. l&#x27;autor alerta del perill de la polititzacio de la cultura. diari la veu cultura i museus">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>20/08/2025</time></div>
@@ -447,9 +487,10 @@
       <a href="https://www.diarilaveu.cat/opinio/desprestigiar-les-institucions-culturals-601998/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Desprestigiar les institucions culturals</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">L&#x27;article denuncia les estratègies de descrèdit contra institucions culturals valencianes. L&#x27;autor alerta del perill de la politització de la cultura.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="cultura-museus">#Cultura i museus</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana extrema-dreta-democracia" data-search="la presidenta cateta reflexio critica sobre el lideratge politic i la banalitzacio del discurs public. l&#x27;article alerta de la fragilitat de la democracia. diari la veu politica valenciana extrema dreta i democracia">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>06/08/2025</time></div>
@@ -459,9 +500,10 @@
       <a href="https://www.diarilaveu.cat/opinio/la-presidenta-cateta-599887/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La presidenta cateta</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Reflexió crítica sobre el lideratge polític i la banalització del discurs públic. L&#x27;article alerta de la fragilitat de la democràcia.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia espanya-memoria" data-search="el metge de valencia cremat per la inquisicio record historic d&#x27;un episodi d&#x27;intolerancia religiosa a valencia. l&#x27;autor el relaciona amb els perills actuals del fanatisme. diari la veu extrema dreta i democracia espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>23/07/2025</time></div>
@@ -471,9 +513,10 @@
       <a href="https://www.diarilaveu.cat/opinio/el-metge-de-valencia-cremat-per-la-inquisicio-597665/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">El metge de València cremat per la Inquisició</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Record històric d&#x27;un episodi d&#x27;intolerància religiosa a València. L&#x27;autor el relaciona amb els perills actuals del fanatisme.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia espanya-memoria" data-search="espanya es una democracia d&#x27;alta qualitat? analisi critica del funcionament real de la democracia espanyola. l&#x27;autor questiona la qualitat institucional del sistema. diari la veu extrema dreta i democracia espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>09/07/2025</time></div>
@@ -483,9 +526,10 @@
       <a href="https://www.diarilaveu.cat/opinio/espanya-es-una-democracia-dalta-qualitat-595443/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Espanya és una democràcia d&#x27;alta qualitat?</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Anàlisi crítica del funcionament real de la democràcia espanyola. L&#x27;autor qüestiona la qualitat institucional del sistema.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia" data-search="feixisme i populisme reflexio sobre les relacions entre populisme contemporani i tradicions feixistes. l&#x27;article examina els seus mecanismes discursius. diari la veu extrema dreta i democracia">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>25/06/2025</time></div>
@@ -495,9 +539,10 @@
       <a href="https://www.diarilaveu.cat/opinio/feixisme-i-populisme-593221/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Feixisme i populisme</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Reflexió sobre les relacions entre populisme contemporani i tradicions feixistes. L&#x27;article examina els seus mecanismes discursius.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="cultura-museus llibres-lectura" data-search="un centaure greco-suec a valencia retrat cultural i literari d&#x27;un escriptor europeu vinculat a valencia. l&#x27;article explora la seua trajectoria i influencies. diari la veu cultura i museus llibres i lectura">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>11/06/2025</time></div>
@@ -507,9 +552,10 @@
       <a href="https://www.diarilaveu.cat/opinio/un-centaure-greco-suec-a-valencia-591009/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Un centaure greco-suec a València</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Retrat cultural i literari d&#x27;un escriptor europeu vinculat a València. L&#x27;article explora la seua trajectòria i influències.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="cultura-museus">#Cultura i museus</button><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat" data-search="candela, silvia i la pobresa infantil reflexio sobre la pobresa infantil al pais valencia a partir de casos concrets. l&#x27;article critica la insuficiencia de les politiques socials. diari la veu societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>28/05/2025</time></div>
@@ -519,9 +565,10 @@
       <a href="https://www.diarilaveu.cat/opinio/candela-silvia-i-la-pobresa-infantil-588887/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Candela, Sílvia i la pobresa infantil</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Reflexió sobre la pobresa infantil al País Valencià a partir de casos concrets. L&#x27;article critica la insuficiència de les polítiques socials.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llengua-identitat" data-search="passar a l&#x27;ofensiva pel valencia defensa d&#x27;una politica linguistica mes decidida a favor del valencia. l&#x27;autor reclama abandonar l&#x27;actitud defensiva. diari la veu llengua i identitat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>14/05/2025</time></div>
@@ -531,9 +578,10 @@
       <a href="https://www.diarilaveu.cat/opinio/passar-a-lofensiva-pel-valencia-586776/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Passar a l&#x27;ofensiva pel valencià</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Defensa d&#x27;una política lingüística més decidida a favor del valencià. L&#x27;autor reclama abandonar l&#x27;actitud defensiva.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llengua-identitat">#Llengua i identitat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia" data-search="el tsar vladimir reflexio sobre el lideratge autoritari de vladimir putin i la politica internacional. l&#x27;article compara aquest model amb altres autocracies. diari la veu extrema dreta i democracia">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>30/04/2025</time></div>
@@ -543,9 +591,10 @@
       <a href="https://www.diarilaveu.cat/opinio/el-tsar-vladimir-584554/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">El tsar Vladímir</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Reflexió sobre el lideratge autoritari de Vladímir Putin i la política internacional. L&#x27;article compara aquest model amb altres autocràcies.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llengua-identitat" data-search="el prestigi del valencia es transversal l&#x27;autor defensa que el prestigi de la llengua valenciana travessa ideologies i sectors socials. critica els intents de polititzar-la. diari la veu llengua i identitat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>16/04/2025</time></div>
@@ -555,9 +604,10 @@
       <a href="https://www.diarilaveu.cat/opinio/el-prestigi-del-valencia-es-transversal-582332/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">El prestigi del valencià és transversal</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">L&#x27;autor defensa que el prestigi de la llengua valenciana travessa ideologies i sectors socials. Critica els intents de polititzar-la.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llengua-identitat">#Llengua i identitat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia" data-search="l&#x27;extrema dreta: una anomalia del sistema democratic? article que analitza les causes de l&#x27;ascens de l&#x27;extrema dreta a europa. l&#x27;autor debat si es una anomalia o una consequencia del sistema. diari la veu extrema dreta i democracia">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>02/04/2025</time></div>
@@ -567,9 +617,10 @@
       <a href="https://www.diarilaveu.cat/opinio/lextrema-dreta-una-anomalia-del-sistema-democratic-580110/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">L&#x27;extrema dreta: una anomalia del sistema democràtic?</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Article que analitza les causes de l&#x27;ascens de l&#x27;extrema dreta a Europa. L&#x27;autor debat si és una anomalia o una conseqüència del sistema.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llengua-identitat" data-search="ninyoles, socioleg del valencia i del pais homenatge al socioleg rafael ninyoles i al seu paper en l&#x27;estudi de la llengua i la societat valenciana. l&#x27;autor destaca la seua influencia intel·lectual. diari la veu llengua i identitat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>19/03/2025</time></div>
@@ -579,18 +630,19 @@
       <a href="https://www.diarilaveu.cat/opinio/ninyoles-socioleg-del-valencia-i-del-pais-578998/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Ninyoles, sociòleg del valencià i del país</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Homenatge al sociòleg Rafael Ninyoles i al seu paper en l&#x27;estudi de la llengua i la societat valenciana. L&#x27;autor destaca la seua influència intel·lectual.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llengua-identitat">#Llengua i identitat</button></div>
   </div>
 </article>
   </div>
 </section>
-<section id="eldiario">
+<section id="eldiario" data-article-section>
   <div class="flex items-center gap-4 mb-8 border-b border-neutral-200 pb-4" data-reveal>
     <svg width="28" height="28" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.67 19a2 2 0 0 0 1.416-.588l6.154-6.172a6 6 0 0 0-8.49-8.49L5.586 9.914A2 2 0 0 0 5 11.328V18a1 1 0 0 0 1 1z"></path><path d="M16 8 2 22"></path><path d="M17.5 15H9"></path></svg>
     <h2 class="text-3xl font-bold text-neutral-900 tracking-tight uppercase">elDiario.es</h2>
   </div>
   <p class="text-neutral-500 -mt-4 mb-8">Anàlisi social a l&#x27;edició valenciana (#capaltard)</p>
   <div class="flex flex-col gap-6">
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat" data-search="alacant i valencia, d&#x27;esquena a banda de la historia comuna, entre les provincies d&#x27;alacant i valencia s&#x27;agreugen diferencies de renda, demografiques, sociolinguistiques i electorals que ajuden a entendre la distancia actual eldiario.es societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>03/12/2026</time></div>
@@ -600,9 +652,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/opinion/alacant-i-valencia-d-esquena_129_13713550.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Alacant i València, d’esquena</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">A banda de la història comuna, entre les províncies d’Alacant i València s’agreugen diferències de renda, demogràfiques, sociolingüístiques i electorals que ajuden a entendre la distància actual</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura espanya-memoria" data-search="l&#x27;univers narratiu de joan benesiu l&#x27;escriptor valencia ofereix histories ben escrites sobre memoria, amb trames i excursos densos, sovint amb el passat i el present d&#x27;europa de rerefons eldiario.es llibres i lectura espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>27/11/2026</time></div>
@@ -612,9 +665,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/l-univers-narratiu-joan-benesiu_132_13698673.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">L’univers narratiu de Joan Benesiu</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">L’escriptor valencià ofereix històries ben escrites sobre memòria, amb trames i excursos densos, sovint amb el passat i el present d’Europa de rerefons</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana" data-search="la incertesa d&#x27;unes eleccions que la dreta ja veia guanyades la mobilitzacio dels qui temen un govern de feijoo i abascal sera fonamental el 29n. segons el cis, pp i vox no assoliran majoria absoluta al congres i el pais valencia iniciara un canvi de cicle amb una victoria de l&#x27;esquerra eldiario.es politica valenciana">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>14/11/2026</time></div>
@@ -624,9 +678,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/politica/incertesa-d-unes-eleccions-dreta-ja-veia-guanyades_129_13662944.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La incertesa d’unes eleccions que la dreta ja veia guanyades</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">La mobilització dels qui temen un govern de Feijóo i Abascal serà fonamental el 29N. Segons el CIS, PP i Vox no assoliran majoria absoluta al Congrés i el País Valencià iniciarà un canvi de cicle amb una victòria de l’esquerra</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="extrema-dreta-democracia societat-desigualtat" data-search="l&#x27;erosio de la justicia i de l&#x27;estat del benestar set de cada deu persones opinen que no s&#x27;apliquen les lleis per igual a tothom i nomes un de cada deu que l&#x27;acces a un habitatge digne esta garantit. a mes, la majoria creu que la societat, en conjunt, no es beneficia dels impostos eldiario.es extrema dreta i democracia societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>07/11/2026</time></div>
@@ -636,9 +691,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/opinion/l-erosio-justicia-i-l-estat-benestar_129_13644019.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">L’erosió de la justícia i de l’estat del benestar</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Set de cada deu persones opinen que no s’apliquen les lleis per igual a tothom i només un de cada deu que l’accés a un habitatge digne està garantit. A més, la majoria creu que la societat, en conjunt, no es beneficia dels impostos</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="extrema-dreta-democracia">#Extrema dreta i democràcia</button><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="espanya-memoria" data-search="madrid guanya. nosaltres, els valencians, perdem la gran concentracio d&#x27;inversio publica al centre politic, la desatencio a l&#x27;eix mediterrani i el model productiu, massa centrat en la construccio i el turisme, expliquen l&#x27;empobriment valencia eldiario.es espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>08/10/2026</time></div>
@@ -648,9 +704,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/opinion/madrid-guanya-nosaltres-els-valencians-perdem_129_13568450.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Madrid guanya. Nosaltres, els valencians, perdem</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">La gran concentració d’inversió pública al centre polític, la desatenció a l’eix mediterrani i el model productiu, massa centrat en la construcció i el turisme, expliquen l’empobriment valencià</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat" data-search="joves sense emancipacio… ni insatisfaccio segons el barometre municipal de valencia, quasi nou de cada deu joves afirmen estar satisfets o molt satisfets malgrat que nomes una tercera part viu exclusivament dels seus recursos economics eldiario.es societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>06/10/2026</time></div>
@@ -660,9 +717,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/opinion/joves-sense-emancipacio-insatisfaccio_129_13567070.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Joves sense emancipació… ni insatisfacció</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Segons el baròmetre municipal de València, quasi nou de cada deu joves afirmen estar satisfets o molt satisfets malgrat que només una tercera part viu exclusivament dels seus recursos econòmics</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="cultura-museus" data-search="la cultura i les garrofes quasi 100.000 valencians treballen en la cultura, un sector en que el salari mitja es de 27.559 € i el 68,3% de les empreses no tenen cap assalariat eldiario.es cultura i museus">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>03/10/2026</time></div>
@@ -672,9 +730,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/opinion/cultura-i-les-garrofes_129_13556879.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La cultura i les garrofes</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Quasi 100.000 valencians treballen en la cultura, un sector en què el salari mitjà és de 27.559 € i el 68,3% de les empreses no tenen cap assalariat</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="cultura-museus">#Cultura i museus</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="politica-valenciana cultura-museus" data-search="la fallida politica cultural del pp i vox darrere de la propaganda buida de la ‘cultura blanca&#x27;, s&#x27;hi ha amagat incompetencia, sectarisme i deixadesa eldiario.es politica valenciana cultura i museus">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>01/09/2026</time></div>
@@ -684,9 +743,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/val/fallida-politica-cultural-pp-i-vox_1_13479938.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La fallida política cultural del PP i Vox</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Darrere de la propaganda buida de la ‘cultura blanca’, s’hi ha amagat incompetència, sectarisme i deixadesa</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="politica-valenciana">#Política valenciana</button><button type="button" class="topic-chip" data-topic="cultura-museus">#Cultura i museus</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura" data-search="l&#x27;escriptor que s&#x27;enamora de la vall la narrativa d&#x27;ignasi mora, fragmentaria, tendra, juganera, mereix mes reconeixement del que ha tingut fins ara eldiario.es llibres i lectura">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>07/08/2026</time></div>
@@ -696,9 +756,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/opinion/l-escriptor-s-enamora-vall_129_13432990.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">L’escriptor que s’enamorà de la Vall</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">La narrativa d’Ignasi Mora, fragmentària, tendra, juganera, mereix més reconeixement del que ha tingut fins ara</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat espanya-memoria" data-search="la secularitzacio avanca a espanya tot i el privilegi de les elits catoliques la majoria de la poblacio entre 18 i 44 anys es defineix atea, agnostica o indiferent. pero entre les classes altes i mitjanes altes, el catolicisme encara es majoritari eldiario.es societat i desigualtat espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>30/07/2026</time></div>
@@ -708,9 +769,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/val/secularitzacio-avanca-espanya-tot-i-privilegi-les-elits-catoliques_129_13417666.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La secularització avança a Espanya tot i el privilegi de les elits catòliques</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">La majoria de la població entre 18 i 44 anys es defineix atea, agnòstica o indiferent. Però entre les classes altes i mitjanes altes, el catolicisme encara és majoritari</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura" data-search="la crisi de l&#x27;assaig social valencia d&#x27;omplir prestatges, els darrers anys ha disminuit notoriament. a casa nostra, ha sigut bandejat de la literatura eldiario.es llibres i lectura">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>30/06/2026</time></div>
@@ -720,9 +782,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/opinion/crisi-l-assaig-social-valencia_129_13345948.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La crisi de l’assaig social valencià</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">D’omplir prestatges, els darrers anys ha disminuït notòriament. A casa nostra, ha sigut bandejat de la literatura</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat" data-search="les dones, mes mal parades, encara diferencies de renda, de salut i de dedicacio a la familia i a la llar entre homes i dones mostren que encara queda molt de cami per a abastar la igualtat eldiario.es societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>07/06/2026</time></div>
@@ -732,9 +795,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/les-dones-mes-mal-parades-encara_1_13282801.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Les dones, més mal parades, encara</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Diferències de renda, de salut i de dedicació a la família i a la llar entre homes i dones mostren que encara queda molt de camí per a abastar la igualtat</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura" data-search="narrativa valenciana punyent per a francesc viadel els de dalt son, per dir-ho ras i curt, uns inutils. els qui manen en les empreses, pilar basic sobre el qual se sustenta el capitalisme, sovint “no saben fer gaire cosa”... tret d&#x27;explotar a la resta, per descomptat eldiario.es llibres i lectura">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>16/05/2026</time></div>
@@ -744,9 +808,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/val/cultura/narrativa-valenciana-punyent_1_13223361.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Narrativa valenciana punyent</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Per a Francesc Viadel els de dalt són, per dir-ho ras i curt, uns inútils. Els qui manen en les empreses, pilar bàsic sobre el qual se sustenta el capitalisme, sovint “no saben fer gaire cosa”... tret d’explotar a la resta, per descomptat</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat" data-search="la salut valenciana en la cruilla importants diferencies de classe i de genere, dos anys menys d&#x27;esperanca de vida que els madrilenys, pitjor salut mental i una gran incognita de futur per l&#x27;envelliment. eldiario.es societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>03/05/2026</time></div>
@@ -756,9 +821,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/salut-valenciana-cruilla_129_13186368.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">La salut valenciana en la cruïlla</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Importants diferències de classe i de gènere, dos anys menys d’esperança de vida que els madrilenys, pitjor salut mental i una gran incògnita de futur per l’envelliment.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura" data-search="llegir llibres en temps d&#x27;ia els “apocaliptics” no han encertat els pronostics, pero assistim a un periode de lectura “fragmentaria” i a noves “amenaces” eldiario.es llibres i lectura">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>13/04/2026</time></div>
@@ -768,9 +834,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/val/llegir-llibres-temps-d-ia_1_13137276.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Llegir llibres en temps d’IA</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Els “apocalíptics” no han encertat els pronòstics, però assistim a un període de lectura “fragmentària” i a noves “amenaces”</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura espanya-memoria" data-search="l&#x27;escas pes valencia en la literatura catalana centralisme de barcelona, poc interes a valencia i “llunyania” entre ambdues ciutats en son algunes causes eldiario.es llibres i lectura espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>10/04/2026</time></div>
@@ -780,9 +847,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/l-escas-pes-valencia-literatura-catalana_129_13126706.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">L’escàs pes valencià en la literatura catalana</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Centralisme de Barcelona, poc interés a València i “llunyania” entre ambdues ciutats en són algunes causes</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat" data-search="nosaltres, els migrants la societat valenciana ha duplicat la poblacio en dues generacions mes d&#x27;un milio tres-cents mils persones han nascut a l&#x27;estranger eldiario.es societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>23/03/2026</time></div>
@@ -792,9 +860,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/nosaltres-els-migrants_129_13090359.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Nosaltres, els migrants</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">La societat valenciana ha duplicat la població en dues generacions Més d’un milió tres-cents mils persones han nascut a l’estranger</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="cultura-museus societat-desigualtat" data-search="solsida. marges comunitaris per refer l&#x27;etno fa pensar sobre el despoblament eldiario.es cultura i museus societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>28/02/2026</time></div>
@@ -804,9 +873,10 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/solsida-marges-comunitaris-per-refer_129_12987180.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Solsida. Marges comunitaris per refer</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">L’ETNO fa pensar sobre el despoblament</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="cultura-museus">#Cultura i museus</button><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="societat-desigualtat" data-search="mes i mes pobres l&#x27;economia creix, pero la desigualtat roman. mes d&#x27;un milio sis-cents valencians estan en risc de pobresa i d&#x27;exclusio social eldiario.es societat i desigualtat">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>14/02/2026</time></div>
@@ -816,18 +886,19 @@
       <a href="https://www.eldiario.es/comunitat-valenciana/mes-i-mes-pobres_129_12987153.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">Més i més pobres</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">L’economia creix, però la desigualtat roman. Més d’un milió sis-cents valencians estan en risc de pobresa i d’exclusió social</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="societat-desigualtat">#Societat i desigualtat</button></div>
   </div>
 </article>
   </div>
 </section>
-<section id="la-veu-dels-llibres">
+<section id="la-veu-dels-llibres" data-article-section>
   <div class="flex items-center gap-4 mb-8 border-b border-neutral-200 pb-4" data-reveal>
     <svg width="28" height="28" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>
     <h2 class="text-3xl font-bold text-neutral-900 tracking-tight uppercase">La Veu dels Llibres</h2>
   </div>
   <p class="text-neutral-500 -mt-4 mb-8">Ressenyes de llibres (#elsmeusllibres)</p>
   <div class="flex flex-col gap-6">
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura" data-search="&#x27;eileen. retrat d&#x27;un matrimoni&#x27;, de miquel berga ressenya del llibre de miquel berga dedicat a la figura d&#x27;eileen blair i la seua relacio amb george orwell. analitza la dimensio personal i literaria del matrimoni. la veu dels llibres llibres i lectura">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>06/02/2026</time></div>
@@ -837,9 +908,10 @@
       <a href="https://www.laveudelsllibres.cat/noticia/155259/eileen-retrat-dun-matrimoni-de-miquel-berga" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">&#x27;Eileen. Retrat d&#x27;un matrimoni&#x27;, de Miquel Berga</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Ressenya del llibre de Miquel Berga dedicat a la figura d&#x27;Eileen Blair i la seua relació amb George Orwell. Analitza la dimensió personal i literària del matrimoni.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura espanya-memoria" data-search="&#x27;qui salva una vida&#x27;, de nuria cadenes ressenya de la novel·la de nuria cadenes centrada en la memoria i la responsabilitat moral. el text destaca el poder narratiu de l&#x27;autora i el context historic que aborda. la veu dels llibres llibres i lectura espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>26/12/2025</time></div>
@@ -849,9 +921,10 @@
       <a href="https://www.laveudelsllibres.cat/noticia/104478/qui-salva-una-vida-de-nuria-cadenes" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">&#x27;Qui salva una vida&#x27;, de Núria Cadenes</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Ressenya de la novel·la de Núria Cadenes centrada en la memòria i la responsabilitat moral. El text destaca el poder narratiu de l&#x27;autora i el context històric que aborda.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="llibres-lectura espanya-memoria" data-search="&#x27;operacio apolo. el segrest de luis suner a mans d&#x27;eta-pm&#x27;, de sergi moyano ressenya d&#x27;un llibre sobre el segrest de l&#x27;empresari luis suner per eta-pm. el text contextualitza el fet dins la historia recent del pais valencia. la veu dels llibres llibres i lectura espanya i memoria historica">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>05/09/2025</time></div>
@@ -861,9 +934,10 @@
       <a href="https://www.laveudelsllibres.cat/noticia/102820/operacio-apolo-el-segrest-de-luis-suner-a-mans-deta-pm-de-sergi-moyano" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">&#x27;Operació Apolo. El segrest de Luis Suñer a mans d&#x27;ETA-pm&#x27;, de Sergi Moyano</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Ressenya d&#x27;un llibre sobre el segrest de l&#x27;empresari Luis Suñer per ETA-pm. El text contextualitza el fet dins la història recent del País Valencià.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button><button type="button" class="topic-chip" data-topic="espanya-memoria">#Espanya i memòria històrica</button></div>
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-article data-topics="cultura-museus llibres-lectura" data-search="&quot;senior service. biografia d&#x27;un editor&quot;, de carlo feltrinelli ressenya de la biografia de l&#x27;editor carlo feltrinelli i del context politic que marca la seua vida. destaca el paper de l&#x27;edicio en la cultura europea. la veu dels llibres cultura i museus llibres i lectura">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>15/07/2025</time></div>
@@ -873,6 +947,7 @@
       <a href="https://www.laveudelsllibres.cat/noticia/101550/senior-service-biografia-dun-editor-de-carlo-feltrinelli" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">&quot;Senior Service. Biografia d&#x27;un editor&quot;, de Carlo Feltrinelli</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">Ressenya de la biografia de l&#x27;editor Carlo Feltrinelli i del context polític que marcà la seua vida. Destaca el paper de l&#x27;edició en la cultura europea.</p>
+    <div class="topic-chips"><button type="button" class="topic-chip" data-topic="cultura-museus">#Cultura i museus</button><button type="button" class="topic-chip" data-topic="llibres-lectura">#Llibres i lectura</button></div>
   </div>
 </article>
   </div>

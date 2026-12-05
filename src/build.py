@@ -60,6 +60,28 @@ NAV = [("/", "Presentació"), ("/llibres", "Llibres"), ("/en-parlen", "En parlen
 FOOT_NAV = NAV
 
 
+# ---------------------------------------------------------------- temes
+
+import re
+import unicodedata
+
+
+def fold(text):
+    """Minúscules i sense accents (per a la cerca)."""
+    t = unicodedata.normalize("NFD", (text or "").lower().replace("’", "'"))
+    return "".join(c for c in t if unicodedata.category(c) != "Mn")
+
+
+def topics_for(item):
+    """Temes d'un article: els que indique a mà ("topics") o, si no, els que
+    corresponen a les paraules clau definides a content.json > articles > topics."""
+    if item.get("topics"):
+        return item["topics"]
+    text = (item.get("title", "") + " " + item.get("summary", "")).lower().replace("’", "'")
+    return [t["id"] for t in C["articles"].get("topics", [])
+            if any(re.search(k, text) for k in t["keywords"])]
+
+
 # ---------------------------------------------------------------- capçalera
 
 def header(path):
@@ -401,9 +423,18 @@ def section_title(sec, icon_name="book-open"):
   </div>'''
 
 
-def entry_card(a):
+def entry_card(a, topics=None):
+    attrs = ""
+    chips = ""
+    if topics is not None:
+        labels = {t["id"]: t["label"] for t in C["articles"]["topics"]}
+        search = fold(" ".join([a["title"], a["summary"], a["tag"]] + [labels[t] for t in topics]))
+        attrs = f' data-article data-topics="{" ".join(topics)}" data-search="{e(search)}"'
+        if topics:
+            chips = '<div class="topic-chips">' + "".join(
+                f'<button type="button" class="topic-chip" data-topic="{t}">#{e(labels[t])}</button>' for t in topics) + "</div>"
     return f'''
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal{attrs}>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5">{icon("calendar", 16, "text-neutral-400")}<time>{e(a["date"])}</time></div>
@@ -413,8 +444,33 @@ def entry_card(a):
       <a {ext(a["url"])} class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">{e(a["title"])}</a>
     </h3>
     <p class="text-sm text-neutral-600 mt-2">{e(a["summary"])}</p>
+    {chips}
   </div>
 </article>'''
+
+
+def article_filters():
+    topics = C["articles"]["topics"]
+    counts = {t["id"]: 0 for t in topics}
+    total = 0
+    for sec in C["articles"]["sections"]:
+        for it in sec["items"]:
+            total += 1
+            for t in topics_for(it):
+                counts[t] += 1
+    chips = '<button type="button" class="filter-chip is-active" data-filter="">Tots <span>' + str(total) + '</span></button>'
+    chips += "".join(
+        f'<button type="button" class="filter-chip" data-filter="{t["id"]}">{e(t["label"])} <span>{counts[t["id"]]}</span></button>'
+        for t in topics if counts[t["id"]])
+    return f'''<div class="article-filters" id="filtres" data-reveal>
+  <label class="search-box">
+    {icon("search", 20)}
+    <input type="search" id="article-search" placeholder="Cerca: MuVIM, pobresa, Vox…" autocomplete="off" aria-label="Cerca als articles">
+  </label>
+  <div class="filter-chips" role="group" aria-label="Filtra per tema">{chips}</div>
+  <p class="filter-status" id="filter-status" aria-live="polite"></p>
+  <p class="filter-empty" id="filter-empty" hidden>Cap article coincideix amb la cerca. Prova amb una altra paraula o tria «Tots».</p>
+</div>'''
 
 
 def sectioned_page(key, path, icons, empty=None, footer_html=""):
@@ -423,11 +479,11 @@ def sectioned_page(key, path, icons, empty=None, footer_html=""):
     for sec in P["sections"]:
         note = f'<p class="text-neutral-500 -mt-4 mb-8">{e(sec["note"])}</p>' if sec.get("note") else ""
         if sec["items"]:
-            inner = "".join(entry_card(a) for a in sec["items"])
+            inner = "".join(entry_card(a, topics_for(a) if key == "articles" else None) for a in sec["items"])
         else:
             inner = f'<p class="text-neutral-600 text-lg bg-white rounded-xl border border-neutral-100 p-8 text-center" data-reveal>{e(empty or "")}</p>'
         secs.append(f'''
-<section id="{sec["id"]}">
+<section id="{sec["id"]}" data-article-section>
   {section_title(sec, icons.get(sec["id"], "book-open"))}
   {note}
   <div class="flex flex-col gap-6">{inner}
@@ -437,6 +493,7 @@ def sectioned_page(key, path, icons, empty=None, footer_html=""):
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     {page_header(P["title"], P["intro"], mb="mb-10")}
     {subnav(P["sections"])}
+    {article_filters() if key == "articles" else ""}
     <div class="space-y-20">{"".join(secs)}
     </div>
     {footer_html}

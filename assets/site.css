@@ -47,3 +47,31 @@ a:focus-visible, button:focus-visible { outline: 2px solid #f97316; outline-offs
   .hero-text { max-width: none; }
 }
 .-mt-4 { margin-top: -1rem; }
+
+/* Articles: cercador i filtres per tema. */
+.article-filters { background: #fff; border: 1px solid #e5e5e5; border-radius: 1rem; padding: 1.5rem; margin-bottom: 4rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.search-box { display: flex; align-items: center; gap: .75rem; border: 2px solid #e5e5e5; border-radius: .75rem; padding: .75rem 1rem;
+  color: #a3a3a3; transition: border-color .2s; background: #fafafa; }
+.search-box:focus-within { border-color: #f97316; color: #f97316; background: #fff; }
+.search-box input { flex: 1; border: 0; outline: 0; background: transparent; font-size: 1.05rem; color: #171717; min-width: 0; }
+.filter-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.filter-chip { border: 1px solid #e5e5e5; background: #fff; color: #404040; border-radius: 9999px; padding: .4rem .9rem;
+  font-size: .9rem; font-weight: 500; cursor: pointer; transition: all .2s; }
+.filter-chip span { color: #a3a3a3; font-weight: 400; margin-left: .15rem; }
+.filter-chip:hover { border-color: #f97316; color: #ea580c; }
+.filter-chip.is-active { background: #f97316; border-color: #f97316; color: #fff; }
+.filter-chip.is-active span { color: #ffedd5; }
+.filter-status { margin-top: .9rem; font-size: .875rem; color: #737373; }
+.filter-empty { margin-top: 1rem; color: #525252; }
+.topic-chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 1rem; }
+.topic-chip { font-size: .78rem; color: #b45309; background: #fffbeb; border: 1px solid #fde68a; border-radius: 9999px;
+  padding: .15rem .65rem; cursor: pointer; transition: all .2s; }
+.topic-chip:hover { background: #f97316; border-color: #f97316; color: #fff; }
+[data-article].is-hidden, [data-article-section].is-hidden { display: none; }
+mark.hl { background: #fed7aa; color: inherit; border-radius: 2px; padding: 0 1px; }
+@media (max-width: 767px) {
+  .article-filters { position: static; padding: 1rem; margin-bottom: 3rem; }
+  .filter-chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: .25rem; -webkit-overflow-scrolling: touch; }
+  .filter-chip { white-space: nowrap; }
+}

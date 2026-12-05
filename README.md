@@ -38,3 +38,11 @@ Cada divendres, l'automatització `.github/workflows/actualitza-articles.yml` ex
 (canal RSS de l'autor), La Veu dels Llibres i elDiario.es, els afegeix a la secció
 corresponent de `/articles` i publica la web. També es pot llançar a mà des de la
 pestanya Actions › Actualitza articles › Run workflow.
+
+## Temes i cercador d'articles
+
+Cada article rep temes automàticament segons les paraules clau definides a
+`src/content.json > articles > topics` (expressions regulars sobre el títol i el resum).
+Per a fixar-los a mà en un article concret, afegir-hi `"topics": ["cultura-museus", ...]`.
+La pàgina /articles permet filtrar per tema i cercar per paraules (sense accents);
+els filtres es poden compartir amb l'adreça, p. ex. `/articles?tema=cultura-museus&q=muvim`.
