@@ -81,6 +81,13 @@ def parse_date(s):
         return None
 
 
+def tkey(title):
+    """Clau per a comparar títols: sense cometes, apòstrofs ni puntuació."""
+    t = (title or "").lower().replace("’", "'").replace("`", "'")
+    t = re.sub(r"[«»“”\"'‘’.,:;!?¿¡()…–—-]", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
 def norm(url):
     url = url.split("#")[0].split("?")[0].rstrip("/").lower()
     return re.sub(r"^https?://(www\.)?", "", url)
@@ -97,7 +104,10 @@ def article_details(url, fallback_title="", fallback_date=None, fallback_desc=""
         m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', page)
         d = parse_date(m.group(1)) if m else None
     desc = meta(page, "og:description", "description", "twitter:description") or fallback_desc
-    return {"url": final if final.startswith("http") else url, "title": title, "date": d, "summary": shorten(desc)}
+    authors = " ".join([meta(page, "author", "article:author", "cXenseParse:author")] +
+                       re.findall(r'"author"\s*:\s*(?:\[\s*)?\{[^}]*"name"\s*:\s*"([^"]+)"', page))
+    return {"url": final if final.startswith("http") else url, "title": title, "date": d, "summary": shorten(desc),
+            "author_ok": "vicent flor" in authors.lower() if authors.strip() else None}
 
 
 # ------------------------------------------------------------------ fonts
@@ -151,7 +161,7 @@ def source_eldiario(since):
             u = "https://www.eldiario.es" + u
         if u not in links:
             links.append(u)
-    return [{"url": u, "_fetch": True} for u in links]
+    return [{"url": u, "_fetch": True, "_need_author": True} for u in links]
 
 
 SOURCES = {"diarilaveu": source_diarilaveu, "laveudelsllibres": source_laveudelsllibres, "eldiario": source_eldiario}
@@ -178,7 +188,7 @@ def main():
     for sec in sections:
         for it in sec["items"]:
             known[norm(it["url"])] = it
-            known[it["title"].strip().lower()] = it
+            known[tkey(it["title"])] = it
 
     added = 0
     errors = 0
@@ -196,16 +206,22 @@ def main():
             errors += 1
             continue
         for c in candidates:
-            if norm(c["url"]) in known or (c.get("title") and c["title"].strip().lower() in known):
+            if norm(c["url"]) in known or (c.get("title") and tkey(c["title"]) in known):
                 continue
             try:
+                need_author = c.pop("_need_author", False)
                 if c.pop("_fetch", False) or not c.get("summary") or not c.get("date"):
                     c = article_details(c["url"], c.get("title", ""), c.get("date"), c.get("summary", ""))
+                if need_author and c.get("author_ok") is not True:
+                    c["author_ok"] = False
             except Exception as ex:  # noqa: BLE001
                 print("  ERROR llegint", c["url"], ex)
                 errors += 1
                 continue
-            if norm(c["url"]) in known or c["title"].strip().lower() in known:
+            if norm(c["url"]) in known or tkey(c["title"]) in known:
+                continue
+            if c.get("author_ok") is False:
+                print("  - descartat (no és de Vicent Flor):", c["title"])
                 continue
             if c.get("date") and c["date"] < since:
                 continue
@@ -213,7 +229,7 @@ def main():
                     "url": c["url"], "summary": c.get("summary", "")}
             sec["items"].append(item)
             known[norm(item["url"])] = item
-            known[item["title"].strip().lower()] = item
+            known[tkey(item["title"])] = item
             added += 1
             print("  + ", item["date"], item["title"])
             time.sleep(1)
