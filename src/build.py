@@ -55,10 +55,9 @@ SOCIAL_HOVER = {
 SOCIAL_ICON = {"Bluesky": "bluesky", "X": "x", "LinkedIn": "linkedin",
                "Facebook": "facebook", "Instagram": "instagram"}
 
-NAV = [("/", "Presentació"), ("/llibres", "Llibres"), ("/articles/opinio", "Opinió"),
-       ("/articles/ressenyes", "Ressenyes"), ("/publicacions", "Publicacions")]
-FOOT_NAV = [("/", "Presentació"), ("/articles", "Articles"), ("/publicacions", "Publicacions"),
-            ("/llibres", "Llibres")]
+NAV = [("/", "Presentació"), ("/llibres", "Llibres"), ("/en-parlen", "En parlen"),
+       ("/articles", "Articles"), ("/investigacio", "Investigació"), ("/actes", "Actes")]
+FOOT_NAV = NAV
 
 
 # ---------------------------------------------------------------- capçalera
@@ -230,6 +229,7 @@ def page(path, body, extra_head=""):
 def home():
     h = C["home"]
     f = h["featured"]
+    hero = h["hero"]
     first, last = SITE["name"].split(" ", 1)
     about = "".join(f'''
 <div class="bg-neutral-50 rounded-xl p-8 shadow-sm border-l-4 border-neutral-200 hover:border-orange-500 hover:shadow-lg transition-all duration-500 group" data-reveal>
@@ -243,28 +243,29 @@ def home():
 </div>''' for a in h["about"])
     areas = "".join(f'''
 <div data-reveal>
-  <a href="{e(a["href"])}" class="block p-8 bg-neutral-800 rounded-lg shadow-lg hover:shadow-orange-900/20 transition-all duration-300 transform hover:scale-105 group border border-neutral-700 hover:border-orange-500/50">
-    <div class="w-14 h-14 bg-neutral-900 border border-neutral-700 rounded-lg flex items-center justify-center mb-6 group-hover:bg-orange-500 group-hover:border-orange-500 transition-colors duration-500">{icon(a["icon"], 28, "text-orange-500 group-hover:text-white transition-colors duration-500")}</div>
-    <h3 class="text-2xl font-medium text-white mb-3 group-hover:text-orange-400 transition-colors">{e(a["title"])}</h3>
-    <p class="text-neutral-400 font-light">{e(a["text"])}</p>
-    <div class="mt-6 flex items-center text-orange-500 font-medium text-sm group-hover:text-orange-400">EXPLORAR {icon("arrow-right", 24, "ml-2 w-4 h-4 transform group-hover:translate-x-2 transition-transform")}</div>
+  <a href="{e(a["href"])}" class="block h-full p-8 bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 transform hover:scale-105 group border border-neutral-200 hover:border-orange-500">
+    <div class="w-14 h-14 bg-orange-50 border border-orange-100 rounded-lg flex items-center justify-center mb-6 group-hover:bg-orange-500 group-hover:border-orange-500 transition-colors duration-500">{icon(a["icon"], 28, "text-orange-500 group-hover:text-white transition-colors duration-500")}</div>
+    <h3 class="text-2xl font-medium text-neutral-900 mb-3 group-hover:text-orange-600 transition-colors">{e(a["title"])}</h3>
+    <p class="text-neutral-600 font-light">{e(a["text"])}</p>
+    <div class="mt-6 flex items-center text-orange-600 font-medium text-sm group-hover:text-orange-500">EXPLORAR {icon("arrow-right", 24, "ml-2 w-4 h-4 transform group-hover:translate-x-2 transition-transform")}</div>
   </a>
 </div>''' for a in h["areas"])
     body = f'''
-<section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
-  <div class="absolute inset-0 z-0">
-    <div class="absolute inset-0 bg-gradient-to-br from-neutral-900/95 via-neutral-800/90 to-orange-950/40 z-10"></div>
-    <img src="/{h["hero_image"]}" alt="{e(SITE["name"])}" class="w-full h-full object-cover grayscale opacity-60" fetchpriority="high">
-    <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-orange-500 to-transparent opacity-80 z-20"></div>
-  </div>
-  <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-    <div data-reveal>
-      <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight tracking-tight">{first} <span class="text-orange-500">{last}</span></h1>
-      <p class="text-xl md:text-2xl text-neutral-300 mb-8 max-w-3xl mx-auto font-light">{e(h["subtitle"])}</p>
-      <div class="flex flex-wrap justify-center gap-4 mb-10">{social_row(dark=True)}</div>
-      <div class="flex justify-center">
-        <a href="/llibres" class="inline-flex items-center px-10 py-4 bg-orange-500 hover:bg-orange-600 text-white font-medium rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg shadow-orange-500/30">Descobrir Llibres {icon("arrow-right", 20, "ml-2")}</a>
+<section class="relative overflow-hidden bg-neutral-50 pt-32 pb-20">
+  <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-orange-500/5 to-transparent skew-x-12"></div>
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <div class="text-center md:text-left" data-reveal>
+      <span class="inline-block bg-orange-500 text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg mb-6 uppercase tracking-wider">{e(hero["kicker"])}</span>
+      <h1 class="text-5xl md:text-7xl font-bold text-neutral-900 mb-4 leading-tight tracking-tight">{first} <span class="text-orange-500">{last}</span></h1>
+      <p class="text-xl md:text-2xl text-neutral-500 mb-6 font-light">{e(h["subtitle"])}</p>
+      <p class="text-lg text-neutral-600 mb-10 max-w-xl leading-relaxed">{e(hero["lead"])}</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+        <a href="/llibres#ficcio" class="inline-flex items-center justify-center px-8 py-4 bg-orange-500 hover:bg-orange-600 text-white font-medium rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg shadow-orange-500/30">Descobrir Terres bàrbares {icon("arrow-right", 20, "ml-2")}</a>
+        <a href="/llibres" class="inline-flex items-center justify-center px-8 py-4 bg-white border-2 border-neutral-200 text-neutral-700 font-medium rounded-lg hover:border-orange-500 hover:text-orange-600 transition-all duration-300">Tots els llibres</a>
       </div>
+    </div>
+    <div data-reveal>
+      <img src="/{hero["image"]}" alt="{e(hero["image_alt"])}" width="900" height="1125" class="w-full max-w-md mx-auto h-auto rounded-2xl shadow-2xl border border-neutral-200" fetchpriority="high">
     </div>
   </div>
 </section>
@@ -277,7 +278,6 @@ def home():
         <div class="md:w-2/5 relative min-h-[400px]">
           <img src="/{f["image"]}" alt="{e(f["image_alt"])}" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
           <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent md:bg-gradient-to-r"></div>
-          <div class="absolute top-6 left-6 bg-orange-500 text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg">{e(f["badge"])}</div>
         </div>
         <div class="md:w-3/5 p-10 md:p-14 flex flex-col justify-center">
           <h2 class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-2">{e(f["kicker"])}</h2>
@@ -305,10 +305,10 @@ def home():
   </div>
 </section>
 
-<section class="py-20 bg-neutral-900 border-t border-orange-900/30">
+<section class="py-20 bg-neutral-100 border-t border-neutral-200">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <h2 class="text-4xl font-light text-white mb-12 text-center tracking-tight">Àrees d'<span class="text-orange-500 font-medium">Activitat</span></h2>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">{areas}
+    <h2 class="text-4xl font-light text-neutral-900 mb-12 text-center tracking-tight">Àrees d'<span class="text-orange-600 font-medium">Activitat</span></h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">{areas}
     </div>
   </div>
 </section>
@@ -368,7 +368,7 @@ def books():
   </div>
 </div>''')
         secs.append(f'''
-<section>
+<section id="{sec["id"]}">
   <div class="flex items-center gap-4 mb-10 border-b border-neutral-200 pb-4" data-reveal>
     {icon("book-open", 32, "text-orange-500")}
     <h2 class="text-4xl font-bold text-neutral-900 tracking-tight uppercase">{e(sec["title"])}</h2>
@@ -378,7 +378,8 @@ def books():
 </section>''')
     body = f'''<div class="min-h-screen bg-neutral-50 pt-32 pb-16">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    {page_header(L["title"], L["intro"], tracking=" tracking-tight")}
+    {page_header(L["title"], L["intro"], tracking=" tracking-tight", mb="mb-10")}
+    {subnav(L["sections"])}
     <div class="space-y-24">{"".join(secs)}
     </div>
     {connect_block()}
@@ -387,9 +388,22 @@ def books():
     return page("/llibres", body)
 
 
-def article_list(key, path):
-    A = C[key]
-    items = "".join(f'''
+def subnav(sections):
+    links = "".join(
+        f'<a href="#{sec["id"]}" class="px-5 py-2 rounded-full bg-white border border-neutral-200 text-neutral-700 font-medium hover:border-orange-500 hover:text-orange-600 transition-colors">{e(sec["title"])}</a>'
+        for sec in sections)
+    return f'<nav class="flex flex-wrap justify-center gap-3 mb-16" aria-label="Subseccions">{links}</nav>'
+
+
+def section_title(sec, icon_name="book-open"):
+    return f'''<div class="flex items-center gap-4 mb-8 border-b border-neutral-200 pb-4" data-reveal>
+    {icon(icon_name, 28, "text-orange-500")}
+    <h2 class="text-3xl font-bold text-neutral-900 tracking-tight uppercase">{e(sec["title"])}</h2>
+  </div>'''
+
+
+def entry_card(a):
+    return f'''
 <article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -401,56 +415,83 @@ def article_list(key, path):
     </h3>
     <p class="text-sm text-neutral-600 mt-2">{e(a["summary"])}</p>
   </div>
-</article>''' for a in A["items"])
-    mb = "mb-20" if key == "opinio" else "mb-12"
+</article>'''
+
+
+def sectioned_page(key, path, icons, empty=None, footer_html=""):
+    P = C[key]
+    secs = []
+    for sec in P["sections"]:
+        if sec["items"]:
+            inner = "".join(entry_card(a) for a in sec["items"])
+        else:
+            inner = f'<p class="text-neutral-600 text-lg bg-white rounded-xl border border-neutral-100 p-8 text-center" data-reveal>{e(empty or "")}</p>'
+        secs.append(f'''
+<section id="{sec["id"]}">
+  {section_title(sec, icons.get(sec["id"], "book-open"))}
+  <div class="flex flex-col gap-6">{inner}
+  </div>
+</section>''')
     body = f'''<div class="min-h-screen bg-neutral-50 pt-32 pb-16">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-    {page_header(A["title"], A["intro"])}
-    <div class="{mb}">
-      <div class="flex flex-col gap-6">{items}
-      </div>
+    {page_header(P["title"], P["intro"], mb="mb-10")}
+    {subnav(P["sections"])}
+    <div class="space-y-20">{"".join(secs)}
     </div>
+    {footer_html}
     {connect_block()}
   </div>
 </div>'''
     return page(path, body)
 
 
-def publications():
-    P = C["publicacions"]
+def research():
+    P = C["investigacio"]
     items = []
     for p in P["items"]:
-        link = ""
-        if p.get("url") and p["url"] != "#":
-            link = f'<a {ext(p["url"])} class="inline-flex items-center px-6 py-3 bg-amber-700 hover:bg-amber-800 text-white font-medium rounded-lg transition-all duration-300 transform hover:scale-105 shadow-md hover:shadow-lg whitespace-nowrap">Vore més {icon("external-link", 18, "ml-2")}</a>'
         items.append(f'''
-<div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02] overflow-hidden group" data-reveal>
+<div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group" data-reveal>
   <div class="p-6 md:p-8">
-    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-4">
+    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
       <div class="flex-grow">
         <div class="flex flex-wrap items-center gap-3 mb-3">
           <span class="px-3 py-1 rounded-full text-sm font-medium bg-{p["color"]}-100 text-{p["color"]}-700">{e(p["type"])}</span>
           <div class="flex items-center text-neutral-500 text-sm">{icon("calendar", 16, "mr-1")}{e(p["year"])}</div>
         </div>
-        <h2 class="text-2xl font-bold text-neutral-900 mb-2 group-hover:text-amber-700 transition-colors">{e(p["title"])}</h2>
-        <p class="text-neutral-600 mb-3">{e(p["summary"])}</p>
+        <h2 class="text-xl font-bold text-neutral-900 mb-2 group-hover:text-amber-700 transition-colors">{e(p["title"])}</h2>
         <div class="flex items-center text-sm text-neutral-500">{icon("file-text", 16, "mr-2")}<span class="italic">{e(p["venue"])}</span></div>
       </div>
-      {link}
+      <a {ext(p["url"])} class="inline-flex items-center px-6 py-3 bg-amber-700 hover:bg-amber-800 text-white font-medium rounded-lg transition-all duration-300 transform hover:scale-105 shadow-md hover:shadow-lg whitespace-nowrap">Vore més {icon("external-link", 18, "ml-2")}</a>
     </div>
   </div>
 </div>''')
-    note = f'<p class="text-center text-neutral-600 mt-12">{e(P["note"])}</p>' if P.get("note") else ""
+    dn = P["dialnet"]
     body = f'''<div class="min-h-screen bg-neutral-50 pt-32 pb-16">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     {page_header(P["title"], P["intro"], mb="mb-12")}
     <div class="space-y-6">{"".join(items)}
     </div>
-    {note}
+    <p class="text-center text-lg text-neutral-600 mt-12">Llista completa de publicacions: <a {ext(dn["url"])} class="font-medium text-orange-600 hover:text-orange-500 underline underline-offset-4">{e(dn["text"])}</a></p>
     {connect_block()}
   </div>
 </div>'''
-    return page("/publicacions", body)
+    return page("/investigacio", body)
+
+
+def redirect_page(target):
+    return f'''<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<title>Redirigint…</title>
+<link rel="canonical" href="{BASE}{target.split('#')[0]}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={target}">
+<script>location.replace({json.dumps(target)})</script>
+</head>
+<body><p>Aquesta pàgina s'ha mogut a <a href="{target}">{BASE}{target}</a>.</p></body>
+</html>
+'''
 
 
 def not_found():
@@ -479,17 +520,23 @@ def main():
     # servisca amb adreces netes (/llibres, /articles/opinio...).
     write("index.html", home())
     write("llibres/index.html", books())
-    opinio = article_list("opinio", "/articles/opinio")
-    write("articles/opinio/index.html", opinio)
-    # /articles mostra el mateix que /articles/opinio (com a la web original),
-    # amb l'adreça canònica apuntant a /articles/opinio.
-    write("articles/index.html", opinio)
-    write("articles/ressenyes/index.html", article_list("ressenyes", "/articles/ressenyes"))
-    write("publicacions/index.html", publications())
+    write("en-parlen/index.html", sectioned_page(
+        "en_parlen", "/en-parlen", {"ressenyes": "feather", "entrevistes": "user", "premis": "award"}))
+    write("articles/index.html", sectioned_page(
+        "articles", "/articles", {"opinio": "pen-tool", "ressenyes-literaries": "book-open"}))
+    write("investigacio/index.html", research())
+    A = C["actes"]
+    contact = (f'<p class="text-center text-lg text-neutral-600 mt-16">{e(A["contact"])}'
+               f'<a href="mailto:{e(SITE["email"])}" class="font-medium text-orange-600 hover:text-orange-500 underline underline-offset-4">{e(SITE["email"])}</a>.</p>')
+    write("actes/index.html", sectioned_page(
+        "actes", "/actes", {"presentacions": "calendar", "clubs-de-lectura": "user"}, A["empty"], contact))
     write("404.html", not_found())
+    # Adreces antigues de la web de Hostinger: redirigeixen a les noves.
+    for old, new in C["redirects"].items():
+        write(old.strip("/") + "/index.html", redirect_page(new))
 
     today = datetime.date.today().isoformat()
-    urls = ["/", "/llibres", "/articles/opinio", "/articles/ressenyes", "/publicacions"]
+    urls = list(C["pages"].keys())
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:

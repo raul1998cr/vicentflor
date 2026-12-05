@@ -6,11 +6,12 @@ Contacte: vicent.flor@gmail.com
 
 ## Pàgines
 
-- [Vicent Flor - Escriptor](https://vicentflor.com/): Lloc web oficial de Vicent Flor, escriptor i sociòleg valencià. Llibres, articles d'opinió, ressenyes i publicacions acadèmiques.
-- [Llibres - Vicent Flor](https://vicentflor.com/llibres): Llibres de Vicent Flor: novel·les i assajos sobre la societat valenciana.
-- [Articles d'opinió i política - Vicent Flor](https://vicentflor.com/articles/opinio): Articles d'opinió i política de Vicent Flor sobre la realitat valenciana.
-- [Ressenyes i Cultura - Vicent Flor](https://vicentflor.com/articles/ressenyes): Crítiques literàries, recomanacions de llibres i anàlisi cultural.
-- [Publicacions - Vicent Flor](https://vicentflor.com/publicacions): Publicacions acadèmiques i científiques de Vicent Flor en l'àmbit de la sociologia i l'antropologia.
+- [Vicent Flor - Escriptor](https://vicentflor.com/): Lloc web oficial de Vicent Flor, escriptor i sociòleg valencià. Llibres, articles, investigació i actes.
+- [Llibres - Vicent Flor](https://vicentflor.com/llibres): Llibres de Vicent Flor: novel·les (Terres bàrbares, El carrer de baix) i assajos sobre la societat valenciana.
+- [En parlen - Vicent Flor](https://vicentflor.com/en-parlen): Ressenyes, entrevistes i premis sobre l'obra de Vicent Flor.
+- [Articles - Vicent Flor](https://vicentflor.com/articles): Articles d'opinió i ressenyes literàries de Vicent Flor a La Veu i La Veu dels Llibres.
+- [Investigació - Vicent Flor](https://vicentflor.com/investigacio): Publicacions acadèmiques de Vicent Flor en sociologia i ciència política: articles, capítols i tesi doctoral.
+- [Actes - Vicent Flor](https://vicentflor.com/actes): Presentacions de llibres i clubs de lectura amb Vicent Flor.
 
 ## Llibres
 

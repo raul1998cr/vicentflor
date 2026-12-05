@@ -1,6 +1,7 @@
 /* Estils propis de vicentflor.com (a banda de styles.css, que és el CSS
    original de Tailwind generat per la web anterior). */
 html { scroll-behavior: smooth; }
+[id] { scroll-margin-top: 6rem; }
 [hidden] { display: none !important; }
 
 /* Aparició suau en fer scroll (només si hi ha JavaScript). */
@@ -13,3 +14,14 @@ html { scroll-behavior: smooth; }
 
 /* Focus visible per a navegació amb teclat. */
 a:focus-visible, button:focus-visible { outline: 2px solid #f97316; outline-offset: 2px; }
+
+/* Classes que no eren al CSS original de Tailwind i fa servir el nou disseny. */
+.border-orange-100 { border-color: #ffedd5; }
+.max-w-xl { max-width: 36rem; }
+.mt-16 { margin-top: 4rem; }
+.pb-20 { padding-bottom: 5rem; }
+.px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+.space-y-20 > :not([hidden]) ~ :not([hidden]) { margin-top: 5rem; }
+@media (min-width: 640px) { .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 768px) { .md\:justify-start { justify-content: flex-start; } }
+@media (min-width: 1024px) { .lg\:grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }

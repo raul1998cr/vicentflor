@@ -1,6 +1,5 @@
 {
   "home": {
-    "hero_image": "assets/img/vicent-flor.webp",
     "subtitle": "Escriptor",
     "featured": {
       "badge": "NOVETAT 2026",
@@ -41,27 +40,46 @@
     ],
     "areas": [
       {
-        "icon": "feather",
-        "href": "/articles",
-        "title": "Articles d'Opinió",
-        "text": "Anàlisi sociològica de la realitat valenciana"
-      },
-      {
         "icon": "book-open",
-        "href": "/publicacions",
-        "title": "Publicacions",
-        "text": "Investigació acadèmica i assaig social"
+        "href": "/llibres",
+        "title": "Llibres",
+        "text": "Ficció i no ficció"
       },
       {
         "icon": "award",
-        "href": "/llibres",
-        "title": "Llibres",
-        "text": "Obres sobre identitat, cultura i societat"
+        "href": "/en-parlen",
+        "title": "En parlen",
+        "text": "Ressenyes, entrevistes i premis"
+      },
+      {
+        "icon": "feather",
+        "href": "/articles",
+        "title": "Articles",
+        "text": "Opinió i ressenyes literàries"
+      },
+      {
+        "icon": "file-text",
+        "href": "/investigacio",
+        "title": "Investigació",
+        "text": "Recerca acadèmica i assaig social"
+      },
+      {
+        "icon": "calendar",
+        "href": "/actes",
+        "title": "Actes",
+        "text": "Presentacions i clubs de lectura"
       }
     ],
     "follow": {
       "title": "Vols estar al dia?",
       "text": "Segueix l'actualitat de les publicacions, presentacions de llibres i xarrades sociològiques de Vicent Flor a través de les xarxes socials."
+    },
+    "hero": {
+      "image": "assets/img/terres-barbares-portada.webp",
+      "image_alt": "Terres bàrbares, de Vicent Flor (Edicions 62)",
+      "subtitle": "Escriptor",
+      "kicker": "Novetat 2026",
+      "lead": "Terres bàrbares, la nova novel·la de Vicent Flor, ja és a les llibreries (Edicions 62)."
     }
   },
   "site": {
@@ -94,10 +112,10 @@
   },
   "llibres": {
     "title": "Llibres",
-    "intro": "Obres de referència sobre sociologia, identitat i la realitat social valenciana",
+    "intro": "Novel·la i assaig sobre la memòria, la identitat i la societat valenciana",
     "sections": [
       {
-        "title": "Novel·les",
+        "title": "Ficció",
         "books": [
           {
             "year": "2026",
@@ -123,10 +141,11 @@
             "buy_url": "https://www.amazon.es/dp/8429779973?tag=grup62-21",
             "info_url": "https://www.grup62.cat/llibre-el-carrer-de-baix/343398"
           }
-        ]
+        ],
+        "id": "ficcio"
       },
       {
-        "title": "Assajos",
+        "title": "No ficció",
         "books": [
           {
             "year": "2024",
@@ -176,313 +195,643 @@
             "buy_url": "https://www.editorialafers.cat/ca/recerca-i-pensament/549-noves-glories-a-espanya-anticatalanisme-i-identitat-valenciana-9788418618291.html",
             "info_url": "https://www.editorialafers.cat/ca/recerca-i-pensament/549-noves-glories-a-espanya-anticatalanisme-i-identitat-valenciana-9788418618291.html"
           }
-        ]
+        ],
+        "id": "no-ficcio"
       }
     ]
-  },
-  "opinio": {
-    "title": "Articles d'opinió",
-    "intro": "Anàlisi sociològica i antropològica de l'actualitat",
-    "items": [
-      {
-        "date": "04/03/2026",
-        "tag": "Diari la veu",
-        "title": "Afonar el MuVIM per un nou museu d'art a València?",
-        "url": "https://www.diarilaveu.cat/opinio/afonar-el-muvim-per-un-nou-museu-dart-a-valencia-626587/",
-        "summary": "L'article critica el projecte polític de transformar el MuVIM i denuncia la falta d'un projecte museogràfic sòlid. Defensa el valor cultural i educatiu que el museu ha tingut durant dècades."
-      },
-      {
-        "date": "18/02/2026",
-        "tag": "Diari la veu",
-        "title": "Una armadura rovellada contra el valencià",
-        "url": "https://www.diarilaveu.cat/opinio/una-armadura-rovellada-contra-el-valencia-624858/",
-        "summary": "Reflexió sobre les estratègies polítiques i socials que continuen menystenint la llengua valenciana. L'autor critica la instrumentalització del debat lingüístic amb finalitats ideològiques."
-      },
-      {
-        "date": "04/02/2026",
-        "tag": "Diari la veu",
-        "title": "La corrupció, dinamita de la democràcia",
-        "url": "https://www.diarilaveu.cat/opinio/la-corrupcio-dinamita-de-la-democracia-622928/",
-        "summary": "L'autor examina com la corrupció erosiona la confiança en les institucions democràtiques. També connecta aquest descrèdit amb el creixement de l'extrema dreta."
-      },
-      {
-        "date": "21/01/2026",
-        "tag": "Diari la veu",
-        "title": "Els sense sostre i els sense vergonya",
-        "url": "https://www.diarilaveu.cat/opinio/els-sense-sostre-i-els-sense-vergonya-621110/",
-        "summary": "Denúncia de la situació de les persones sense llar i de les polítiques socials insuficients. L'article contraposa la vulnerabilitat dels afectats amb la indiferència institucional."
-      },
-      {
-        "date": "07/01/2026",
-        "tag": "Diari la veu",
-        "title": "El \"puto\" amo Trump (i algunes obvietats)",
-        "url": "https://www.diarilaveu.cat/opinio/el-puto-amo-trump-i-algunes-obvietats-619410/",
-        "summary": "Reflexió crítica sobre la figura de Donald Trump i la política internacional basada en la força. L'autor destaca la fragilitat de les regles democràtiques davant lideratges autoritaris."
-      },
-      {
-        "date": "24/12/2025",
-        "tag": "Diari la veu",
-        "title": "Lliçons extremenyes de l'extremisme",
-        "url": "https://www.diarilaveu.cat/opinio/llicons-extremenyes-de-lextremisme-618117/",
-        "summary": "Anàlisi del creixement de l'extrema dreta i de les seues estratègies polítiques. L'article adverteix sobre la normalització del discurs radical."
-      },
-      {
-        "date": "10/12/2025",
-        "tag": "Diari la veu",
-        "title": "Tan malament està el valencià a València?",
-        "url": "https://www.diarilaveu.cat/opinio/tan-malament-esta-el-valencia-a-valencia-616538/",
-        "summary": "Reflexió sobre l'ús social del valencià a la ciutat de València. L'autor defensa que identitat i llengua estan estretament vinculades."
-      },
-      {
-        "date": "26/11/2025",
-        "tag": "Diari la veu",
-        "title": "Una espècie contradictòria",
-        "url": "https://www.diarilaveu.cat/opinio/una-especie-contradictoria-614537/",
-        "summary": "Article que reflexiona sobre les contradiccions de les societats contemporànies. Analitza la tensió entre avenços democràtics i regressions polítiques."
-      },
-      {
-        "date": "12/11/2025",
-        "tag": "Diari la veu",
-        "title": "Un Consell en mans d'Abascal",
-        "url": "https://www.diarilaveu.cat/opinio/un-consell-en-mans-dabascal-612766/",
-        "summary": "Crítica a la influència de l'extrema dreta en la política valenciana. L'autor analitza les conseqüències d'aquesta dependència política."
-      },
-      {
-        "date": "29/10/2025",
-        "tag": "Diari la veu",
-        "title": "Els sostenidors de Mazón",
-        "url": "https://www.diarilaveu.cat/opinio/els-sostenidors-de-mazon-610639/",
-        "summary": "Reflexió sobre les complicitats polítiques que sostenen el govern valencià. L'article apunta als aliats i estructures que permeten mantenir el poder."
-      },
-      {
-        "date": "15/10/2025",
-        "tag": "Diari la veu",
-        "title": "They are here",
-        "url": "https://www.diarilaveu.cat/opinio/they-are-here%ef%bf%bc-608848/",
-        "summary": "Advertència sobre l'avenç de l'autoritarisme i la intolerància política. L'autor subratlla la necessitat de defensar els valors democràtics."
-      },
-      {
-        "date": "01/10/2025",
-        "tag": "Diari la veu",
-        "title": "Els \"antivacunes\" del valencià",
-        "url": "https://www.diarilaveu.cat/opinio/els-antivacunes-del-valencia-607052/",
-        "summary": "Comparació entre el negacionisme científic i el discurs antivalencià. L'article critica els arguments pseudocientífics contra la llengua."
-      },
-      {
-        "date": "17/09/2025",
-        "tag": "Diari la veu",
-        "title": "A Maria no li agrada llegir… ni entendre el món",
-        "url": "https://www.diarilaveu.cat/opinio/a-maria-no-li-agrada-llegir-ni-entendre-el-mon-605087/",
-        "summary": "Crítica irònica a l'antiintel·lectualisme en el debat públic. L'autor defensa la lectura i el pensament crític com a base de la ciutadania."
-      },
-      {
-        "date": "03/09/2025",
-        "tag": "Diari la veu",
-        "title": "La infelicitat dels joves",
-        "url": "https://www.diarilaveu.cat/opinio/la-infelicitat-dels-joves-603124/",
-        "summary": "Anàlisi de l'augment de l'ansietat i la frustració entre els joves. L'autor assenyala factors socials, econòmics i culturals."
-      },
-      {
-        "date": "20/08/2025",
-        "tag": "Diari la veu",
-        "title": "Desprestigiar les institucions culturals",
-        "url": "https://www.diarilaveu.cat/opinio/desprestigiar-les-institucions-culturals-601998/",
-        "summary": "L'article denuncia les estratègies de descrèdit contra institucions culturals valencianes. L'autor alerta del perill de la politització de la cultura."
-      },
-      {
-        "date": "06/08/2025",
-        "tag": "Diari la veu",
-        "title": "La presidenta cateta",
-        "url": "https://www.diarilaveu.cat/opinio/la-presidenta-cateta-599887/",
-        "summary": "Reflexió crítica sobre el lideratge polític i la banalització del discurs públic. L'article alerta de la fragilitat de la democràcia."
-      },
-      {
-        "date": "23/07/2025",
-        "tag": "Diari la veu",
-        "title": "El metge de València cremat per la Inquisició",
-        "url": "https://www.diarilaveu.cat/opinio/el-metge-de-valencia-cremat-per-la-inquisicio-597665/",
-        "summary": "Record històric d'un episodi d'intolerància religiosa a València. L'autor el relaciona amb els perills actuals del fanatisme."
-      },
-      {
-        "date": "09/07/2025",
-        "tag": "Diari la veu",
-        "title": "Espanya és una democràcia d'alta qualitat?",
-        "url": "https://www.diarilaveu.cat/opinio/espanya-es-una-democracia-dalta-qualitat-595443/",
-        "summary": "Anàlisi crítica del funcionament real de la democràcia espanyola. L'autor qüestiona la qualitat institucional del sistema."
-      },
-      {
-        "date": "25/06/2025",
-        "tag": "Diari la veu",
-        "title": "Feixisme i populisme",
-        "url": "https://www.diarilaveu.cat/opinio/feixisme-i-populisme-593221/",
-        "summary": "Reflexió sobre les relacions entre populisme contemporani i tradicions feixistes. L'article examina els seus mecanismes discursius."
-      },
-      {
-        "date": "11/06/2025",
-        "tag": "Diari la veu",
-        "title": "Un centaure greco-suec a València",
-        "url": "https://www.diarilaveu.cat/opinio/un-centaure-greco-suec-a-valencia-591009/",
-        "summary": "Retrat cultural i literari d'un escriptor europeu vinculat a València. L'article explora la seua trajectòria i influències."
-      },
-      {
-        "date": "28/05/2025",
-        "tag": "Diari la veu",
-        "title": "Candela, Sílvia i la pobresa infantil",
-        "url": "https://www.diarilaveu.cat/opinio/candela-silvia-i-la-pobresa-infantil-588887/",
-        "summary": "Reflexió sobre la pobresa infantil al País Valencià a partir de casos concrets. L'article critica la insuficiència de les polítiques socials."
-      },
-      {
-        "date": "14/05/2025",
-        "tag": "Diari la veu",
-        "title": "Passar a l'ofensiva pel valencià",
-        "url": "https://www.diarilaveu.cat/opinio/passar-a-lofensiva-pel-valencia-586776/",
-        "summary": "Defensa d'una política lingüística més decidida a favor del valencià. L'autor reclama abandonar l'actitud defensiva."
-      },
-      {
-        "date": "30/04/2025",
-        "tag": "Diari la veu",
-        "title": "El tsar Vladímir",
-        "url": "https://www.diarilaveu.cat/opinio/el-tsar-vladimir-584554/",
-        "summary": "Reflexió sobre el lideratge autoritari de Vladímir Putin i la política internacional. L'article compara aquest model amb altres autocràcies."
-      },
-      {
-        "date": "16/04/2025",
-        "tag": "Diari la veu",
-        "title": "El prestigi del valencià és transversal",
-        "url": "https://www.diarilaveu.cat/opinio/el-prestigi-del-valencia-es-transversal-582332/",
-        "summary": "L'autor defensa que el prestigi de la llengua valenciana travessa ideologies i sectors socials. Critica els intents de polititzar-la."
-      },
-      {
-        "date": "02/04/2025",
-        "tag": "Diari la veu",
-        "title": "L'extrema dreta: una anomalia del sistema democràtic?",
-        "url": "https://www.diarilaveu.cat/opinio/lextrema-dreta-una-anomalia-del-sistema-democratic-580110/",
-        "summary": "Article que analitza les causes de l'ascens de l'extrema dreta a Europa. L'autor debat si és una anomalia o una conseqüència del sistema."
-      },
-      {
-        "date": "19/03/2025",
-        "tag": "Diari la veu",
-        "title": "Ninyoles, sociòleg del valencià i del país",
-        "url": "https://www.diarilaveu.cat/opinio/ninyoles-socioleg-del-valencia-i-del-pais-578998/",
-        "summary": "Homenatge al sociòleg Rafael Ninyoles i al seu paper en l'estudi de la llengua i la societat valenciana. L'autor destaca la seua influència intel·lectual."
-      }
-    ]
-  },
-  "ressenyes": {
-    "title": "Ressenyes i Cultura",
-    "intro": "Crítiques literàries, recomanacions de llibres i anàlisi de la producció cultural contemporània.",
-    "items": [
-      {
-        "date": "06/02/2026",
-        "tag": "Ressenya llibres",
-        "title": "'Eileen. Retrat d'un matrimoni', de Miquel Berga",
-        "url": "https://www.laveudelsllibres.cat/noticia/155259/eileen-retrat-dun-matrimoni-de-miquel-berga",
-        "summary": "Ressenya del llibre de Miquel Berga dedicat a la figura d'Eileen Blair i la seua relació amb George Orwell. Analitza la dimensió personal i literària del matrimoni."
-      },
-      {
-        "date": "26/12/2025",
-        "tag": "Ressenya",
-        "title": "'Qui salva una vida', de Núria Cadenes",
-        "url": "https://www.laveudelsllibres.cat/noticia/104478/qui-salva-una-vida-de-nuria-cadenes",
-        "summary": "Ressenya de la novel·la de Núria Cadenes centrada en la memòria i la responsabilitat moral. El text destaca el poder narratiu de l'autora i el context històric que aborda."
-      },
-      {
-        "date": "05/09/2025",
-        "tag": "Ressenya",
-        "title": "'Operació Apolo. El segrest de Luis Suñer a mans d'ETA-pm', de Sergi Moyano",
-        "url": "https://www.laveudelsllibres.cat/noticia/102820/operacio-apolo-el-segrest-de-luis-suner-a-mans-deta-pm-de-sergi-moyano",
-        "summary": "Ressenya d'un llibre sobre el segrest de l'empresari Luis Suñer per ETA-pm. El text contextualitza el fet dins la història recent del País Valencià."
-      },
-      {
-        "date": "15/07/2025",
-        "tag": "Ressenya",
-        "title": "\"Senior Service. Biografia d'un editor\", de Carlo Feltrinelli",
-        "url": "https://www.laveudelsllibres.cat/noticia/101550/senior-service-biografia-dun-editor-de-carlo-feltrinelli",
-        "summary": "Ressenya de la biografia de l'editor Carlo Feltrinelli i del context polític que marcà la seua vida. Destaca el paper de l'edició en la cultura europea."
-      }
-    ]
-  },
-  "publicacions": {
-    "title": "Publicacions Acadèmiques",
-    "intro": "Investigació científica en revistes i obres col·lectives",
-    "items": [
-      {
-        "type": "Article Acadèmic",
-        "color": "blue",
-        "year": "2024",
-        "title": "Sociologia del valencianisme polític",
-        "summary": "Estudi sobre l'evolució de les bases socials del valencianisme polític en el segle XXI.",
-        "venue": "Revista Espanyola de Sociologia",
-        "url": "#"
-      },
-      {
-        "type": "Capítol de Llibre",
-        "color": "green",
-        "year": "2023",
-        "title": "Antropologia de la festa a València",
-        "summary": "Anàlisi etnogràfica dels rituals festius valencians i la seua funció en la cohesió comunitària.",
-        "venue": "Publicacions de la Universitat de València",
-        "url": "#"
-      },
-      {
-        "type": "Article Acadèmic",
-        "color": "blue",
-        "year": "2023",
-        "title": "Corrupció i cultura política",
-        "summary": "Investigació sobre la percepció social de la corrupció i el seu impacte en la cultura política valenciana.",
-        "venue": "Revista de Ciència Política",
-        "url": "#"
-      },
-      {
-        "type": "Assaig",
-        "color": "purple",
-        "year": "2022",
-        "title": "Identitats en transformació",
-        "summary": "Reflexió teòrica sobre la fluïdesa de les identitats nacionals i regionals en l'era digital.",
-        "venue": "Afers: Fulls de recerca i pensament",
-        "url": "#"
-      },
-      {
-        "type": "Informe Tècnic",
-        "color": "amber",
-        "year": "2021",
-        "title": "Gestió cultural i territori",
-        "summary": "Avaluació de l'impacte de les infraestructures culturals en el desenvolupament territorial.",
-        "venue": "Institut Valencià d'Investigacions Econòmiques",
-        "url": "#"
-      },
-      {
-        "type": "Article Acadèmic",
-        "color": "blue",
-        "year": "2021",
-        "title": "Joventut i valors a la societat post-crisi",
-        "summary": "Estudi quantitatiu sobre els canvis en els valors i les actituds de la joventut valenciana.",
-        "venue": "Revista d'Estudis de Joventut",
-        "url": "#"
-      }
-    ],
-    "note": "Per a una llista completa de les publicacions científiques i projectes d'investigació, contacteu amb l'autor."
   },
   "pages": {
     "/": {
       "title": "Vicent Flor - Escriptor",
-      "description": "Lloc web oficial de Vicent Flor, escriptor i sociòleg valencià. Llibres, articles d'opinió, ressenyes i publicacions acadèmiques."
+      "description": "Lloc web oficial de Vicent Flor, escriptor i sociòleg valencià. Llibres, articles, investigació i actes."
     },
     "/llibres": {
       "title": "Llibres - Vicent Flor",
-      "description": "Llibres de Vicent Flor: novel·les i assajos sobre la societat valenciana."
+      "description": "Llibres de Vicent Flor: novel·les (Terres bàrbares, El carrer de baix) i assajos sobre la societat valenciana."
     },
-    "/articles/opinio": {
-      "title": "Articles d'opinió i política - Vicent Flor",
-      "description": "Articles d'opinió i política de Vicent Flor sobre la realitat valenciana."
+    "/en-parlen": {
+      "title": "En parlen - Vicent Flor",
+      "description": "Ressenyes, entrevistes i premis sobre l'obra de Vicent Flor."
     },
-    "/articles/ressenyes": {
-      "title": "Ressenyes i Cultura - Vicent Flor",
-      "description": "Crítiques literàries, recomanacions de llibres i anàlisi cultural."
+    "/articles": {
+      "title": "Articles - Vicent Flor",
+      "description": "Articles d'opinió i ressenyes literàries de Vicent Flor a La Veu i La Veu dels Llibres."
     },
-    "/publicacions": {
-      "title": "Publicacions - Vicent Flor",
-      "description": "Publicacions acadèmiques i científiques de Vicent Flor en l'àmbit de la sociologia i l'antropologia."
+    "/investigacio": {
+      "title": "Investigació - Vicent Flor",
+      "description": "Publicacions acadèmiques de Vicent Flor en sociologia i ciència política: articles, capítols i tesi doctoral."
+    },
+    "/actes": {
+      "title": "Actes - Vicent Flor",
+      "description": "Presentacions de llibres i clubs de lectura amb Vicent Flor."
     }
+  },
+  "articles": {
+    "title": "Articles",
+    "intro": "Articles d'opinió i ressenyes literàries a la premsa",
+    "sections": [
+      {
+        "id": "opinio",
+        "title": "Opinió",
+        "items": [
+          {
+            "date": "04/03/2026",
+            "tag": "Diari la veu",
+            "title": "Afonar el MuVIM per un nou museu d'art a València?",
+            "url": "https://www.diarilaveu.cat/opinio/afonar-el-muvim-per-un-nou-museu-dart-a-valencia-626587/",
+            "summary": "L'article critica el projecte polític de transformar el MuVIM i denuncia la falta d'un projecte museogràfic sòlid. Defensa el valor cultural i educatiu que el museu ha tingut durant dècades."
+          },
+          {
+            "date": "18/02/2026",
+            "tag": "Diari la veu",
+            "title": "Una armadura rovellada contra el valencià",
+            "url": "https://www.diarilaveu.cat/opinio/una-armadura-rovellada-contra-el-valencia-624858/",
+            "summary": "Reflexió sobre les estratègies polítiques i socials que continuen menystenint la llengua valenciana. L'autor critica la instrumentalització del debat lingüístic amb finalitats ideològiques."
+          },
+          {
+            "date": "04/02/2026",
+            "tag": "Diari la veu",
+            "title": "La corrupció, dinamita de la democràcia",
+            "url": "https://www.diarilaveu.cat/opinio/la-corrupcio-dinamita-de-la-democracia-622928/",
+            "summary": "L'autor examina com la corrupció erosiona la confiança en les institucions democràtiques. També connecta aquest descrèdit amb el creixement de l'extrema dreta."
+          },
+          {
+            "date": "21/01/2026",
+            "tag": "Diari la veu",
+            "title": "Els sense sostre i els sense vergonya",
+            "url": "https://www.diarilaveu.cat/opinio/els-sense-sostre-i-els-sense-vergonya-621110/",
+            "summary": "Denúncia de la situació de les persones sense llar i de les polítiques socials insuficients. L'article contraposa la vulnerabilitat dels afectats amb la indiferència institucional."
+          },
+          {
+            "date": "07/01/2026",
+            "tag": "Diari la veu",
+            "title": "El \"puto\" amo Trump (i algunes obvietats)",
+            "url": "https://www.diarilaveu.cat/opinio/el-puto-amo-trump-i-algunes-obvietats-619410/",
+            "summary": "Reflexió crítica sobre la figura de Donald Trump i la política internacional basada en la força. L'autor destaca la fragilitat de les regles democràtiques davant lideratges autoritaris."
+          },
+          {
+            "date": "24/12/2025",
+            "tag": "Diari la veu",
+            "title": "Lliçons extremenyes de l'extremisme",
+            "url": "https://www.diarilaveu.cat/opinio/llicons-extremenyes-de-lextremisme-618117/",
+            "summary": "Anàlisi del creixement de l'extrema dreta i de les seues estratègies polítiques. L'article adverteix sobre la normalització del discurs radical."
+          },
+          {
+            "date": "10/12/2025",
+            "tag": "Diari la veu",
+            "title": "Tan malament està el valencià a València?",
+            "url": "https://www.diarilaveu.cat/opinio/tan-malament-esta-el-valencia-a-valencia-616538/",
+            "summary": "Reflexió sobre l'ús social del valencià a la ciutat de València. L'autor defensa que identitat i llengua estan estretament vinculades."
+          },
+          {
+            "date": "26/11/2025",
+            "tag": "Diari la veu",
+            "title": "Una espècie contradictòria",
+            "url": "https://www.diarilaveu.cat/opinio/una-especie-contradictoria-614537/",
+            "summary": "Article que reflexiona sobre les contradiccions de les societats contemporànies. Analitza la tensió entre avenços democràtics i regressions polítiques."
+          },
+          {
+            "date": "12/11/2025",
+            "tag": "Diari la veu",
+            "title": "Un Consell en mans d'Abascal",
+            "url": "https://www.diarilaveu.cat/opinio/un-consell-en-mans-dabascal-612766/",
+            "summary": "Crítica a la influència de l'extrema dreta en la política valenciana. L'autor analitza les conseqüències d'aquesta dependència política."
+          },
+          {
+            "date": "29/10/2025",
+            "tag": "Diari la veu",
+            "title": "Els sostenidors de Mazón",
+            "url": "https://www.diarilaveu.cat/opinio/els-sostenidors-de-mazon-610639/",
+            "summary": "Reflexió sobre les complicitats polítiques que sostenen el govern valencià. L'article apunta als aliats i estructures que permeten mantenir el poder."
+          },
+          {
+            "date": "15/10/2025",
+            "tag": "Diari la veu",
+            "title": "They are here",
+            "url": "https://www.diarilaveu.cat/opinio/they-are-here%ef%bf%bc-608848/",
+            "summary": "Advertència sobre l'avenç de l'autoritarisme i la intolerància política. L'autor subratlla la necessitat de defensar els valors democràtics."
+          },
+          {
+            "date": "01/10/2025",
+            "tag": "Diari la veu",
+            "title": "Els \"antivacunes\" del valencià",
+            "url": "https://www.diarilaveu.cat/opinio/els-antivacunes-del-valencia-607052/",
+            "summary": "Comparació entre el negacionisme científic i el discurs antivalencià. L'article critica els arguments pseudocientífics contra la llengua."
+          },
+          {
+            "date": "17/09/2025",
+            "tag": "Diari la veu",
+            "title": "A Maria no li agrada llegir… ni entendre el món",
+            "url": "https://www.diarilaveu.cat/opinio/a-maria-no-li-agrada-llegir-ni-entendre-el-mon-605087/",
+            "summary": "Crítica irònica a l'antiintel·lectualisme en el debat públic. L'autor defensa la lectura i el pensament crític com a base de la ciutadania."
+          },
+          {
+            "date": "03/09/2025",
+            "tag": "Diari la veu",
+            "title": "La infelicitat dels joves",
+            "url": "https://www.diarilaveu.cat/opinio/la-infelicitat-dels-joves-603124/",
+            "summary": "Anàlisi de l'augment de l'ansietat i la frustració entre els joves. L'autor assenyala factors socials, econòmics i culturals."
+          },
+          {
+            "date": "20/08/2025",
+            "tag": "Diari la veu",
+            "title": "Desprestigiar les institucions culturals",
+            "url": "https://www.diarilaveu.cat/opinio/desprestigiar-les-institucions-culturals-601998/",
+            "summary": "L'article denuncia les estratègies de descrèdit contra institucions culturals valencianes. L'autor alerta del perill de la politització de la cultura."
+          },
+          {
+            "date": "06/08/2025",
+            "tag": "Diari la veu",
+            "title": "La presidenta cateta",
+            "url": "https://www.diarilaveu.cat/opinio/la-presidenta-cateta-599887/",
+            "summary": "Reflexió crítica sobre el lideratge polític i la banalització del discurs públic. L'article alerta de la fragilitat de la democràcia."
+          },
+          {
+            "date": "23/07/2025",
+            "tag": "Diari la veu",
+            "title": "El metge de València cremat per la Inquisició",
+            "url": "https://www.diarilaveu.cat/opinio/el-metge-de-valencia-cremat-per-la-inquisicio-597665/",
+            "summary": "Record històric d'un episodi d'intolerància religiosa a València. L'autor el relaciona amb els perills actuals del fanatisme."
+          },
+          {
+            "date": "09/07/2025",
+            "tag": "Diari la veu",
+            "title": "Espanya és una democràcia d'alta qualitat?",
+            "url": "https://www.diarilaveu.cat/opinio/espanya-es-una-democracia-dalta-qualitat-595443/",
+            "summary": "Anàlisi crítica del funcionament real de la democràcia espanyola. L'autor qüestiona la qualitat institucional del sistema."
+          },
+          {
+            "date": "25/06/2025",
+            "tag": "Diari la veu",
+            "title": "Feixisme i populisme",
+            "url": "https://www.diarilaveu.cat/opinio/feixisme-i-populisme-593221/",
+            "summary": "Reflexió sobre les relacions entre populisme contemporani i tradicions feixistes. L'article examina els seus mecanismes discursius."
+          },
+          {
+            "date": "11/06/2025",
+            "tag": "Diari la veu",
+            "title": "Un centaure greco-suec a València",
+            "url": "https://www.diarilaveu.cat/opinio/un-centaure-greco-suec-a-valencia-591009/",
+            "summary": "Retrat cultural i literari d'un escriptor europeu vinculat a València. L'article explora la seua trajectòria i influències."
+          },
+          {
+            "date": "28/05/2025",
+            "tag": "Diari la veu",
+            "title": "Candela, Sílvia i la pobresa infantil",
+            "url": "https://www.diarilaveu.cat/opinio/candela-silvia-i-la-pobresa-infantil-588887/",
+            "summary": "Reflexió sobre la pobresa infantil al País Valencià a partir de casos concrets. L'article critica la insuficiència de les polítiques socials."
+          },
+          {
+            "date": "14/05/2025",
+            "tag": "Diari la veu",
+            "title": "Passar a l'ofensiva pel valencià",
+            "url": "https://www.diarilaveu.cat/opinio/passar-a-lofensiva-pel-valencia-586776/",
+            "summary": "Defensa d'una política lingüística més decidida a favor del valencià. L'autor reclama abandonar l'actitud defensiva."
+          },
+          {
+            "date": "30/04/2025",
+            "tag": "Diari la veu",
+            "title": "El tsar Vladímir",
+            "url": "https://www.diarilaveu.cat/opinio/el-tsar-vladimir-584554/",
+            "summary": "Reflexió sobre el lideratge autoritari de Vladímir Putin i la política internacional. L'article compara aquest model amb altres autocràcies."
+          },
+          {
+            "date": "16/04/2025",
+            "tag": "Diari la veu",
+            "title": "El prestigi del valencià és transversal",
+            "url": "https://www.diarilaveu.cat/opinio/el-prestigi-del-valencia-es-transversal-582332/",
+            "summary": "L'autor defensa que el prestigi de la llengua valenciana travessa ideologies i sectors socials. Critica els intents de polititzar-la."
+          },
+          {
+            "date": "02/04/2025",
+            "tag": "Diari la veu",
+            "title": "L'extrema dreta: una anomalia del sistema democràtic?",
+            "url": "https://www.diarilaveu.cat/opinio/lextrema-dreta-una-anomalia-del-sistema-democratic-580110/",
+            "summary": "Article que analitza les causes de l'ascens de l'extrema dreta a Europa. L'autor debat si és una anomalia o una conseqüència del sistema."
+          },
+          {
+            "date": "19/03/2025",
+            "tag": "Diari la veu",
+            "title": "Ninyoles, sociòleg del valencià i del país",
+            "url": "https://www.diarilaveu.cat/opinio/ninyoles-socioleg-del-valencia-i-del-pais-578998/",
+            "summary": "Homenatge al sociòleg Rafael Ninyoles i al seu paper en l'estudi de la llengua i la societat valenciana. L'autor destaca la seua influència intel·lectual."
+          }
+        ]
+      },
+      {
+        "id": "ressenyes-literaries",
+        "title": "Ressenyes literàries",
+        "items": [
+          {
+            "date": "06/02/2026",
+            "tag": "Ressenya llibres",
+            "title": "'Eileen. Retrat d'un matrimoni', de Miquel Berga",
+            "url": "https://www.laveudelsllibres.cat/noticia/155259/eileen-retrat-dun-matrimoni-de-miquel-berga",
+            "summary": "Ressenya del llibre de Miquel Berga dedicat a la figura d'Eileen Blair i la seua relació amb George Orwell. Analitza la dimensió personal i literària del matrimoni."
+          },
+          {
+            "date": "26/12/2025",
+            "tag": "Ressenya",
+            "title": "'Qui salva una vida', de Núria Cadenes",
+            "url": "https://www.laveudelsllibres.cat/noticia/104478/qui-salva-una-vida-de-nuria-cadenes",
+            "summary": "Ressenya de la novel·la de Núria Cadenes centrada en la memòria i la responsabilitat moral. El text destaca el poder narratiu de l'autora i el context històric que aborda."
+          },
+          {
+            "date": "05/09/2025",
+            "tag": "Ressenya",
+            "title": "'Operació Apolo. El segrest de Luis Suñer a mans d'ETA-pm', de Sergi Moyano",
+            "url": "https://www.laveudelsllibres.cat/noticia/102820/operacio-apolo-el-segrest-de-luis-suner-a-mans-deta-pm-de-sergi-moyano",
+            "summary": "Ressenya d'un llibre sobre el segrest de l'empresari Luis Suñer per ETA-pm. El text contextualitza el fet dins la història recent del País Valencià."
+          },
+          {
+            "date": "15/07/2025",
+            "tag": "Ressenya",
+            "title": "\"Senior Service. Biografia d'un editor\", de Carlo Feltrinelli",
+            "url": "https://www.laveudelsllibres.cat/noticia/101550/senior-service-biografia-dun-editor-de-carlo-feltrinelli",
+            "summary": "Ressenya de la biografia de l'editor Carlo Feltrinelli i del context polític que marcà la seua vida. Destaca el paper de l'edició en la cultura europea."
+          }
+        ]
+      }
+    ]
+  },
+  "en_parlen": {
+    "title": "En parlen",
+    "intro": "Què es diu de l'obra de Vicent Flor: ressenyes, entrevistes i premis",
+    "sections": [
+      {
+        "id": "ressenyes",
+        "title": "Ressenyes",
+        "items": [
+          {
+            "date": "11/03/2026",
+            "tag": "VilaWeb",
+            "title": "«Sobre les terres bàrbares», de Núria Cadenes",
+            "url": "https://www.vilaweb.cat/noticies/sobre-les-terres-barbares/",
+            "summary": "Núria Cadenes recomana Terres bàrbares, una novel·la que barreja fets reals i ficció sobre la memòria i la dificultat de la veritat a València."
+          }
+        ]
+      },
+      {
+        "id": "entrevistes",
+        "title": "Entrevistes",
+        "items": [
+          {
+            "date": "15/11/2023",
+            "tag": "VilaWeb",
+            "title": "Vicent Flor: «Extracció colonial de rendes, això passa al País Valencià»",
+            "url": "https://www.vilaweb.cat/noticies/vicent-flor-extraccio-colonial-rendes-pais-valencia/",
+            "summary": "Entrevista d'Andreu Barnils en acabar l'etapa al capdavant de la Institució Alfons el Magnànim: finançament, anticatalanisme i blaverisme."
+          },
+          {
+            "date": "2018",
+            "tag": "Caràcters",
+            "title": "Entrevista a Vicent Flor",
+            "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6493406",
+            "summary": "Entrevista de Carles Fenollosa a la revista Caràcters (núm. 83)."
+          },
+          {
+            "date": "2012",
+            "tag": "Caràcters",
+            "title": "«El blaverisme ha estat un dels factors clau que han donat la majoria social al PP»",
+            "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3962416",
+            "summary": "Entrevista d'Antoni Rubio a la revista Caràcters (núm. 58)."
+          }
+        ]
+      },
+      {
+        "id": "premis",
+        "title": "Premis i guardons",
+        "items": [
+          {
+            "date": "2021",
+            "tag": "Premi Joanot Martorell",
+            "title": "El carrer de baix",
+            "url": "https://www.grup62.cat/llibre-el-carrer-de-baix/343398",
+            "summary": "Premi Joanot Martorell de narrativa 2021 per la novel·la El carrer de baix (Edicions 62, 2022)."
+          }
+        ]
+      }
+    ]
+  },
+  "actes": {
+    "title": "Actes",
+    "intro": "Presentacions de llibres i trobades amb clubs de lectura",
+    "sections": [
+      {
+        "id": "presentacions",
+        "title": "Presentacions",
+        "items": []
+      },
+      {
+        "id": "clubs-de-lectura",
+        "title": "Clubs de lectura",
+        "items": []
+      }
+    ],
+    "empty": "Pròximament publicarem ací les pròximes dates.",
+    "contact": "Vols organitzar una presentació o una trobada amb el teu club de lectura? Escriu a "
+  },
+  "investigacio": {
+    "title": "Investigació",
+    "intro": "Articles acadèmics, capítols de llibre i tesi doctoral en sociologia i ciència política",
+    "items": [
+      {
+        "type": "Capítol de llibre",
+        "title": "Dominació i resistència cultural en el camp de la creació literària al País Valencià",
+        "venue": "Cultura literària i resiliència al País Valencià",
+        "year": "2024",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=10389791",
+        "color": "green"
+      },
+      {
+        "type": "Article de revista",
+        "title": "L'anticatalanisme al País Valencià, de nou",
+        "venue": "Política & prosa, núm. 62",
+        "year": "2023",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9232966",
+        "color": "blue"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "Una sociología con un ojo en el mundo y otro en su propio entorno: la sociedad valenciana en la obra de Antonio Ariño",
+        "venue": "La omnivoridad sociológica",
+        "year": "2023",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9229158",
+        "color": "green"
+      },
+      {
+        "type": "Article de revista",
+        "title": "Un gran escriptor anomenat Joan Fuster",
+        "venue": "Política & prosa, núm. 45-46",
+        "year": "2022",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=8526023",
+        "color": "blue"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "¿Hay anticatalanismo en España?",
+        "venue": "Contra los lugares comunes",
+        "year": "2022",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=8928426",
+        "color": "green"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "Cultural White Elephants in the Creative City (amb Joaquim Rius Ulldemolins)",
+        "venue": "The Hidden Side of the Creative City",
+        "year": "2022",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9202868",
+        "color": "green"
+      },
+      {
+        "type": "Article de revista",
+        "title": "Once para miles. Fútbol, poder e identidades colectivas en España (1900-2020)",
+        "venue": "Sociología Histórica, vol. 11, núm. 1",
+        "year": "2021",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=8092378",
+        "color": "blue"
+      },
+      {
+        "type": "Article de revista",
+        "title": "La cultura com a pont entre Catalunya i el País Valencià",
+        "venue": "Política & prosa, núm. 26",
+        "year": "2020",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7692937",
+        "color": "blue"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "Les complexes relacions entre Catalunya i el País Valencià: una perspectiva sociològica (amb Joaquim Rius Ulldemolins)",
+        "venue": "Societat catalana, 2016-2017",
+        "year": "2020",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9169411",
+        "color": "green"
+      },
+      {
+        "type": "Article de revista",
+        "title": "Els reptes de la cultura com a professió",
+        "venue": "Futura, núm. 36",
+        "year": "2019",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6990711",
+        "color": "blue"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "«Malos tiempos para la autonomía»: autogoverns i neocentralisme al Regne d'Espanya",
+        "venue": "Els valencians, poble d'Europa",
+        "year": "2019",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7112149",
+        "color": "green"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "La única «lengua común» y «de encuentro»: el nacionalismo español y el castellano (1978-2018)",
+        "venue": "No sólo cívica",
+        "year": "2018",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6665698",
+        "color": "green"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "El Madrid autonòmic. La construcció de la «capital total» de la nació espanyola",
+        "venue": "Inventar la nació",
+        "year": "2017",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6272636",
+        "color": "green"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "La dominación simbólica en el País Valenciano: un himno para una región de España",
+        "venue": "Himnos y canciones",
+        "year": "2016",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5756031",
+        "color": "green"
+      },
+      {
+        "type": "Article de revista",
+        "title": "Un elefant gris a València. Els atzucacs de la política cultural valenciana. El cas del MuVIM (1997-2015)",
+        "venue": "Arxius de Ciències Socials, núm. 33",
+        "year": "2015",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5565251",
+        "color": "blue"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "Democracia y participación ciudadana en las sociedades de modernidad avanzada: la demanda y la oferta",
+        "venue": "Los retos del gobierno local tras la reforma de 2013",
+        "year": "2015",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5355282",
+        "color": "green"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "De espectadores a ciudadanos: los públicos de los museos en el País Valenciano",
+        "venue": "Navegando entre dos siglos (1978-2008)",
+        "year": "2015",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5479307",
+        "color": "green"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "El regionalismo banal y la construcción de la identidad valenciana autonómica",
+        "venue": "Pensar con la historia desde el siglo XXI",
+        "year": "2015",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5111894",
+        "color": "green"
+      },
+      {
+        "type": "Article de revista",
+        "title": "De país a comunitat. Valencianisme polític i regionalisme",
+        "venue": "Afers, vol. 29, núm. 79",
+        "year": "2014",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5028667",
+        "color": "blue"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "Autodeterminación en las sociedades modernas: los Estados-Nación y la democracia",
+        "venue": "Conceptos nómadas: Auto-determinación",
+        "year": "2014",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4832726",
+        "color": "green"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "«Igual que Franco pero al revés»: una aproximación sociológica al anticatalanismo en la España autonómica",
+        "venue": "Naciones y estado: la cuestión española",
+        "year": "2014",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4889520",
+        "color": "green"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "Estructura social, cultura política y valores en la sociedad valenciana",
+        "venue": "El sistema político y administrativo valenciano",
+        "year": "2013",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4236783",
+        "color": "green"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "Trencar per mantenir l'hegemonia del castellà. Secessionisme lingüístic i identitat valenciana",
+        "venue": "Nació i identitats: pensar el País Valencià",
+        "year": "2013",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7118790",
+        "color": "green"
+      },
+      {
+        "type": "Article de revista",
+        "title": "Nosaltres, els «antivalencians». Les primeres reaccions antifusterianes i els precedents directes de l'anticatalanisme «blaver» (1962-1974)",
+        "venue": "Afers, vol. 27, núm. 71-72",
+        "year": "2012",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3958649",
+        "color": "blue"
+      },
+      {
+        "type": "Article de revista",
+        "title": "No només onze contra onze. El futbol i la identitat valenciana",
+        "venue": "L'Espill, núm. 42",
+        "year": "2012",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4206629",
+        "color": "blue"
+      },
+      {
+        "type": "Article de revista",
+        "title": "«Llengua valenciana, mai catalana». Sécessionnisme linguistique et revitalisation linguistique au Pays valencien",
+        "venue": "Lengas, núm. 72",
+        "year": "2012",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4353842",
+        "color": "blue"
+      },
+      {
+        "type": "Article de revista",
+        "title": "La dominació simbòlica a casa nostra",
+        "venue": "Caràcters, núm. 56",
+        "year": "2011",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3768632",
+        "color": "blue"
+      },
+      {
+        "type": "Article de revista",
+        "title": "La torre (d'ivori) del valencianisme",
+        "venue": "Caràcters, núm. 54",
+        "year": "2011",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3422323",
+        "color": "blue"
+      },
+      {
+        "type": "Article de revista",
+        "title": "Les complexes relacions entre valencians i catalans",
+        "venue": "Nexe: debats valencians, núm. 8",
+        "year": "2011",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3606213",
+        "color": "blue"
+      },
+      {
+        "type": "Article de revista",
+        "title": "El regionalisme anticatalanista i la construcció de la identitat valenciana autonòmica",
+        "venue": "Quaderns de ciències socials, núm. 19",
+        "year": "2011",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4235541",
+        "color": "blue"
+      },
+      {
+        "type": "Article de revista",
+        "title": "El «capgirament». La irrupció del blaverisme",
+        "venue": "Afers, vol. 25, núm. 67",
+        "year": "2010",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3359615",
+        "color": "blue"
+      },
+      {
+        "type": "Article de revista",
+        "title": "La instrumentalització mediàtica de la identitat valenciana: el discurs anticatalanista de Las Provincias (1978-1999)",
+        "venue": "Arxius de Ciències Socials, núm. 23",
+        "year": "2010",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3679143",
+        "color": "blue"
+      },
+      {
+        "type": "Article de revista",
+        "title": "«Cap exposició sense reflexió»: museus i investigació social",
+        "venue": "Revista valenciana d'etnologia, núm. 5",
+        "year": "2010",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3415027",
+        "color": "blue"
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "El discurs diferenciacionista valencià: la Generalitat Valenciana i el regionalisme banal",
+        "venue": "Políticas y ciudadanía: miradas antropológicas",
+        "year": "2010",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7009184",
+        "color": "green"
+      },
+      {
+        "type": "Tesi doctoral",
+        "title": "L'anticatalanisme al País Valencià. Identitat i reproducció social del discurs del «blaverisme»",
+        "venue": "Tesi doctoral, Universitat de València (dir. Antonio Ariño)",
+        "year": "2009",
+        "url": "https://dialnet.unirioja.es/servlet/tesis?codigo=126025",
+        "color": "purple"
+      },
+      {
+        "type": "Article de revista",
+        "title": "Democracia y urbanismo",
+        "venue": "Lars: cultura y ciudad, núm. 3",
+        "year": "2006",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=2186845",
+        "color": "blue"
+      }
+    ],
+    "dialnet": {
+      "text": "Vicent Flor en Dialnet",
+      "url": "https://dialnet.unirioja.es/servlet/autor?codigo=1938951"
+    }
+  },
+  "redirects": {
+    "/articles/opinio": "/articles#opinio",
+    "/articles/ressenyes": "/articles#ressenyes-literaries",
+    "/publicacions": "/investigacio"
   }
 }

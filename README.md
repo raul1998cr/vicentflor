@@ -1,0 +1,32 @@
+# vicentflor.com
+
+Web estàtica de Vicent Flor, publicada amb GitHub Pages a https://vicentflor.com.
+Substitueix la web anterior feta amb Hostinger Horizons.
+
+## Com està feta
+
+Les pàgines HTML es generen amb un script de Python, sense dependències:
+
+```
+python3 src/build.py
+```
+
+- `src/content.json`: tots els textos i dades (llibres, ressenyes, entrevistes, premis, articles, investigació, actes, xarxes socials i títols de cada pàgina).
+- `src/icons.json`: icones SVG.
+- `src/build.py`: genera `index.html`, `/llibres/`, `/en-parlen/`, `/articles/`, `/investigacio/`, `/actes/`, `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt` i les redireccions de les adreces antigues (`/publicacions`, `/articles/opinio`, `/articles/ressenyes`).
+
+Per a afegir un article, una ressenya o un acte: afegir una entrada a la llista corresponent de `src/content.json`, executar l'script i pujar també els HTML generats.
+
+Format d'una entrada (articles, en parlen, actes):
+
+```json
+{"date": "04/03/2026", "tag": "Diari La Veu", "title": "Títol", "url": "https://...", "summary": "Resum breu."}
+```
+
+## Recursos
+
+- `assets/styles.css`: CSS de Tailwind de la web original (no s'edita).
+- `assets/site.css`: estils propis i classes noves.
+- `assets/main.js`: menú mòbil, capçalera en fer scroll i animacions.
+- `assets/img/`: portades i imatges (WebP).
+- `CNAME`: domini personalitzat de GitHub Pages.
