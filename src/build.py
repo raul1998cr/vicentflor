@@ -315,7 +315,8 @@ def home():
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="about-grid">
       <figure class="about-photo" data-reveal>
-        <img src="/assets/img/vicent-flor-retrat.webp" alt="Retrat de Vicent Flor" width="600" height="712" loading="lazy">
+        <div class="about-frame"><img src="/assets/img/vicent-flor-retrat.webp?v=2" alt="Retrat de Vicent Flor" width="640" height="720" loading="lazy"></div>
+        <figcaption>Foto: Germán Caballero</figcaption>
       </figure>
       <div class="about-text" data-reveal>
         <h2 class="section-kicker">Sobre l'autor</h2>

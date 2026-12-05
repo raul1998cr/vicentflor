@@ -136,7 +136,8 @@ mark.hl { background: #fed7aa; color: inherit; border-radius: 2px; padding: 0 1p
 .about-section { background: #fff; padding: 5.5rem 0; border-top: 1px solid #f0f0f0; }
 .about-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; align-items: center; }
 .about-photo { position: relative; margin: 0; max-width: 26rem; justify-self: center; width: 100%; }
-.about-photo::before { content: ""; position: absolute; inset: 1.25rem -1.25rem -1.25rem 1.25rem; border-radius: 1.25rem;
+.about-frame { position: relative; }
+.about-frame::before { content: ""; position: absolute; inset: 1.25rem -1.25rem -1.25rem 1.25rem; border-radius: 1.25rem;
   background: linear-gradient(135deg, #fdba74, #f97316); z-index: 0; }
 .about-photo img { position: relative; z-index: 1; width: 100%; height: auto; display: block; border-radius: 1.25rem;
   box-shadow: 0 20px 40px -18px rgba(0,0,0,.35); }
@@ -150,3 +151,4 @@ mark.hl { background: #fed7aa; color: inherit; border-radius: 2px; padding: 0 1p
 .about-fact p { font-size: .9rem; line-height: 1.55; color: #525252; }
 @media (max-width: 1023px) { .about-grid { grid-template-columns: 1fr; gap: 3rem; } .about-photo { max-width: 20rem; } }
 @media (max-width: 639px) { .about-facts { grid-template-columns: 1fr; } .about-lead { font-size: 1.2rem; } .about-section { padding: 4rem 0; } }
+.about-photo figcaption { position: relative; z-index: 1; margin-top: 1.9rem; font-size: .8rem; color: #a3a3a3; text-align: right; }
