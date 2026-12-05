@@ -473,6 +473,121 @@ def article_filters():
 </div>'''
 
 
+MONTHS = ["gener", "febrer", "març", "abril", "maig", "juny", "juliol", "agost",
+          "setembre", "octubre", "novembre", "desembre"]
+
+
+def parse_ddmmyyyy(sdate):
+    try:
+        return datetime.datetime.strptime(sdate, "%d/%m/%Y").date()
+    except (TypeError, ValueError):
+        return None
+
+
+def nice_date(sdate):
+    d = parse_ddmmyyyy(sdate)
+    if not d:
+        return sdate or ""
+    m = MONTHS[d.month - 1]
+    de = "d'" if m[0] in "aeiou" else "de "
+    return f"{d.day} {de}{m} de {d.year}"
+
+
+def articles_page():
+    A = C["articles"]
+    labels = {t["id"]: t["label"] for t in A["topics"]}
+    all_items = []
+    for sec in A["sections"]:
+        for it in sec["items"]:
+            all_items.append((sec, it))
+    all_items.sort(key=lambda x: parse_ddmmyyyy(x[1]["date"]) or datetime.date(1900, 1, 1), reverse=True)
+
+    # 1) L'últim article de cada mitjà
+    feats = []
+    for sec in A["sections"]:
+        if not sec["items"]:
+            continue
+        it = max(sec["items"], key=lambda i: parse_ddmmyyyy(i["date"]) or datetime.date(1900, 1, 1))
+        tops = topics_for(it)
+        tags = "".join(f'<span class="feat-topic">#{e(labels[t])}</span>' for t in tops[:2])
+        feats.append(f"""
+<a {ext(it["url"])} class="feat-card outlet-{sec["id"]}" data-reveal>
+  <div class="feat-head">
+    <span class="feat-outlet">{e(sec["title"])}</span>
+    <span class="feat-kind">{e(sec.get("note", ""))}</span>
+  </div>
+  <div class="feat-body">
+    <time class="feat-date">{e(nice_date(it["date"]))}</time>
+    <h3 class="feat-title">{e(it["title"])}</h3>
+    <p class="feat-summary">{e(it["summary"])}</p>
+    <div class="feat-foot"><div class="feat-topics">{tags}</div><span class="feat-read">Llegir {icon("arrow-right", 18)}</span></div>
+  </div>
+</a>""")
+
+    # 2) Llista completa, agrupada per anys
+    outlet_chips = '<button type="button" class="filter-chip is-active" data-outlet="">Tots els mitjans</button>' + "".join(
+        f'<button type="button" class="filter-chip outlet-chip outlet-{sec["id"]}" data-outlet="{sec["id"]}">{e(sec["title"])} <span>{len(sec["items"])}</span></button>'
+        for sec in A["sections"] if sec["items"])
+    counts = {t["id"]: 0 for t in A["topics"]}
+    for _, it in all_items:
+        for t in topics_for(it):
+            counts[t] += 1
+    topic_chips = '<button type="button" class="filter-chip is-active" data-filter="">Tots els temes</button>' + "".join(
+        f'<button type="button" class="filter-chip" data-filter="{t["id"]}">{e(t["label"])} <span>{counts[t["id"]]}</span></button>'
+        for t in A["topics"] if counts[t["id"]])
+
+    groups = []
+    current = None
+    cards = []
+    def flush():
+        if current is not None:
+            groups.append(f'<section class="year-group" data-article-section><h3 class="year-title">{current}</h3><div class="article-grid">{"".join(cards)}</div></section>')
+    for sec, it in all_items:
+        d = parse_ddmmyyyy(it["date"])
+        year = d.year if d else "Altres"
+        if year != current:
+            flush()
+            current = year
+            cards = []
+        tops = topics_for(it)
+        search = fold(" ".join([it["title"], it["summary"], sec["title"]] + [labels[t] for t in tops]))
+        chips = "".join(f'<button type="button" class="topic-chip" data-topic="{t}">#{e(labels[t])}</button>' for t in tops)
+        cards.append(f"""
+<article class="a-card outlet-{sec["id"]}" data-article data-outlet="{sec["id"]}" data-topics="{" ".join(tops)}" data-search="{e(search)}">
+  <div class="a-meta"><span class="a-outlet">{e(sec["title"])}</span><time>{e(nice_date(it["date"]))}</time></div>
+  <h4 class="a-title"><a {ext(it["url"])}>{e(it["title"])}</a></h4>
+  <p class="a-summary">{e(it["summary"])}</p>
+  {'<div class="topic-chips">' + chips + '</div>' if chips else ''}
+</article>""")
+    flush()
+
+    body = f"""<div class="min-h-screen bg-neutral-50 pt-32 pb-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    {page_header(A["title"], A["intro"], mb="mb-12")}
+    <section class="feat-section" aria-labelledby="ultims">
+      <h2 id="ultims" class="section-kicker">Últims articles</h2>
+      <div class="feat-grid">{"".join(feats)}</div>
+    </section>
+    <section aria-labelledby="tots">
+      <h2 id="tots" class="section-kicker">Tots els articles</h2>
+      <div class="article-filters" id="filtres">
+        <label class="search-box">
+          {icon("search", 20)}
+          <input type="search" id="article-search" placeholder="Cerca: MuVIM, pobresa, Vox…" autocomplete="off" aria-label="Cerca als articles">
+        </label>
+        <div class="filter-row"><span class="filter-label">Mitjà</span><div class="filter-chips" role="group" aria-label="Filtra per mitjà">{outlet_chips}</div></div>
+        <div class="filter-row"><span class="filter-label">Tema</span><div class="filter-chips" role="group" aria-label="Filtra per tema">{topic_chips}</div></div>
+        <p class="filter-status" id="filter-status" aria-live="polite"></p>
+        <p class="filter-empty" id="filter-empty" hidden>Cap article coincideix amb la cerca. Prova amb una altra paraula o tria «Tots».</p>
+      </div>
+      {"".join(groups)}
+    </section>
+    {connect_block()}
+  </div>
+</div>"""
+    return page("/articles", body)
+
+
 def sectioned_page(key, path, icons, empty=None, footer_html=""):
     P = C[key]
     secs = []
@@ -580,9 +695,7 @@ def main():
     write("llibres/index.html", books())
     write("en-parlen/index.html", sectioned_page(
         "en_parlen", "/en-parlen", {"ressenyes": "feather", "entrevistes": "user", "premis": "award"}))
-    write("articles/index.html", sectioned_page(
-        "articles", "/articles", {"la-veu": "pen-tool", "eldiario": "feather", "la-veu-dels-llibres": "book-open"},
-        "Pròximament."))
+    write("articles/index.html", articles_page())
     write("investigacio/index.html", research())
     A = C["actes"]
     contact = (f'<p class="text-center text-lg text-neutral-600 mt-16">{e(A["contact"])}'

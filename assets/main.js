@@ -42,17 +42,17 @@
   }
 })();
 
-// Articles: filtre per tema i cerca per paraula clau (sense accents).
+// Articles: filtres per mitjà i tema, i cerca per paraula clau (sense accents).
 (function () {
   var input = document.getElementById('article-search');
   if (!input) return;
   var cards = [].slice.call(document.querySelectorAll('[data-article]'));
-  var sections = [].slice.call(document.querySelectorAll('[data-article-section]'));
-  var chips = [].slice.call(document.querySelectorAll('.filter-chip'));
+  var groups = [].slice.call(document.querySelectorAll('[data-article-section]'));
+  var topicChips = [].slice.call(document.querySelectorAll('.filter-chip[data-filter]'));
+  var outletChips = [].slice.call(document.querySelectorAll('.filter-chip[data-outlet]'));
   var status = document.getElementById('filter-status');
   var empty = document.getElementById('filter-empty');
-  var subnav = document.querySelectorAll('nav[aria-label="Subseccions"] a');
-  var topic = '';
+  var topic = '', outlet = '';
   function fold(s) {
     return (s || '').toLowerCase().replace(/’/g, "'").normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
@@ -60,35 +60,31 @@
     var words = fold(input.value).split(/\s+/).filter(Boolean);
     var shown = 0;
     cards.forEach(function (c) {
-      var okTopic = !topic || (' ' + c.dataset.topics + ' ').indexOf(' ' + topic + ' ') >= 0;
-      var hay = c.dataset.search;
-      var okText = words.every(function (w) { return hay.indexOf(w) >= 0; });
-      var ok = okTopic && okText;
+      var ok = (!topic || (' ' + c.dataset.topics + ' ').indexOf(' ' + topic + ' ') >= 0) &&
+               (!outlet || c.dataset.outlet === outlet) &&
+               words.every(function (w) { return c.dataset.search.indexOf(w) >= 0; });
       c.classList.toggle('is-hidden', !ok);
-      if (ok) { shown++; c.classList.add('is-visible'); }
+      if (ok) shown++;
     });
-    sections.forEach(function (s) {
-      var any = s.querySelector('[data-article]:not(.is-hidden)');
-      var hasCards = s.querySelector('[data-article]');
-      s.classList.toggle('is-hidden', !!hasCards && !any);
-      for (var i = 0; i < subnav.length; i++) {
-        if (subnav[i].getAttribute('href') === '#' + s.id) subnav[i].hidden = !!hasCards && !any;
-      }
-    });
-    chips.forEach(function (ch) { ch.classList.toggle('is-active', ch.dataset.filter === topic); });
-    var filtering = topic || words.length;
-    status.textContent = filtering ? (shown === 1 ? '1 article' : shown + ' articles') : '';
+    groups.forEach(function (g) { g.classList.toggle('is-hidden', !g.querySelector('[data-article]:not(.is-hidden)')); });
+    topicChips.forEach(function (ch) { ch.classList.toggle('is-active', ch.dataset.filter === topic); });
+    outletChips.forEach(function (ch) { ch.classList.toggle('is-active', ch.dataset.outlet === outlet); });
+    status.textContent = (shown === 1 ? '1 article' : shown + ' articles') + (topic || outlet || words.length ? ' amb aquests filtres' : '');
     empty.hidden = shown !== 0;
     if (updateUrl && window.history && history.replaceState) {
       var p = new URLSearchParams();
+      if (outlet) p.set('mitja', outlet);
       if (topic) p.set('tema', topic);
       if (input.value.trim()) p.set('q', input.value.trim());
       var qs = p.toString();
-      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
     }
   }
-  chips.forEach(function (ch) {
+  topicChips.forEach(function (ch) {
     ch.addEventListener('click', function () { topic = ch.dataset.filter === topic ? '' : ch.dataset.filter; apply(true); });
+  });
+  outletChips.forEach(function (ch) {
+    ch.addEventListener('click', function () { outlet = ch.dataset.outlet === outlet ? '' : ch.dataset.outlet; apply(true); });
   });
   document.addEventListener('click', function (ev) {
     var t = ev.target.closest && ev.target.closest('.topic-chip');
@@ -100,6 +96,13 @@
   input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(function () { apply(true); }, 120); });
   var params = new URLSearchParams(location.search);
   topic = params.get('tema') || '';
+  outlet = params.get('mitja') || '';
   input.value = params.get('q') || '';
+  // Adreces antigues (/articles#la-veu...) obrin la llista filtrada per mitjà.
+  var h = location.hash.replace('#', '');
+  if (h && document.querySelector('.filter-chip[data-outlet="' + h + '"]')) {
+    outlet = h;
+    setTimeout(function () { document.getElementById('filtres').scrollIntoView(); }, 50);
+  }
   apply(false);
 })();
