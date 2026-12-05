@@ -1,0 +1,43 @@
+name: Actualitza articles
+
+# Cada divendres busca articles nous de Vicent Flor (Diari La Veu, elDiario.es i
+# La Veu dels Llibres), els afegeix a la web i la publica.
+on:
+  schedule:
+    - cron: "0 7 * * 5"   # divendres a les 07:00 UTC (08:00 o 09:00 a València)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualitza-articles
+  cancel-in-progress: false
+
+jobs:
+  actualitza:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Busca articles nous
+        run: python3 src/update_articles.py
+
+      - name: Regenera la web
+        run: python3 src/build.py
+
+      - name: Publica els canvis
+        run: |
+          if git diff --quiet -- src/content.json; then
+            echo "No hi ha articles nous."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Articles nous ($(date -u +%Y-%m-%d))"
+          git push

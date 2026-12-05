@@ -30,3 +30,11 @@ Format d'una entrada (articles, en parlen, actes):
 - `assets/main.js`: menú mòbil, capçalera en fer scroll i animacions.
 - `assets/img/`: portades i imatges (WebP).
 - `CNAME`: domini personalitzat de GitHub Pages.
+
+## Articles automàtics
+
+Cada divendres, l'automatització `.github/workflows/actualitza-articles.yml` executa
+`src/update_articles.py`, que llig els articles nous de Vicent Flor a Diari La Veu
+(canal RSS de l'autor), La Veu dels Llibres i elDiario.es, els afegeix a la secció
+corresponent de `/articles` i publica la web. També es pot llançar a mà des de la
+pestanya Actions › Actualitza articles › Run workflow.

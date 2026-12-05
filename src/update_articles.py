@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""Busca articles nous de Vicent Flor als mitjans on publica i els afegeix a
+src/content.json, a la secció de la pàgina /articles que correspon a cada mitjà.
+
+Ús:  python3 src/update_articles.py        (després: python3 src/build.py)
+
+Fonts (definides a src/content.json > articles > sections > source):
+  - diarilaveu:  canal RSS de l'autor a Diari La Veu (articles d'opinió)
+  - laveudelsllibres: enllaços a La Veu dels Llibres de la pàgina d'autor de Diari La Veu
+  - eldiario:    pàgina d'autor a elDiario.es (Comunitat Valenciana)
+
+Per a cada article nou es llegeix la pàgina i se n'agafa el títol, la data i la
+descripció (meta description). No necessita dependències ni claus.
+"""
+import datetime
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONTENT = os.path.join(ROOT, "src", "content.json")
+UA = "Mozilla/5.0 (compatible; vicentflor.com-actualitzador/1.0; +https://vicentflor.com)"
+
+# Fins on es mira enrere la primera vegada (per a completar la llista).
+BACKFILL_SINCE = datetime.date(2025, 1, 1)
+
+
+def fetch(url, tries=3):
+    last = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ca,es;q=0.8"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.geturl(), r.read().decode("utf-8", "replace")
+        except Exception as ex:  # noqa: BLE001
+            last = ex
+            time.sleep(2 + 3 * i)
+    raise RuntimeError(f"No s'ha pogut llegir {url}: {last}")
+
+
+def meta(page, *names):
+    for n in names:
+        for pat in (rf'<meta[^>]+(?:property|name)=["\']{re.escape(n)}["\'][^>]*content=["\']([^"\']*)["\']',
+                    rf'<meta[^>]+content=["\']([^"\']*)["\'][^>]*(?:property|name)=["\']{re.escape(n)}["\']'):
+            m = re.search(pat, page, re.I)
+            if m and m.group(1).strip():
+                return html.unescape(m.group(1)).strip()
+    return ""
+
+
+def clean_title(t):
+    t = re.sub(r"\s*[|\-–]\s*(Diari La Veu|La Veu dels Llibres|elDiario\.es|eldiario\.es).*$", "", t, flags=re.I)
+    return t.strip()
+
+
+def shorten(s, n=260):
+    s = re.sub(r"\s+", " ", s or "").strip()
+    if len(s) <= n:
+        return s
+    cut = s[:n].rsplit(" ", 1)[0].rstrip(",;:")
+    return cut + "…"
+
+
+def parse_date(s):
+    if not s:
+        return None
+    s = s.strip()
+    try:
+        return datetime.datetime.fromisoformat(s.replace("Z", "+00:00")).date()
+    except ValueError:
+        pass
+    try:
+        return parsedate_to_datetime(s).date()
+    except (TypeError, ValueError):
+        return None
+
+
+def norm(url):
+    url = url.split("#")[0].split("?")[0].rstrip("/").lower()
+    return re.sub(r"^https?://(www\.)?", "", url)
+
+
+def article_details(url, fallback_title="", fallback_date=None, fallback_desc=""):
+    final, page = fetch(url)
+    title = clean_title(meta(page, "og:title", "twitter:title") or fallback_title)
+    if not title:
+        m = re.search(r"<title>(.*?)</title>", page, re.S | re.I)
+        title = clean_title(html.unescape(m.group(1))) if m else url
+    d = parse_date(meta(page, "article:published_time", "date", "DC.date.issued")) or fallback_date
+    if not d:
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', page)
+        d = parse_date(m.group(1)) if m else None
+    desc = meta(page, "og:description", "description", "twitter:description") or fallback_desc
+    return {"url": final if final.startswith("http") else url, "title": title, "date": d, "summary": shorten(desc)}
+
+
+# ------------------------------------------------------------------ fonts
+
+def source_diarilaveu(since):
+    """Canal RSS de l'autor (paginat amb ?paged=N)."""
+    out = []
+    for page_no in range(1, 15):
+        url = "https://www.diarilaveu.cat/author/vicent-flor/feed/" + (f"?paged={page_no}" if page_no > 1 else "")
+        try:
+            _, xml = fetch(url)
+        except RuntimeError as ex:
+            if page_no == 1:
+                raise
+            print("  (fi del canal)", ex)
+            break
+        root = ET.fromstring(xml.encode("utf-8"))
+        items = root.findall("./channel/item")
+        if not items:
+            break
+        oldest = None
+        for it in items:
+            d = parse_date(it.findtext("pubDate"))
+            oldest = d if oldest is None or (d and d < oldest) else oldest
+            desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
+            desc = re.sub(r"\s*The post .*$", "", desc).strip()
+            out.append({"url": it.findtext("link").strip(), "title": html.unescape(it.findtext("title") or "").strip(),
+                        "date": d, "summary": shorten(desc), "_fetch": False})
+        if oldest and oldest < since:
+            break
+    return out
+
+
+def source_laveudelsllibres(since):
+    """Enllaços a La Veu dels Llibres que surten a la pàgina d'autor de Diari La Veu."""
+    _, page = fetch("https://www.diarilaveu.cat/author/vicent-flor/")
+    links = []
+    for m in re.finditer(r'href=["\'](https?://(?:www\.)?(?:laveudelsllibres\.cat|diarilaveu\.cat/laveudelsllibres)/[^"\']+)["\']', page):
+        u = html.unescape(m.group(1))
+        if u not in links and not re.search(r"/(categoria|category|tag|author|autor)/", u):
+            links.append(u)
+    return [{"url": u, "_fetch": True} for u in links]
+
+
+def source_eldiario(since):
+    _, page = fetch("https://www.eldiario.es/autores/vicent_flor/")
+    links = []
+    for m in re.finditer(r'href=["\']((?:https?://www\.eldiario\.es)?/comunitat-valenciana/[^"\']+_\d+_\d+\.html)["\']', page):
+        u = m.group(1)
+        if u.startswith("/"):
+            u = "https://www.eldiario.es" + u
+        if u not in links:
+            links.append(u)
+    return [{"url": u, "_fetch": True} for u in links]
+
+
+SOURCES = {"diarilaveu": source_diarilaveu, "laveudelsllibres": source_laveudelsllibres, "eldiario": source_eldiario}
+
+
+# ------------------------------------------------------------------ principal
+
+def to_ddmmyyyy(d):
+    return d.strftime("%d/%m/%Y") if isinstance(d, datetime.date) else (d or "")
+
+
+def sort_key(item):
+    try:
+        return datetime.datetime.strptime(item["date"], "%d/%m/%Y").date()
+    except (KeyError, ValueError):
+        return datetime.date(1900, 1, 1)
+
+
+def main():
+    with open(CONTENT, encoding="utf-8") as f:
+        data = json.load(f)
+    sections = data["articles"]["sections"]
+    known = {}
+    for sec in sections:
+        for it in sec["items"]:
+            known[norm(it["url"])] = it
+            known[it["title"].strip().lower()] = it
+
+    added = 0
+    errors = 0
+    for sec in sections:
+        src = sec.get("source")
+        if src not in SOURCES:
+            continue
+        existing_dates = [sort_key(i) for i in sec["items"] if sort_key(i).year > 1900]
+        since = BACKFILL_SINCE if not existing_dates else min(BACKFILL_SINCE, min(existing_dates))
+        print(f"== {sec['title']} ({src})")
+        try:
+            candidates = SOURCES[src](since)
+        except Exception as ex:  # noqa: BLE001
+            print("  ERROR llegint la font:", ex)
+            errors += 1
+            continue
+        for c in candidates:
+            if norm(c["url"]) in known or (c.get("title") and c["title"].strip().lower() in known):
+                continue
+            try:
+                if c.pop("_fetch", False) or not c.get("summary") or not c.get("date"):
+                    c = article_details(c["url"], c.get("title", ""), c.get("date"), c.get("summary", ""))
+            except Exception as ex:  # noqa: BLE001
+                print("  ERROR llegint", c["url"], ex)
+                errors += 1
+                continue
+            if norm(c["url"]) in known or c["title"].strip().lower() in known:
+                continue
+            if c.get("date") and c["date"] < since:
+                continue
+            item = {"date": to_ddmmyyyy(c.get("date")), "tag": sec["tag"], "title": c["title"],
+                    "url": c["url"], "summary": c.get("summary", "")}
+            sec["items"].append(item)
+            known[norm(item["url"])] = item
+            known[item["title"].strip().lower()] = item
+            added += 1
+            print("  + ", item["date"], item["title"])
+            time.sleep(1)
+        sec["items"].sort(key=sort_key, reverse=True)
+
+    with open(CONTENT, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"Articles nous: {added}. Errors: {errors}.")
+    # Si totes les fonts fallen, que l'automatització ho marque com a error.
+    if errors and not added and errors >= len([s for s in sections if s.get("source") in SOURCES]):
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

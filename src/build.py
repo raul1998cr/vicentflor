@@ -421,6 +421,7 @@ def sectioned_page(key, path, icons, empty=None, footer_html=""):
     P = C[key]
     secs = []
     for sec in P["sections"]:
+        note = f'<p class="text-neutral-500 -mt-4 mb-8">{e(sec["note"])}</p>' if sec.get("note") else ""
         if sec["items"]:
             inner = "".join(entry_card(a) for a in sec["items"])
         else:
@@ -428,6 +429,7 @@ def sectioned_page(key, path, icons, empty=None, footer_html=""):
         secs.append(f'''
 <section id="{sec["id"]}">
   {section_title(sec, icons.get(sec["id"], "book-open"))}
+  {note}
   <div class="flex flex-col gap-6">{inner}
   </div>
 </section>''')
@@ -522,7 +524,8 @@ def main():
     write("en-parlen/index.html", sectioned_page(
         "en_parlen", "/en-parlen", {"ressenyes": "feather", "entrevistes": "user", "premis": "award"}))
     write("articles/index.html", sectioned_page(
-        "articles", "/articles", {"opinio": "pen-tool", "ressenyes-literaries": "book-open"}))
+        "articles", "/articles", {"la-veu": "pen-tool", "eldiario": "feather", "la-veu-dels-llibres": "book-open"},
+        "Pròximament."))
     write("investigacio/index.html", research())
     A = C["actes"]
     contact = (f'<p class="text-center text-lg text-neutral-600 mt-16">{e(A["contact"])}'

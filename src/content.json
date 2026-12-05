@@ -55,7 +55,7 @@
         "icon": "feather",
         "href": "/articles",
         "title": "Articles",
-        "text": "Opinió i ressenyes literàries"
+        "text": "La Veu, elDiario.es i La Veu dels Llibres"
       },
       {
         "icon": "file-text",
@@ -215,7 +215,7 @@
     },
     "/articles": {
       "title": "Articles - Vicent Flor",
-      "description": "Articles d'opinió i ressenyes literàries de Vicent Flor a La Veu i La Veu dels Llibres."
+      "description": "Articles de Vicent Flor a Diari La Veu, elDiario.es i La Veu dels Llibres."
     },
     "/investigacio": {
       "title": "Investigació - Vicent Flor",
@@ -228,190 +228,193 @@
   },
   "articles": {
     "title": "Articles",
-    "intro": "Articles d'opinió i ressenyes literàries a la premsa",
+    "intro": "Articles d'opinió, anàlisi i ressenyes literàries en els mitjans on escriu Vicent Flor",
     "sections": [
       {
-        "id": "opinio",
-        "title": "Opinió",
+        "id": "la-veu",
+        "title": "Diari La Veu",
+        "tag": "Diari La Veu",
+        "source": "diarilaveu",
+        "note": "Opinió (#dicelquepense)",
         "items": [
           {
             "date": "04/03/2026",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Afonar el MuVIM per un nou museu d'art a València?",
             "url": "https://www.diarilaveu.cat/opinio/afonar-el-muvim-per-un-nou-museu-dart-a-valencia-626587/",
             "summary": "L'article critica el projecte polític de transformar el MuVIM i denuncia la falta d'un projecte museogràfic sòlid. Defensa el valor cultural i educatiu que el museu ha tingut durant dècades."
           },
           {
             "date": "18/02/2026",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Una armadura rovellada contra el valencià",
             "url": "https://www.diarilaveu.cat/opinio/una-armadura-rovellada-contra-el-valencia-624858/",
             "summary": "Reflexió sobre les estratègies polítiques i socials que continuen menystenint la llengua valenciana. L'autor critica la instrumentalització del debat lingüístic amb finalitats ideològiques."
           },
           {
             "date": "04/02/2026",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "La corrupció, dinamita de la democràcia",
             "url": "https://www.diarilaveu.cat/opinio/la-corrupcio-dinamita-de-la-democracia-622928/",
             "summary": "L'autor examina com la corrupció erosiona la confiança en les institucions democràtiques. També connecta aquest descrèdit amb el creixement de l'extrema dreta."
           },
           {
             "date": "21/01/2026",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Els sense sostre i els sense vergonya",
             "url": "https://www.diarilaveu.cat/opinio/els-sense-sostre-i-els-sense-vergonya-621110/",
             "summary": "Denúncia de la situació de les persones sense llar i de les polítiques socials insuficients. L'article contraposa la vulnerabilitat dels afectats amb la indiferència institucional."
           },
           {
             "date": "07/01/2026",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "El \"puto\" amo Trump (i algunes obvietats)",
             "url": "https://www.diarilaveu.cat/opinio/el-puto-amo-trump-i-algunes-obvietats-619410/",
             "summary": "Reflexió crítica sobre la figura de Donald Trump i la política internacional basada en la força. L'autor destaca la fragilitat de les regles democràtiques davant lideratges autoritaris."
           },
           {
             "date": "24/12/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Lliçons extremenyes de l'extremisme",
             "url": "https://www.diarilaveu.cat/opinio/llicons-extremenyes-de-lextremisme-618117/",
             "summary": "Anàlisi del creixement de l'extrema dreta i de les seues estratègies polítiques. L'article adverteix sobre la normalització del discurs radical."
           },
           {
             "date": "10/12/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Tan malament està el valencià a València?",
             "url": "https://www.diarilaveu.cat/opinio/tan-malament-esta-el-valencia-a-valencia-616538/",
             "summary": "Reflexió sobre l'ús social del valencià a la ciutat de València. L'autor defensa que identitat i llengua estan estretament vinculades."
           },
           {
             "date": "26/11/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Una espècie contradictòria",
             "url": "https://www.diarilaveu.cat/opinio/una-especie-contradictoria-614537/",
             "summary": "Article que reflexiona sobre les contradiccions de les societats contemporànies. Analitza la tensió entre avenços democràtics i regressions polítiques."
           },
           {
             "date": "12/11/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Un Consell en mans d'Abascal",
             "url": "https://www.diarilaveu.cat/opinio/un-consell-en-mans-dabascal-612766/",
             "summary": "Crítica a la influència de l'extrema dreta en la política valenciana. L'autor analitza les conseqüències d'aquesta dependència política."
           },
           {
             "date": "29/10/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Els sostenidors de Mazón",
             "url": "https://www.diarilaveu.cat/opinio/els-sostenidors-de-mazon-610639/",
             "summary": "Reflexió sobre les complicitats polítiques que sostenen el govern valencià. L'article apunta als aliats i estructures que permeten mantenir el poder."
           },
           {
             "date": "15/10/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "They are here",
             "url": "https://www.diarilaveu.cat/opinio/they-are-here%ef%bf%bc-608848/",
             "summary": "Advertència sobre l'avenç de l'autoritarisme i la intolerància política. L'autor subratlla la necessitat de defensar els valors democràtics."
           },
           {
             "date": "01/10/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Els \"antivacunes\" del valencià",
             "url": "https://www.diarilaveu.cat/opinio/els-antivacunes-del-valencia-607052/",
             "summary": "Comparació entre el negacionisme científic i el discurs antivalencià. L'article critica els arguments pseudocientífics contra la llengua."
           },
           {
             "date": "17/09/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "A Maria no li agrada llegir… ni entendre el món",
             "url": "https://www.diarilaveu.cat/opinio/a-maria-no-li-agrada-llegir-ni-entendre-el-mon-605087/",
             "summary": "Crítica irònica a l'antiintel·lectualisme en el debat públic. L'autor defensa la lectura i el pensament crític com a base de la ciutadania."
           },
           {
             "date": "03/09/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "La infelicitat dels joves",
             "url": "https://www.diarilaveu.cat/opinio/la-infelicitat-dels-joves-603124/",
             "summary": "Anàlisi de l'augment de l'ansietat i la frustració entre els joves. L'autor assenyala factors socials, econòmics i culturals."
           },
           {
             "date": "20/08/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Desprestigiar les institucions culturals",
             "url": "https://www.diarilaveu.cat/opinio/desprestigiar-les-institucions-culturals-601998/",
             "summary": "L'article denuncia les estratègies de descrèdit contra institucions culturals valencianes. L'autor alerta del perill de la politització de la cultura."
           },
           {
             "date": "06/08/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "La presidenta cateta",
             "url": "https://www.diarilaveu.cat/opinio/la-presidenta-cateta-599887/",
             "summary": "Reflexió crítica sobre el lideratge polític i la banalització del discurs públic. L'article alerta de la fragilitat de la democràcia."
           },
           {
             "date": "23/07/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "El metge de València cremat per la Inquisició",
             "url": "https://www.diarilaveu.cat/opinio/el-metge-de-valencia-cremat-per-la-inquisicio-597665/",
             "summary": "Record històric d'un episodi d'intolerància religiosa a València. L'autor el relaciona amb els perills actuals del fanatisme."
           },
           {
             "date": "09/07/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Espanya és una democràcia d'alta qualitat?",
             "url": "https://www.diarilaveu.cat/opinio/espanya-es-una-democracia-dalta-qualitat-595443/",
             "summary": "Anàlisi crítica del funcionament real de la democràcia espanyola. L'autor qüestiona la qualitat institucional del sistema."
           },
           {
             "date": "25/06/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Feixisme i populisme",
             "url": "https://www.diarilaveu.cat/opinio/feixisme-i-populisme-593221/",
             "summary": "Reflexió sobre les relacions entre populisme contemporani i tradicions feixistes. L'article examina els seus mecanismes discursius."
           },
           {
             "date": "11/06/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Un centaure greco-suec a València",
             "url": "https://www.diarilaveu.cat/opinio/un-centaure-greco-suec-a-valencia-591009/",
             "summary": "Retrat cultural i literari d'un escriptor europeu vinculat a València. L'article explora la seua trajectòria i influències."
           },
           {
             "date": "28/05/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Candela, Sílvia i la pobresa infantil",
             "url": "https://www.diarilaveu.cat/opinio/candela-silvia-i-la-pobresa-infantil-588887/",
             "summary": "Reflexió sobre la pobresa infantil al País Valencià a partir de casos concrets. L'article critica la insuficiència de les polítiques socials."
           },
           {
             "date": "14/05/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Passar a l'ofensiva pel valencià",
             "url": "https://www.diarilaveu.cat/opinio/passar-a-lofensiva-pel-valencia-586776/",
             "summary": "Defensa d'una política lingüística més decidida a favor del valencià. L'autor reclama abandonar l'actitud defensiva."
           },
           {
             "date": "30/04/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "El tsar Vladímir",
             "url": "https://www.diarilaveu.cat/opinio/el-tsar-vladimir-584554/",
             "summary": "Reflexió sobre el lideratge autoritari de Vladímir Putin i la política internacional. L'article compara aquest model amb altres autocràcies."
           },
           {
             "date": "16/04/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "El prestigi del valencià és transversal",
             "url": "https://www.diarilaveu.cat/opinio/el-prestigi-del-valencia-es-transversal-582332/",
             "summary": "L'autor defensa que el prestigi de la llengua valenciana travessa ideologies i sectors socials. Critica els intents de polititzar-la."
           },
           {
             "date": "02/04/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "L'extrema dreta: una anomalia del sistema democràtic?",
             "url": "https://www.diarilaveu.cat/opinio/lextrema-dreta-una-anomalia-del-sistema-democratic-580110/",
             "summary": "Article que analitza les causes de l'ascens de l'extrema dreta a Europa. L'autor debat si és una anomalia o una conseqüència del sistema."
           },
           {
             "date": "19/03/2025",
-            "tag": "Diari la veu",
+            "tag": "Diari La Veu",
             "title": "Ninyoles, sociòleg del valencià i del país",
             "url": "https://www.diarilaveu.cat/opinio/ninyoles-socioleg-del-valencia-i-del-pais-578998/",
             "summary": "Homenatge al sociòleg Rafael Ninyoles i al seu paper en l'estudi de la llengua i la societat valenciana. L'autor destaca la seua influència intel·lectual."
@@ -419,33 +422,44 @@
         ]
       },
       {
-        "id": "ressenyes-literaries",
-        "title": "Ressenyes literàries",
+        "id": "eldiario",
+        "title": "elDiario.es",
+        "tag": "elDiario.es",
+        "source": "eldiario",
+        "note": "Anàlisi social a l'edició valenciana (#capaltard)",
+        "items": []
+      },
+      {
+        "id": "la-veu-dels-llibres",
+        "title": "La Veu dels Llibres",
+        "tag": "La Veu dels Llibres",
+        "source": "laveudelsllibres",
+        "note": "Ressenyes de llibres (#elsmeusllibres)",
         "items": [
           {
             "date": "06/02/2026",
-            "tag": "Ressenya llibres",
+            "tag": "La Veu dels Llibres",
             "title": "'Eileen. Retrat d'un matrimoni', de Miquel Berga",
             "url": "https://www.laveudelsllibres.cat/noticia/155259/eileen-retrat-dun-matrimoni-de-miquel-berga",
             "summary": "Ressenya del llibre de Miquel Berga dedicat a la figura d'Eileen Blair i la seua relació amb George Orwell. Analitza la dimensió personal i literària del matrimoni."
           },
           {
             "date": "26/12/2025",
-            "tag": "Ressenya",
+            "tag": "La Veu dels Llibres",
             "title": "'Qui salva una vida', de Núria Cadenes",
             "url": "https://www.laveudelsllibres.cat/noticia/104478/qui-salva-una-vida-de-nuria-cadenes",
             "summary": "Ressenya de la novel·la de Núria Cadenes centrada en la memòria i la responsabilitat moral. El text destaca el poder narratiu de l'autora i el context històric que aborda."
           },
           {
             "date": "05/09/2025",
-            "tag": "Ressenya",
+            "tag": "La Veu dels Llibres",
             "title": "'Operació Apolo. El segrest de Luis Suñer a mans d'ETA-pm', de Sergi Moyano",
             "url": "https://www.laveudelsllibres.cat/noticia/102820/operacio-apolo-el-segrest-de-luis-suner-a-mans-deta-pm-de-sergi-moyano",
             "summary": "Ressenya d'un llibre sobre el segrest de l'empresari Luis Suñer per ETA-pm. El text contextualitza el fet dins la història recent del País Valencià."
           },
           {
             "date": "15/07/2025",
-            "tag": "Ressenya",
+            "tag": "La Veu dels Llibres",
             "title": "\"Senior Service. Biografia d'un editor\", de Carlo Feltrinelli",
             "url": "https://www.laveudelsllibres.cat/noticia/101550/senior-service-biografia-dun-editor-de-carlo-feltrinelli",
             "summary": "Ressenya de la biografia de l'editor Carlo Feltrinelli i del context polític que marcà la seua vida. Destaca el paper de l'edició en la cultura europea."
@@ -830,8 +844,8 @@
     }
   },
   "redirects": {
-    "/articles/opinio": "/articles#opinio",
-    "/articles/ressenyes": "/articles#ressenyes-literaries",
+    "/articles/opinio": "/articles#la-veu",
+    "/articles/ressenyes": "/articles#la-veu-dels-llibres",
     "/publicacions": "/investigacio"
   }
 }
