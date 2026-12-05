@@ -251,10 +251,12 @@ def home():
   </a>
 </div>''' for a in h["areas"])
     body = f'''
-<section class="relative overflow-hidden bg-neutral-50 pt-32 pb-20">
-  <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-orange-500/5 to-transparent skew-x-12"></div>
-  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-    <div class="text-center md:text-left" data-reveal>
+<section class="hero relative overflow-hidden bg-neutral-50">
+  <div class="hero-media" aria-hidden="false">
+    <img src="/{hero["image"]}" alt="{e(hero["image_alt"])}" width="900" height="1125" fetchpriority="high">
+  </div>
+  <div class="hero-content relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="hero-text text-center md:text-left" data-reveal>
       <span class="inline-block bg-orange-500 text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg mb-6 uppercase tracking-wider">{e(hero["kicker"])}</span>
       <h1 class="text-5xl md:text-7xl font-bold text-neutral-900 mb-4 leading-tight tracking-tight">{first} <span class="text-orange-500">{last}</span></h1>
       <p class="text-xl md:text-2xl text-neutral-500 mb-6 font-light">{e(h["subtitle"])}</p>
@@ -263,9 +265,6 @@ def home():
         <a href="/llibres#ficcio" class="inline-flex items-center justify-center px-8 py-4 bg-orange-500 hover:bg-orange-600 text-white font-medium rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg shadow-orange-500/30">Descobrir Terres bàrbares {icon("arrow-right", 20, "ml-2")}</a>
         <a href="/llibres" class="inline-flex items-center justify-center px-8 py-4 bg-white border-2 border-neutral-200 text-neutral-700 font-medium rounded-lg hover:border-orange-500 hover:text-orange-600 transition-all duration-300">Tots els llibres</a>
       </div>
-    </div>
-    <div data-reveal>
-      <img src="/{hero["image"]}" alt="{e(hero["image_alt"])}" width="900" height="1125" class="w-full max-w-md mx-auto h-auto rounded-2xl shadow-2xl border border-neutral-200" fetchpriority="high">
     </div>
   </div>
 </section>
