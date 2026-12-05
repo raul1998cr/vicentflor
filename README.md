@@ -46,3 +46,8 @@ Cada article rep temes automàticament segons les paraules clau definides a
 Per a fixar-los a mà en un article concret, afegir-hi `"topics": ["cultura-museus", ...]`.
 La pàgina /articles permet filtrar per tema i cercar per paraules (sense accents);
 els filtres es poden compartir amb l'adreça, p. ex. `/articles?tema=cultura-museus&q=muvim`.
+
+## Allotjament i còpies
+
+Repositori: `raul1998cr/vicentflor` (GitHub Pages, branca `main`, arrel; domini al fitxer `CNAME`).
+Cada divendres es fa una còpia de seguretat completa del repositori (bundle + zip).
