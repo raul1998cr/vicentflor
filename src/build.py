@@ -253,16 +253,12 @@ def home():
     f = h["featured"]
     hero = h["hero"]
     first, last = SITE["name"].split(" ", 1)
-    about = "".join(f'''
-<div class="bg-neutral-50 rounded-xl p-8 shadow-sm border-l-4 border-neutral-200 hover:border-orange-500 hover:shadow-lg transition-all duration-500 group" data-reveal>
-  <div class="flex flex-col sm:flex-row items-start gap-6">
-    <div class="p-4 bg-white rounded-full text-neutral-500 shadow-sm shrink-0 group-hover:bg-orange-500 group-hover:text-white transition-all duration-500">{icon(a["icon"], 28)}</div>
-    <div>
-      <h3 class="text-2xl font-medium text-neutral-900 mb-3 group-hover:text-orange-600 transition-colors">{e(a["title"])}</h3>
-      <p class="text-neutral-600 leading-relaxed font-light text-lg">{e(a["text"])}</p>
-    </div>
-  </div>
-</div>''' for a in h["about"])
+    intro = h["about"][0]
+    facts = "".join(f'''
+<div class="about-fact">
+  <div class="about-icon">{icon(a["icon"], 20)}</div>
+  <div><h3>{e(a["title"])}</h3><p>{e(a["text"])}</p></div>
+</div>''' for a in h["about"][1:])
     areas = "".join(f'''
 <div data-reveal>
   <a href="{e(a["href"])}" class="block h-full p-8 bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 transform hover:scale-105 group border border-neutral-200 hover:border-orange-500">
@@ -315,13 +311,17 @@ def home():
   </div>
 </section>
 
-<section class="py-24 bg-white relative overflow-hidden">
-  <div class="max-w-4xl mx-auto px-6 lg:px-8 relative z-10">
-    <div class="text-center mb-16" data-reveal>
-      <h2 class="text-4xl md:text-5xl font-light text-neutral-900 mb-6 tracking-tight">Sobre <span class="font-medium text-orange-600">l'Autor</span></h2>
-      <div class="w-24 h-1 bg-gradient-to-r from-orange-300 to-orange-500 mx-auto rounded-full"></div>
-    </div>
-    <div class="flex flex-col gap-6">{about}
+<section class="about-section">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="about-grid">
+      <figure class="about-photo" data-reveal>
+        <img src="/assets/img/vicent-flor-retrat.webp" alt="Retrat de Vicent Flor" width="600" height="712" loading="lazy">
+      </figure>
+      <div class="about-text" data-reveal>
+        <h2 class="section-kicker">Sobre l'autor</h2>
+        <p class="about-lead">{e(intro["text"])}</p>
+        <div class="about-facts">{facts}</div>
+      </div>
     </div>
   </div>
 </section>

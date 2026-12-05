@@ -131,3 +131,22 @@ mark.hl { background: #fed7aa; color: inherit; border-radius: 2px; padding: 0 1p
   .feat-title { font-size: 1.35rem; }
 }
 .feat-section { margin-bottom: 5rem; }
+
+/* Portada: secció "Sobre l'autor" compacta amb foto. */
+.about-section { background: #fff; padding: 5.5rem 0; border-top: 1px solid #f0f0f0; }
+.about-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; align-items: center; }
+.about-photo { position: relative; margin: 0; max-width: 26rem; justify-self: center; width: 100%; }
+.about-photo::before { content: ""; position: absolute; inset: 1.25rem -1.25rem -1.25rem 1.25rem; border-radius: 1.25rem;
+  background: linear-gradient(135deg, #fdba74, #f97316); z-index: 0; }
+.about-photo img { position: relative; z-index: 1; width: 100%; height: auto; display: block; border-radius: 1.25rem;
+  box-shadow: 0 20px 40px -18px rgba(0,0,0,.35); }
+.about-lead { font-family: Georgia, "Times New Roman", serif; font-size: 1.45rem; line-height: 1.55; color: #262626; }
+.about-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 2rem; margin-top: 2.25rem;
+  padding-top: 2rem; border-top: 1px solid #eee; }
+.about-fact { display: flex; gap: .9rem; align-items: flex-start; }
+.about-icon { flex-shrink: 0; width: 2.5rem; height: 2.5rem; border-radius: 9999px; background: #fff7ed; color: #ea580c;
+  display: flex; align-items: center; justify-content: center; }
+.about-fact h3 { font-size: .95rem; font-weight: 700; color: #171717; margin-bottom: .2rem; }
+.about-fact p { font-size: .9rem; line-height: 1.55; color: #525252; }
+@media (max-width: 1023px) { .about-grid { grid-template-columns: 1fr; gap: 3rem; } .about-photo { max-width: 20rem; } }
+@media (max-width: 639px) { .about-facts { grid-template-columns: 1fr; } .about-lead { font-size: 1.2rem; } .about-section { padding: 4rem 0; } }
