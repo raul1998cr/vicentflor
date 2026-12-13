@@ -433,6 +433,9 @@ def section_title(sec, icon_name="book-open"):
 
 def entry_card(a, topics=None):
     attrs = ""
+    more = ""
+    if a.get("link_label"):
+        more = f'\n    <p class="mt-3 text-sm"><a href="{e(a["url"])}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-medium text-orange-600 hover:text-orange-700 hover:underline">{e(a["link_label"])}{icon("arrow-right", 16, "ml-1")}</a></p>'
     chips = ""
     if topics is not None:
         labels = {t["id"]: t["label"] for t in C["articles"]["topics"]}
@@ -451,7 +454,7 @@ def entry_card(a, topics=None):
     <h3 class="text-2xl font-bold text-neutral-900 mb-1 group-hover:text-amber-700 transition-colors">
       <a {ext(a["url"])} class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">{e(a["title"])}</a>
     </h3>
-    <p class="text-sm text-neutral-600 mt-2">{e(a["summary"])}</p>
+    <p class="text-sm text-neutral-600 mt-2">{e(a["summary"])}</p>{more}
     {chips}
   </div>
 </article>'''
