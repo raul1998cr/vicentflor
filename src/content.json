@@ -79,7 +79,11 @@
       "image_alt": "Terres bàrbares, de Vicent Flor (Edicions 62)",
       "subtitle": "Escriptor",
       "kicker": "Novetat 2026",
-      "lead": "Terres bàrbares, la nova novel·la de Vicent Flor, ja és a les llibreries (Edicions 62)."
+      "lead": "Terres bàrbares, la nova novel·la de Vicent Flor, ja és a les llibreries (Edicions 62).",
+      "news": {
+        "text": "Finalista del Premi Joaquim Amat-Piniella 2027",
+        "url": "https://www.eldiario.es/comunitat-valenciana/val/marti-dominguez-vicent-flor-i-montse-virgili-finalistes-xxviie-premi-joaquim-amat-piniella_1_13727212.html"
+      }
     }
   },
   "site": {
@@ -121,7 +125,7 @@
             "year": "2026",
             "publisher": "Edicions 62",
             "editions": "1 edició",
-            "award": "",
+            "award": "FINALISTA PREMI AMAT-PINIELLA 2027",
             "title": "Terres Bàrbares",
             "subtitle": "La desfeta valenciana",
             "description": "Una història de secrets i llegats familiars, de lleialtats i traïcions i dels efectes devastadors de la memòria personal i col·lectiva silenciada. Què és la veritat? En uns temps de desmemòria en què les certeses es desfiguren i el passat més fosc, distorsionat, retorna, Terres bàrbares narra la història de Guillem, fill de lluitadors antifranquistes, i de Vera, abandonada pel pare. Periodistes amb vocació, tots dos aspiren a la informació i a la veritat. Però quan comencen a investigar diversos casos de corrupció es veuen enfangats en una teranyina espessa. Les coses no són com semblen, ni en el treball ni en la intimitat familiar. Cal anar amb peus de plom i esperar que entre el mur de silencis aparegui una esquerda que faci caure el vel dels enganys. Vicent Flor ha bastit una novel·la que corprèn i ens fa reflexionar. Gira a l'entorn de la possibilitat d'establir una veritat en el debat públic mentre qüestiona el nostre passat i present més immediat. Una novel·la sobre el paper de la veritat i les mentlies en les nostres vides.",
@@ -906,6 +910,13 @@
         "id": "premis",
         "title": "Premis i guardons",
         "items": [
+          {
+            "date": "2026",
+            "tag": "Premi Joaquim Amat-Piniella",
+            "title": "Terres bàrbares",
+            "url": "https://www.eldiario.es/comunitat-valenciana/val/marti-dominguez-vicent-flor-i-montse-virgili-finalistes-xxviie-premi-joaquim-amat-piniella_1_13727212.html",
+            "summary": "Finalista del XXVII Premi Joaquim Amat-Piniella (Manresa) amb Terres bàrbares, juntament amb Martí Domínguez i Montse Virgili. El guanyador es coneixerà el 24 de febrer de 2027."
+          },
           {
             "date": "2021",
             "tag": "Premi Joanot Martorell",

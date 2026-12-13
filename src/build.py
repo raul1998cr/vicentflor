@@ -255,6 +255,10 @@ def home():
     h = C["home"]
     f = h["featured"]
     hero = h["hero"]
+    news = ""
+    if hero.get("news"):
+        n = hero["news"]
+        news = f'\n      <p class="mb-10 text-sm text-neutral-500"><a href="{e(n["url"])}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 hover:text-orange-600 transition-colors">{icon("award", 16, "text-orange-500")}{e(n["text"])}</a></p>'
     first, last = SITE["name"].split(" ", 1)
     intro = h["about"][0]
     facts = "".join(f'''
@@ -281,7 +285,7 @@ def home():
       <span class="inline-block bg-orange-500 text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg mb-6 uppercase tracking-wider">{e(hero["kicker"])}</span>
       <h1 class="text-5xl md:text-7xl font-bold text-neutral-900 mb-4 leading-tight tracking-tight">{first} <span class="text-orange-500">{last}</span></h1>
       <p class="text-xl md:text-2xl text-neutral-500 mb-6 font-light">{e(h["subtitle"])}</p>
-      <p class="text-lg text-neutral-600 mb-10 max-w-xl leading-relaxed">{e(hero["lead"])}</p>
+      <p class="text-lg text-neutral-600 {'mb-4' if hero.get('news') else 'mb-10'} max-w-xl leading-relaxed">{e(hero["lead"])}</p>{news}
       <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
         <a href="/llibres#ficcio" class="inline-flex items-center justify-center px-8 py-4 bg-orange-500 hover:bg-orange-600 text-white font-medium rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg shadow-orange-500/30">Descobrir Terres bàrbares {icon("arrow-right", 20, "ml-2")}</a>
         <a href="/llibres" class="inline-flex items-center justify-center px-8 py-4 bg-white border-2 border-neutral-200 text-neutral-700 font-medium rounded-lg hover:border-orange-500 hover:text-orange-600 transition-all duration-300">Tots els llibres</a>
