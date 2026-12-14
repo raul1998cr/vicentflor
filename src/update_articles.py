@@ -6,7 +6,10 @@ src/content.json, a la secció de la pàgina /articles que correspon a cada mitj
 
 Fonts (definides a src/content.json > articles > sections > source):
   - diarilaveu:  canal RSS de l'autor a Diari La Veu (articles d'opinió)
-  - laveudelsllibres: enllaços a La Veu dels Llibres de la pàgina d'autor de Diari La Veu
+  - laveudelsllibres: ressenyes (#elsmeusllibres). Diari La Veu les publica amb un altre
+                     perfil d'autor ("vicent-flor-director-de-la-institucio-alfons-el-ma"):
+                     se'n llegeix el canal RSS, i també els enllaços a La Veu dels Llibres
+                     de la pàgina d'autor principal
   - eldiario:    pàgina d'autor a elDiario.es (Comunitat Valenciana)
 
 Per a cada article nou es llegeix la pàgina i se n'agafa el títol, la data i la
@@ -27,8 +30,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "src", "content.json")
 UA = "Mozilla/5.0 (compatible; vicentflor.com-actualitzador/1.0; +https://vicentflor.com)"
 
-# Fins on es mira enrere la primera vegada (per a completar la llista).
-BACKFILL_SINCE = datetime.date(2025, 1, 1)
+# Fins on es mira enrere (per a completar la llista amb tot el que hi ha publicat).
+BACKFILL_SINCE = datetime.date(2000, 1, 1)
+
+DIARILAVEU_AUTHORS = {
+    "opinio": "vicent-flor",
+    "ressenyes": "vicent-flor-director-de-la-institucio-alfons-el-ma",
+}
 
 
 def fetch(url, tries=3):
@@ -112,11 +120,13 @@ def article_details(url, fallback_title="", fallback_date=None, fallback_desc=""
 
 # ------------------------------------------------------------------ fonts
 
-def source_diarilaveu(since):
-    """Canal RSS de l'autor (paginat amb ?paged=N)."""
+def diarilaveu_feed(slug, since):
+    """Canal RSS d'un perfil d'autor de Diari La Veu (paginat amb ?paged=N; alguns
+    perfils tornen sempre tots els articles, i aleshores es para quan no n'hi ha de nous)."""
     out = []
+    seen = set()
     for page_no in range(1, 15):
-        url = "https://www.diarilaveu.cat/author/vicent-flor/feed/" + (f"?paged={page_no}" if page_no > 1 else "")
+        url = f"https://www.diarilaveu.cat/author/{slug}/feed/" + (f"?paged={page_no}" if page_no > 1 else "")
         try:
             _, xml = fetch(url)
         except RuntimeError as ex:
@@ -129,27 +139,42 @@ def source_diarilaveu(since):
         if not items:
             break
         oldest = None
+        fresh = 0
         for it in items:
+            link = (it.findtext("link") or "").strip()
+            if not link or link in seen:
+                continue
+            seen.add(link)
+            fresh += 1
             d = parse_date(it.findtext("pubDate"))
             oldest = d if oldest is None or (d and d < oldest) else oldest
             desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
             desc = re.sub(r"\s*The post .*$", "", desc).strip()
-            out.append({"url": it.findtext("link").strip(), "title": html.unescape(it.findtext("title") or "").strip(),
+            out.append({"url": link, "title": html.unescape(it.findtext("title") or "").strip(),
                         "date": d, "summary": shorten(desc), "_fetch": False})
-        if oldest and oldest < since:
+        if not fresh or (oldest and oldest < since):
             break
     return out
 
 
+def source_diarilaveu(since):
+    """Articles d'opinió: canal RSS del perfil d'autor principal."""
+    return diarilaveu_feed(DIARILAVEU_AUTHORS["opinio"], since)
+
+
 def source_laveudelsllibres(since):
-    """Enllaços a La Veu dels Llibres que surten a la pàgina d'autor de Diari La Veu."""
+    """Ressenyes: canal RSS del perfil de ressenyes i enllaços a La Veu dels Llibres
+    que surten a la pàgina d'autor principal de Diari La Veu."""
+    out = diarilaveu_feed(DIARILAVEU_AUTHORS["ressenyes"], since)
+    for c in out:
+        c["_fetch"] = True  # el canal no porta resum: s'agafa de la pàgina de l'article
     _, page = fetch("https://www.diarilaveu.cat/author/vicent-flor/")
     links = []
     for m in re.finditer(r'href=["\'](https?://(?:www\.)?(?:laveudelsllibres\.cat|diarilaveu\.cat/laveudelsllibres)/[^"\']+)["\']', page):
         u = html.unescape(m.group(1))
         if u not in links and not re.search(r"/(categoria|category|tag|author|autor)/", u):
             links.append(u)
-    return [{"url": u, "_fetch": True} for u in links]
+    return out + [{"url": u, "_fetch": True} for u in links]
 
 
 def source_eldiario(since):
