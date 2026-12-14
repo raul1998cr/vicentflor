@@ -60,11 +60,12 @@ def meta(page, *names):
                     rf'<meta[^>]+content=["\']([^"\']*)["\'][^>]*(?:property|name)=["\']{re.escape(n)}["\']'):
             m = re.search(pat, page, re.I)
             if m and m.group(1).strip():
-                return html.unescape(m.group(1)).strip()
+                return html.unescape(html.unescape(m.group(1))).strip()
     return ""
 
 
 def clean_title(t):
+    t = html.unescape(t or "")
     t = re.sub(r"\s*[|\-–]\s*(Diari La Veu|La Veu dels Llibres|elDiario\.es|eldiario\.es).*$", "", t, flags=re.I)
     return t.strip()
 
@@ -257,7 +258,9 @@ def main():
                 need_author = c.pop("_need_author", False)
                 if c.pop("_fetch", False) or not c.get("summary") or not c.get("date"):
                     c = article_details(c["url"], c.get("title", ""), c.get("date"), c.get("summary", ""))
-                if need_author and c.get("author_ok") is not True:
+                if not need_author:
+                    c["author_ok"] = None  # l'autoria ja la garanteix la font (canal de l'autor)
+                elif c.get("author_ok") is not True:
                     c["author_ok"] = False
             except Exception as ex:  # noqa: BLE001
                 print("  ERROR llegint", c["url"], ex)
