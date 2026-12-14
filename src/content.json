@@ -1095,6 +1095,27 @@
         "title": "Ressenyes",
         "items": [
           {
+            "date": "2026",
+            "tag": "Núvol",
+            "title": "«Dos periodistes a la recerca de la veritat»",
+            "url": "https://www.nuvol.com/llibres/dos-periodistes-a-la-recerca-de-la-veritat-473246",
+            "summary": "Ressenya de Terres bàrbares a Núvol."
+          },
+          {
+            "date": "05/05/2026",
+            "tag": "elDiario.es",
+            "title": "«El ritme que no cessa», de Lourdes Toledo",
+            "url": "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/ritme-no-cessa_132_13194126.html",
+            "summary": "Lourdes Toledo considera que Terres bàrbares confirma el talent de Vicent Flor per al ritme i la construcció narrativa, amb una trama que enganxa des de les primeres pàgines."
+          },
+          {
+            "date": "20/03/2026",
+            "tag": "La Veu dels Llibres",
+            "title": "«Terres bàrbares», de Llúcia Casanova",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/terres-barbares-de-vicent-flor-2-13201/",
+            "summary": "Llúcia Casanova llig la novel·la com una exploració dels silencis familiars: un fill de cinquanta anys vol saber si el pare va col·laborar amb la policia franquista."
+          },
+          {
             "date": "11/03/2026",
             "tag": "VilaWeb",
             "title": "«Sobre les terres bàrbares», de Núria Cadenes",
@@ -1107,6 +1128,20 @@
         "id": "entrevistes",
         "title": "Entrevistes",
         "items": [
+          {
+            "date": "04/03/2026",
+            "tag": "El Temps",
+            "title": "Vicent Flor: «Els maltractadors de la dictadura franquista eren persones normals»",
+            "url": "https://www.eltemps.cat/article/67071/vicent-flor-els-maltractadors-de-la-dictadura-franquista-eren-persones-normals",
+            "summary": "Entrevista de Xavier Aliaga amb motiu de Terres bàrbares: un periodista que descobreix un secret familiar i una realitat que no es pot reduir a bons i dolents."
+          },
+          {
+            "date": "19/02/2026",
+            "tag": "VilaWeb",
+            "title": "Vicent Flor: «Moltes vegades les famílies són clans d'ocultació»",
+            "url": "https://www.vilaweb.cat/noticies/vicent-flor-moltes-vegades-les-families-son-clans-docultacio/",
+            "summary": "Entrevista d'Esperança Camps amb motiu de Terres bàrbares: silencis familiars, repressió franquista a València i el paper dels periodistes."
+          },
           {
             "date": "15/11/2023",
             "tag": "VilaWeb",
