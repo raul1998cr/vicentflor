@@ -301,7 +301,6 @@ def home():
       <div class="flex flex-col md:flex-row">
         <div class="md:w-2/5 relative min-h-[400px]">
           <img src="/{f["image"]}" alt="{e(f["image_alt"])}" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
-          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent md:bg-gradient-to-r"></div>
         </div>
         <div class="md:w-3/5 p-10 md:p-14 flex flex-col justify-center">
           <h2 class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-2">{e(f["kicker"])}</h2>
