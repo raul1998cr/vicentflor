@@ -48,6 +48,8 @@ def fetch(url, tries=3):
                 return r.geturl(), r.read().decode("utf-8", "replace")
         except Exception as ex:  # noqa: BLE001
             last = ex
+            if getattr(ex, "code", None) in (403, 404, 410):
+                break
             time.sleep(2 + 3 * i)
     raise RuntimeError(f"No s'ha pogut llegir {url}: {last}")
 
@@ -101,6 +103,17 @@ def norm(url):
     return re.sub(r"^https?://(www\.)?", "", url)
 
 
+def first_paragraph(page):
+    """Primer paràgraf de text de l'article (quan la pàgina no porta resum)."""
+    m = re.search(r"<h1[\s>]", page, re.I)
+    body = page[m.start():] if m else page
+    for p in re.findall(r"<p[^>]*>(.*?)</p>", body, re.S | re.I):
+        t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", p))).strip()
+        if len(t) >= 120 and "cookie" not in t.lower():
+            return t
+    return ""
+
+
 def article_details(url, fallback_title="", fallback_date=None, fallback_desc=""):
     final, page = fetch(url)
     title = clean_title(meta(page, "og:title", "twitter:title") or fallback_title)
@@ -112,6 +125,8 @@ def article_details(url, fallback_title="", fallback_date=None, fallback_desc=""
         m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', page)
         d = parse_date(m.group(1)) if m else None
     desc = meta(page, "og:description", "description", "twitter:description") or fallback_desc
+    if not desc or tkey(desc) == tkey(title):
+        desc = first_paragraph(page) or fallback_desc
     authors = " ".join([meta(page, "author", "article:author", "cXenseParse:author")] +
                        re.findall(r'"author"\s*:\s*(?:\[\s*)?\{[^}]*"name"\s*:\s*"([^"]+)"', page))
     return {"url": final if final.startswith("http") else url, "title": title, "date": d, "summary": shorten(desc),
@@ -167,7 +182,11 @@ def source_laveudelsllibres(since):
     que surten a la pàgina d'autor principal de Diari La Veu."""
     out = diarilaveu_feed(DIARILAVEU_AUTHORS["ressenyes"], since)
     for c in out:
+        # El canal dona enllaços /societat/... que no existeixen (404): les ressenyes són a
+        # /laveudelsllibres/infollibres/... amb el mateix nom i número.
+        c["url"] = re.sub(r"diarilaveu\.cat/societat/", "diarilaveu.cat/laveudelsllibres/infollibres/", c["url"])
         c["_fetch"] = True  # el canal no porta resum: s'agafa de la pàgina de l'article
+        c["_keep_on_error"] = True  # si la pàgina falla, s'afegeix igualment amb les dades del canal
     _, page = fetch("https://www.diarilaveu.cat/author/vicent-flor/")
     links = []
     for m in re.finditer(r'href=["\'](https?://(?:www\.)?(?:laveudelsllibres\.cat|diarilaveu\.cat/laveudelsllibres)/[^"\']+)["\']', page):
@@ -233,6 +252,7 @@ def main():
         for c in candidates:
             if norm(c["url"]) in known or (c.get("title") and tkey(c["title"]) in known):
                 continue
+            keep = c.pop("_keep_on_error", False)
             try:
                 need_author = c.pop("_need_author", False)
                 if c.pop("_fetch", False) or not c.get("summary") or not c.get("date"):
@@ -242,7 +262,8 @@ def main():
             except Exception as ex:  # noqa: BLE001
                 print("  ERROR llegint", c["url"], ex)
                 errors += 1
-                continue
+                if not (keep and c.get("title") and c.get("date")):
+                    continue
             if norm(c["url"]) in known or tkey(c["title"]) in known:
                 continue
             if c.get("author_ok") is False:
