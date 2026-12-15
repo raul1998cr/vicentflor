@@ -439,6 +439,13 @@ def entry_card(a, topics=None):
     book = ""
     if a.get("book"):
         book = f'<div class="flex items-center gap-1.5 font-semibold text-neutral-800">{icon("book-open", 16, "text-orange-500")}<span>{e(a["book"])}</span></div>\n      '
+    date = (f'<div class="flex items-center gap-1.5">{icon("calendar", 16, "text-neutral-400")}<time>{e(a["date"])}</time></div>'
+            if a.get("date") else "")
+    summary = f'<p class="text-sm text-neutral-600 mt-2">{e(a["summary"])}</p>' if a.get("summary") else ""
+    shot = ""
+    if a.get("image"):
+        shot = (f'\n    <a {ext(a["url"])} class="block mt-4 rounded-lg overflow-hidden border border-neutral-200 hover:border-orange-500 transition-colors">'
+                f'<img src="{e(a["image"])}" alt="{e(a.get("alt", a["title"]))}" width="{a["width"]}" height="{a["height"]}" loading="lazy" decoding="async" class="w-full h-auto"></a>')
     if topics is not None:
         labels = {t["id"]: t["label"] for t in C["articles"]["topics"]}
         search = fold(" ".join([a["title"], a["summary"], a["tag"]] + [labels[t] for t in topics]))
@@ -450,13 +457,13 @@ def entry_card(a, topics=None):
 <article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal{attrs}>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
-      {book}<div class="flex items-center gap-1.5">{icon("calendar", 16, "text-neutral-400")}<time>{e(a["date"])}</time></div>
+      {book}{date}
       <div class="flex items-center gap-1.5">{icon("tag", 16, "text-amber-600")}<span class="text-amber-700 font-medium px-2 py-0.5 bg-amber-50 rounded-full">{e(a["tag"])}</span></div>
     </div>
     <h3 class="text-2xl font-bold text-neutral-900 mb-1 group-hover:text-amber-700 transition-colors">
       <a {ext(a["url"])} class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">{e(a["title"])}</a>
     </h3>
-    <p class="text-sm text-neutral-600 mt-2">{e(a["summary"])}</p>{more}
+    {summary}{more}{shot}
     {chips}
   </div>
 </article>'''
@@ -707,7 +714,7 @@ def main():
     write("index.html", home())
     write("llibres/index.html", books())
     write("en-parlen/index.html", sectioned_page(
-        "en_parlen", "/en-parlen", {"ressenyes": "feather", "entrevistes": "user", "premis": "award"}))
+        "en_parlen", "/en-parlen", {"ressenyes": "feather", "entrevistes": "user", "premis": "award", "lectors": "heart"}))
     write("articles/index.html", articles_page())
     write("investigacio/index.html", research())
     A = C["actes"]

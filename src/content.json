@@ -1088,7 +1088,7 @@
   },
   "en_parlen": {
     "title": "En parlen",
-    "intro": "Què es diu de l'obra de Vicent Flor: ressenyes, entrevistes i premis",
+    "intro": "Què es diu de l'obra de Vicent Flor: ressenyes, entrevistes, premis i opinions dels lectors",
     "sections": [
       {
         "id": "ressenyes",
@@ -1210,6 +1210,293 @@
             "title": "El carrer de baix",
             "url": "https://www.grup62.cat/llibre-el-carrer-de-baix/343398",
             "summary": "Premi Joanot Martorell de narrativa 2021 per la novel·la El carrer de baix (Edicions 62, 2022)."
+          }
+        ]
+      },
+      {
+        "id": "lectors",
+        "title": "Els lectors",
+        "note": "Valoracions i comentaris dels lectors a Goodreads.",
+        "items": [
+          {
+            "book": "Terres bàrbares",
+            "tag": "Goodreads",
+            "title": "Valoració dels lectors",
+            "url": "https://www.goodreads.com/book/show/244465956-terres-b-rbares",
+            "image": "/assets/img/lectors/terres-barbares-valoracio.webp",
+            "width": 1000,
+            "height": 469,
+            "alt": "Captura de la valoració de Terres bàrbares a Goodreads"
+          },
+          {
+            "book": "Terres bàrbares",
+            "date": "25/05/2026",
+            "tag": "Goodreads",
+            "title": "Comentari de Colton Walworth",
+            "url": "https://www.goodreads.com/review/show/8341677087",
+            "image": "/assets/img/lectors/terres-barbares-comentari-1.webp",
+            "width": 1000,
+            "height": 1441,
+            "alt": "Captura del comentari de Colton Walworth sobre Terres bàrbares a Goodreads"
+          },
+          {
+            "book": "Terres bàrbares",
+            "date": "09/07/2026",
+            "tag": "Goodreads",
+            "title": "Comentari de Raül",
+            "url": "https://www.goodreads.com/review/show/8345499035",
+            "image": "/assets/img/lectors/terres-barbares-comentari-2.webp",
+            "width": 1000,
+            "height": 917,
+            "alt": "Captura del comentari de Raül sobre Terres bàrbares a Goodreads"
+          },
+          {
+            "book": "Terres bàrbares",
+            "date": "10/04/2026",
+            "tag": "Goodreads",
+            "title": "Comentari de TIRANT",
+            "url": "https://www.goodreads.com/review/show/8512184049",
+            "image": "/assets/img/lectors/terres-barbares-comentari-3.webp",
+            "width": 1000,
+            "height": 1119,
+            "alt": "Captura del comentari de TIRANT sobre Terres bàrbares a Goodreads"
+          },
+          {
+            "book": "Terres bàrbares",
+            "date": "07/08/2026",
+            "tag": "Goodreads",
+            "title": "Comentari de Rafael Frances",
+            "url": "https://www.goodreads.com/review/show/8662290968",
+            "image": "/assets/img/lectors/terres-barbares-comentari-4.webp",
+            "width": 1000,
+            "height": 265,
+            "alt": "Captura del comentari de Rafael Frances sobre Terres bàrbares a Goodreads"
+          },
+          {
+            "book": "El carrer de baix",
+            "tag": "Goodreads",
+            "title": "Valoració dels lectors",
+            "url": "https://www.goodreads.com/book/show/60374637-el-carrer-de-baix",
+            "image": "/assets/img/lectors/el-carrer-de-baix-valoracio.webp",
+            "width": 1000,
+            "height": 469,
+            "alt": "Captura de la valoració de El carrer de baix a Goodreads"
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "26/03/2022",
+            "tag": "Goodreads",
+            "title": "Comentari de DickTurpin70",
+            "url": "https://www.goodreads.com/review/show/4619958835",
+            "image": "/assets/img/lectors/el-carrer-de-baix-comentari-1.webp",
+            "width": 1000,
+            "height": 824,
+            "alt": "Captura del comentari de DickTurpin70 sobre El carrer de baix a Goodreads"
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "07/06/2025",
+            "tag": "Goodreads",
+            "title": "Comentari de Colton Walworth",
+            "url": "https://www.goodreads.com/review/show/7627979865",
+            "image": "/assets/img/lectors/el-carrer-de-baix-comentari-2.webp",
+            "width": 1000,
+            "height": 1040,
+            "alt": "Captura del comentari de Colton Walworth sobre El carrer de baix a Goodreads"
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "20/02/2022",
+            "tag": "Goodreads",
+            "title": "Comentari de Raül",
+            "url": "https://www.goodreads.com/review/show/4537988256",
+            "image": "/assets/img/lectors/el-carrer-de-baix-comentari-3.webp",
+            "width": 1000,
+            "height": 1040,
+            "alt": "Captura del comentari de Raül sobre El carrer de baix a Goodreads"
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "08/12/2022",
+            "tag": "Goodreads",
+            "title": "Comentari de M.Josep Juan",
+            "url": "https://www.goodreads.com/review/show/5150955025",
+            "image": "/assets/img/lectors/el-carrer-de-baix-comentari-4.webp",
+            "width": 1000,
+            "height": 290,
+            "alt": "Captura del comentari de M.Josep Juan sobre El carrer de baix a Goodreads"
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "17/04/2022",
+            "tag": "Goodreads",
+            "title": "Comentari de Josep Maria Zapater Mestre",
+            "url": "https://www.goodreads.com/review/show/4547871307",
+            "image": "/assets/img/lectors/el-carrer-de-baix-comentari-5.webp",
+            "width": 1000,
+            "height": 595,
+            "alt": "Captura del comentari de Josep Maria Zapater Mestre sobre El carrer de baix a Goodreads"
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "14/09/2023",
+            "tag": "Goodreads",
+            "title": "Comentari de Ram",
+            "url": "https://www.goodreads.com/review/show/5826393309",
+            "image": "/assets/img/lectors/el-carrer-de-baix-comentari-6.webp",
+            "width": 1000,
+            "height": 929,
+            "alt": "Captura del comentari de Ram sobre El carrer de baix a Goodreads"
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "20/07/2025",
+            "tag": "Goodreads",
+            "title": "Comentari de Maite A.",
+            "url": "https://www.goodreads.com/review/show/7754975308",
+            "image": "/assets/img/lectors/el-carrer-de-baix-comentari-7.webp",
+            "width": 1000,
+            "height": 954,
+            "alt": "Captura del comentari de Maite A. sobre El carrer de baix a Goodreads"
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "04/02/2024",
+            "tag": "Goodreads",
+            "title": "Comentari de Francesc",
+            "url": "https://www.goodreads.com/review/show/5649371240",
+            "image": "/assets/img/lectors/el-carrer-de-baix-comentari-8.webp",
+            "width": 1000,
+            "height": 819,
+            "alt": "Captura del comentari de Francesc sobre El carrer de baix a Goodreads"
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "09/03/2024",
+            "tag": "Goodreads",
+            "title": "Comentari de TIRANT",
+            "url": "https://www.goodreads.com/review/show/6330298744",
+            "image": "/assets/img/lectors/el-carrer-de-baix-comentari-9.webp",
+            "width": 1000,
+            "height": 492,
+            "alt": "Captura del comentari de TIRANT sobre El carrer de baix a Goodreads"
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "07/03/2023",
+            "tag": "Goodreads",
+            "title": "Comentari de Mar",
+            "url": "https://www.goodreads.com/review/show/5339848487",
+            "image": "/assets/img/lectors/el-carrer-de-baix-comentari-10.webp",
+            "width": 1000,
+            "height": 339,
+            "alt": "Captura del comentari de Mar sobre El carrer de baix a Goodreads"
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "tag": "Goodreads",
+            "title": "Valoració dels lectors",
+            "url": "https://www.goodreads.com/book/show/242294662-contra-la-llengua-dels-valencians-una-batalla-per-la-cultura",
+            "image": "/assets/img/lectors/contra-la-llengua-dels-valencians-valoracio.webp",
+            "width": 1000,
+            "height": 469,
+            "alt": "Captura de la valoració de Contra la llengua dels valencians a Goodreads"
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "04/11/2025",
+            "tag": "Goodreads",
+            "title": "Comentari de Jordi Just Alcaraz",
+            "url": "https://www.goodreads.com/review/show/7982462288",
+            "image": "/assets/img/lectors/contra-la-llengua-dels-valencians-comentari-1.webp",
+            "width": 1000,
+            "height": 842,
+            "alt": "Captura del comentari de Jordi Just Alcaraz sobre Contra la llengua dels valencians a Goodreads"
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "25/10/2025",
+            "tag": "Goodreads",
+            "title": "Comentari de Colton Walworth",
+            "url": "https://www.goodreads.com/review/show/8010705696",
+            "image": "/assets/img/lectors/contra-la-llengua-dels-valencians-comentari-2.webp",
+            "width": 1000,
+            "height": 1040,
+            "alt": "Captura del comentari de Colton Walworth sobre Contra la llengua dels valencians a Goodreads"
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "05/01/2026",
+            "tag": "Goodreads",
+            "title": "Comentari de Raül",
+            "url": "https://www.goodreads.com/review/show/8153765154",
+            "image": "/assets/img/lectors/contra-la-llengua-dels-valencians-comentari-3.webp",
+            "width": 1000,
+            "height": 1195,
+            "alt": "Captura del comentari de Raül sobre Contra la llengua dels valencians a Goodreads"
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "07/07/2026",
+            "tag": "Goodreads",
+            "title": "Comentari de Àlex Vilanova",
+            "url": "https://www.goodreads.com/review/show/8738284814",
+            "image": "/assets/img/lectors/contra-la-llengua-dels-valencians-comentari-4.webp",
+            "width": 1000,
+            "height": 664,
+            "alt": "Captura del comentari de Àlex Vilanova sobre Contra la llengua dels valencians a Goodreads"
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "tag": "Goodreads",
+            "title": "Valoració dels lectors",
+            "url": "https://www.goodreads.com/book/show/34116031-noves-gl-ries-a-espanya",
+            "image": "/assets/img/lectors/noves-glories-a-espanya-valoracio.webp",
+            "width": 1000,
+            "height": 469,
+            "alt": "Captura de la valoració de Noves glòries a Espanya a Goodreads"
+          },
+          {
+            "book": "Societat anònima",
+            "tag": "Goodreads",
+            "title": "Valoració dels lectors",
+            "url": "https://www.goodreads.com/book/show/34116049-societat-an-nima",
+            "image": "/assets/img/lectors/societat-anonima-valoracio.webp",
+            "width": 1000,
+            "height": 469,
+            "alt": "Captura de la valoració de Societat anònima a Goodreads"
+          },
+          {
+            "book": "Societat anònima",
+            "date": "22/05/2026",
+            "tag": "Goodreads",
+            "title": "Comentari de Colton Walworth",
+            "url": "https://www.goodreads.com/review/show/8606262235",
+            "image": "/assets/img/lectors/societat-anonima-comentari-1.webp",
+            "width": 1000,
+            "height": 934,
+            "alt": "Captura del comentari de Colton Walworth sobre Societat anònima a Goodreads"
+          },
+          {
+            "book": "Nosaltres som el València",
+            "tag": "Goodreads",
+            "title": "Valoració dels lectors",
+            "url": "https://www.goodreads.com/book/show/62315113-nosaltres-som-el-val-ncia-futbol-poder-i-identitats",
+            "image": "/assets/img/lectors/nosaltres-som-el-valencia-valoracio.webp",
+            "width": 1000,
+            "height": 469,
+            "alt": "Captura de la valoració de Nosaltres som el València a Goodreads"
+          },
+          {
+            "book": "Nosaltres som el València",
+            "date": "06/07/2025",
+            "tag": "Goodreads",
+            "title": "Comentari de Colton Walworth",
+            "url": "https://www.goodreads.com/review/show/7711149247",
+            "image": "/assets/img/lectors/nosaltres-som-el-valencia-comentari-1.webp",
+            "width": 1000,
+            "height": 1150,
+            "alt": "Captura del comentari de Colton Walworth sobre Nosaltres som el València a Goodreads"
           }
         ]
       }
