@@ -436,6 +436,9 @@ def entry_card(a, topics=None):
     if a.get("link_label"):
         more = f'\n    <p class="mt-3 text-sm"><a href="{e(a["url"])}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-medium text-orange-600 hover:text-orange-700 hover:underline">{e(a["link_label"])}{icon("arrow-right", 16, "ml-1")}</a></p>'
     chips = ""
+    book = ""
+    if a.get("book"):
+        book = f'<div class="flex items-center gap-1.5 font-semibold text-neutral-800">{icon("book-open", 16, "text-orange-500")}<span>{e(a["book"])}</span></div>\n      '
     if topics is not None:
         labels = {t["id"]: t["label"] for t in C["articles"]["topics"]}
         search = fold(" ".join([a["title"], a["summary"], a["tag"]] + [labels[t] for t in topics]))
@@ -447,7 +450,7 @@ def entry_card(a, topics=None):
 <article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal{attrs}>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
-      <div class="flex items-center gap-1.5">{icon("calendar", 16, "text-neutral-400")}<time>{e(a["date"])}</time></div>
+      {book}<div class="flex items-center gap-1.5">{icon("calendar", 16, "text-neutral-400")}<time>{e(a["date"])}</time></div>
       <div class="flex items-center gap-1.5">{icon("tag", 16, "text-amber-600")}<span class="text-amber-700 font-medium px-2 py-0.5 bg-amber-50 rounded-full">{e(a["tag"])}</span></div>
     </div>
     <h3 class="text-2xl font-bold text-neutral-900 mb-1 group-hover:text-amber-700 transition-colors">

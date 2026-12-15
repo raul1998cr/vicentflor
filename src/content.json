@@ -1095,6 +1095,7 @@
         "title": "Ressenyes",
         "items": [
           {
+            "book": "Terres bàrbares",
             "date": "05/03/2026",
             "tag": "Núvol",
             "title": "«Dos periodistes a la recerca de la veritat», d'Anna Carreras i Aubets",
@@ -1102,6 +1103,15 @@
             "summary": "Anna Carreras i Aubets ressenya Terres bàrbares a Núvol: la història de dos periodistes, Guillem i Vera, a la recerca de la veritat."
           },
           {
+            "book": "Contra la llengua dels valencians",
+            "date": "23/10/2026",
+            "tag": "Revista Valenciana de Filologia",
+            "title": "Recensió de Xavier Serra",
+            "url": "https://revistavalencianadefilologia.net/index.php/rvf/article/view/281/199",
+            "summary": "Xavier Serra presenta el llibre, que reuneix escrits sobre el secessionisme lingüístic al País Valencià després de la dictadura, i el compara amb els casos de Moldàvia i de la Franja (vol. 10, 2026)."
+          },
+          {
+            "book": "Terres bàrbares",
             "date": "05/05/2026",
             "tag": "elDiario.es",
             "title": "«El ritme que no cessa», de Lourdes Toledo",
@@ -1109,6 +1119,7 @@
             "summary": "Lourdes Toledo considera que Terres bàrbares confirma el talent de Vicent Flor per al ritme i la construcció narrativa, amb una trama que enganxa des de les primeres pàgines."
           },
           {
+            "book": "Terres bàrbares",
             "date": "01/04/2026",
             "tag": "Diari La Veu",
             "title": "«Quan parla el silenci», de Salvador Vendrell",
@@ -1116,6 +1127,7 @@
             "summary": "Salvador Vendrell llig Terres bàrbares com una novel·la sobre les herències de silenci que marquen el present, i sosté que conéixer la veritat té un cost personal i social."
           },
           {
+            "book": "Terres bàrbares",
             "date": "20/03/2026",
             "tag": "La Veu dels Llibres",
             "title": "«Terres bàrbares», de Llúcia Casanova",
@@ -1123,6 +1135,7 @@
             "summary": "Llúcia Casanova llig la novel·la com una exploració dels silencis familiars: un fill de cinquanta anys vol saber si el pare va col·laborar amb la policia franquista."
           },
           {
+            "book": "Terres bàrbares",
             "date": "11/03/2026",
             "tag": "VilaWeb",
             "title": "«Sobre les terres bàrbares», de Núria Cadenes",
