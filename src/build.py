@@ -460,6 +460,13 @@ def entry_card(a, topics=None):
     if a.get("image"):
         shot = (f'\n    <a {ext(a["url"])} class="block mt-4 rounded-lg overflow-hidden border border-neutral-200 hover:border-orange-500 transition-colors">'
                 f'<img src="{e(a["image"])}" alt="{e(a.get("alt", a["title"]))}" width="{a["width"]}" height="{a["height"]}" loading="lazy" decoding="async" class="w-full h-auto"></a>')
+    photo = ""
+    if a.get("photo"):
+        ph = a["photo"]
+        fit = " is-contain" if ph.get("fit") == "contain" else ""
+        link = ext(a["url"]) if a.get("url") else f'href="/{e(ph["src"])}"'
+        photo = (f'\n  <a {link} class="entry-photo{fit}" tabindex="-1" aria-hidden="true">'
+                 f'<img src="/{e(ph["src"])}" alt="{e(ph["alt"])}" loading="lazy" decoding="async"></a>')
     if topics is not None:
         labels = {t["id"]: t["label"] for t in C["articles"]["topics"]}
         search = fold(" ".join([a["title"], a["summary"], a["tag"]] + [labels[t] for t in topics]))
@@ -468,7 +475,7 @@ def entry_card(a, topics=None):
             chips = '<div class="topic-chips">' + "".join(
                 f'<button type="button" class="topic-chip" data-topic="{t}">#{e(labels[t])}</button>' for t in topics) + "</div>"
     return f'''
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal{attrs}>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100{" has-photo" if photo else ""}" data-reveal{attrs}>{photo}
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       {book}{date}

@@ -1100,7 +1100,12 @@
             "tag": "Núvol",
             "title": "«Dos periodistes a la recerca de la veritat», d'Anna Carreras i Aubets",
             "url": "https://www.nuvol.com/llibres/dos-periodistes-a-la-recerca-de-la-veritat-473246",
-            "summary": "Anna Carreras i Aubets ressenya Terres bàrbares a Núvol: la història de dos periodistes, Guillem i Vera, a la recerca de la veritat."
+            "summary": "Anna Carreras i Aubets ressenya Terres bàrbares a Núvol: la història de dos periodistes, Guillem i Vera, a la recerca de la veritat.",
+            "photo": {
+              "src": "assets/img/llibre-terres-barbares.webp",
+              "alt": "Portada de Terres bàrbares",
+              "fit": "contain"
+            }
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -1108,15 +1113,24 @@
             "tag": "Revista Valenciana de Filologia",
             "title": "Recensió de Xavier Serra",
             "url": "https://revistavalencianadefilologia.net/index.php/rvf/article/view/281/199",
-            "summary": "Xavier Serra presenta el llibre, que reuneix escrits sobre el secessionisme lingüístic al País Valencià després de la dictadura, i el compara amb els casos de Moldàvia i de la Franja (vol. 10, 2026)."
+            "summary": "Xavier Serra presenta el llibre, que reuneix escrits sobre el secessionisme lingüístic al País Valencià després de la dictadura, i el compara amb els casos de Moldàvia i de la Franja (vol. 10, 2026).",
+            "photo": {
+              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
+              "alt": "Portada de Contra la llengua dels valencians",
+              "fit": "contain"
+            }
           },
           {
             "book": "Terres bàrbares",
             "date": "29/08/2026",
             "tag": "La Vanguardia",
-            "title": "Ressenya a La Vanguardia",
-            "url": "https://www.lavanguardia.com/cultura/culturas/20260829/11618999/francesc-segui-feu-res-roin.amp.html",
-            "summary": "Ressenya de Terres bàrbares a la secció de cultura de La Vanguardia."
+            "title": "«Francesc Seguí ‘no feu res de roín’», de Julià Guillamon",
+            "url": "https://www.lavanguardia.com/cultura/culturas/20260829/11618999/francesc-segui-feu-res-roin.html",
+            "summary": "Julià Guillamon llig Terres bàrbares com una novel·la que connecta la Brigada Politicosocial i la persecució del comunisme a València amb els silencis de la Transició i la crisi del periodisme.",
+            "photo": {
+              "src": "assets/img/en-parlen/lavanguardia-terres-barbares.webp",
+              "alt": "Imatge de la ressenya de Terres bàrbares a La Vanguardia"
+            }
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -1124,7 +1138,12 @@
             "tag": "La Veu dels Llibres",
             "title": "«Contra la llengua dels valencians», de Pedro García Pilán",
             "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/contra-la-llengua-dels-valencians-de-vicent-flor-13906/",
-            "summary": "Pedro García Pilán analitza l'assaig sobre els atacs al valencià durant dècades i la seua subordinació al castellà, i el presenta com una obra rigorosa i necessària."
+            "summary": "Pedro García Pilán analitza l'assaig sobre els atacs al valencià durant dècades i la seua subordinació al castellà, i el presenta com una obra rigorosa i necessària.",
+            "photo": {
+              "src": "assets/img/en-parlen/laveudelsllibres-contra-la-llengua.webp",
+              "alt": "Portada de Contra la llengua dels valencians a La Veu dels Llibres",
+              "fit": "contain"
+            }
           },
           {
             "book": "Terres bàrbares",
@@ -1132,7 +1151,11 @@
             "tag": "elDiario.es",
             "title": "«El ritme que no cessa», de Lourdes Toledo",
             "url": "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/ritme-no-cessa_132_13194126.html",
-            "summary": "Lourdes Toledo considera que Terres bàrbares confirma el talent de Vicent Flor per al ritme i la construcció narrativa, amb una trama que enganxa des de les primeres pàgines."
+            "summary": "Lourdes Toledo considera que Terres bàrbares confirma el talent de Vicent Flor per al ritme i la construcció narrativa, amb una trama que enganxa des de les primeres pàgines.",
+            "photo": {
+              "src": "assets/img/en-parlen/eldiario-terres-barbares.webp",
+              "alt": "Vicent Flor amb Lourdes Toledo a la Fira del Llibre de València"
+            }
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -1140,7 +1163,12 @@
             "tag": "Blog de la Revista de Llengua i Dret",
             "title": "«Cartografia d'una lluita persistent i fatigosa», de Rafael Castelló-Cogollos",
             "url": "https://eapc-rld.blog.gencat.cat/2026/04/16/cartografia-duna-lluita-persistent-i-fatigosa-rafael-castello-cogollos/",
-            "summary": "Rafael Castelló-Cogollos valora l'assaig com una descripció útil del secessionisme lingüístic valencià com a estratègia sistemàtica."
+            "summary": "Rafael Castelló-Cogollos valora l'assaig com una descripció útil del secessionisme lingüístic valencià com a estratègia sistemàtica.",
+            "photo": {
+              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
+              "alt": "Portada de Contra la llengua dels valencians",
+              "fit": "contain"
+            }
           },
           {
             "book": "Terres bàrbares",
@@ -1148,7 +1176,12 @@
             "tag": "Diari La Veu",
             "title": "«Quan parla el silenci», de Salvador Vendrell",
             "url": "https://www.diarilaveu.cat/opinio/quan-parla-el-silenci-630041/",
-            "summary": "Salvador Vendrell llig Terres bàrbares com una novel·la sobre les herències de silenci que marquen el present, i sosté que conéixer la veritat té un cost personal i social."
+            "summary": "Salvador Vendrell llig Terres bàrbares com una novel·la sobre les herències de silenci que marquen el present, i sosté que conéixer la veritat té un cost personal i social.",
+            "photo": {
+              "src": "assets/img/en-parlen/diarilaveu-quan-parla-el-silenci.webp",
+              "alt": "Imatge de l'article de Salvador Vendrell a Diari La Veu",
+              "fit": "contain"
+            }
           },
           {
             "book": "Terres bàrbares",
@@ -1156,7 +1189,12 @@
             "tag": "La Veu dels Llibres",
             "title": "«Terres bàrbares», de Llúcia Casanova",
             "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/terres-barbares-de-vicent-flor-2-13201/",
-            "summary": "Llúcia Casanova llig la novel·la com una exploració dels silencis familiars: un fill de cinquanta anys vol saber si el pare va col·laborar amb la policia franquista."
+            "summary": "Llúcia Casanova llig la novel·la com una exploració dels silencis familiars: un fill de cinquanta anys vol saber si el pare va col·laborar amb la policia franquista.",
+            "photo": {
+              "src": "assets/img/en-parlen/laveudelsllibres-terres-barbares.webp",
+              "alt": "Portada de Terres bàrbares a La Veu dels Llibres",
+              "fit": "contain"
+            }
           },
           {
             "book": "Terres bàrbares",
@@ -1164,7 +1202,11 @@
             "tag": "VilaWeb",
             "title": "«Sobre les terres bàrbares», de Núria Cadenes",
             "url": "https://www.vilaweb.cat/noticies/sobre-les-terres-barbares/",
-            "summary": "Núria Cadenes recomana Terres bàrbares, una novel·la que barreja fets reals i ficció sobre la memòria i la dificultat de la veritat a València."
+            "summary": "Núria Cadenes recomana Terres bàrbares, una novel·la que barreja fets reals i ficció sobre la memòria i la dificultat de la veritat a València.",
+            "photo": {
+              "src": "assets/img/en-parlen/vilaweb-terres-barbares.webp",
+              "alt": "Imatge de la ressenya de Terres bàrbares a VilaWeb"
+            }
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -1172,7 +1214,12 @@
             "tag": "Caràcters",
             "title": "Ressenya de Carles Miret",
             "url": "https://divulgacionturia.uv.es/index.php/caracters/article/view/755",
-            "summary": "Carles Miret ressenya Contra la llengua dels valencians a la revista Caràcters (núm. 104, desembre de 2025)."
+            "summary": "Carles Miret ressenya Contra la llengua dels valencians a la revista Caràcters (núm. 104, desembre de 2025).",
+            "photo": {
+              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
+              "alt": "Portada de Contra la llengua dels valencians",
+              "fit": "contain"
+            }
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -1180,7 +1227,11 @@
             "tag": "Editorial Afers",
             "title": "«Una batalla contra els valencians: un diagnòstic incòmode», de Daniel P. Grau",
             "url": "https://editorialafers.blogspot.com/2025/11/una-batalla-contra-els-valencians-un.html",
-            "summary": "Daniel P. Grau comenta l'assaig de Vicent Flor sobre el secessionisme lingüístic i el considera un diagnòstic incòmode però necessari."
+            "summary": "Daniel P. Grau comenta l'assaig de Vicent Flor sobre el secessionisme lingüístic i el considera un diagnòstic incòmode però necessari.",
+            "photo": {
+              "src": "assets/img/en-parlen/afers-contra-la-llengua.webp",
+              "alt": "Imatge de la ressenya a l'Editorial Afers"
+            }
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -1188,7 +1239,11 @@
             "tag": "VilaWeb",
             "title": "«Contra la llengua dels valencians», de Núria Cadenes",
             "url": "https://www.vilaweb.cat/noticies/contra-llengua-valencians-nuria-cadenes/",
-            "summary": "Núria Cadenes explica com, segons el llibre, el blaverisme busca mantindre el valencià subordinat al castellà i el País Valencià sotmés a la nació espanyola."
+            "summary": "Núria Cadenes explica com, segons el llibre, el blaverisme busca mantindre el valencià subordinat al castellà i el País Valencià sotmés a la nació espanyola.",
+            "photo": {
+              "src": "assets/img/en-parlen/vilaweb-contra-la-llengua.webp",
+              "alt": "Imatge de la ressenya de Contra la llengua dels valencians a VilaWeb"
+            }
           }
         ]
       },
@@ -1202,7 +1257,11 @@
             "tag": "El Temps",
             "title": "Vicent Flor: «Els maltractadors de la dictadura franquista eren persones normals»",
             "url": "https://www.eltemps.cat/article/67071/vicent-flor-els-maltractadors-de-la-dictadura-franquista-eren-persones-normals",
-            "summary": "Entrevista de Xavier Aliaga amb motiu de Terres bàrbares: un periodista que descobreix un secret familiar i una realitat que no es pot reduir a bons i dolents."
+            "summary": "Entrevista de Xavier Aliaga amb motiu de Terres bàrbares: un periodista que descobreix un secret familiar i una realitat que no es pot reduir a bons i dolents.",
+            "photo": {
+              "src": "assets/img/en-parlen/eltemps-2026.webp",
+              "alt": "Vicent Flor, entrevistat a El Temps"
+            }
           },
           {
             "book": "Terres bàrbares",
@@ -1210,7 +1269,11 @@
             "tag": "VilaWeb",
             "title": "Vicent Flor: «Moltes vegades les famílies són clans d'ocultació»",
             "url": "https://www.vilaweb.cat/noticies/vicent-flor-moltes-vegades-les-families-son-clans-docultacio/",
-            "summary": "Entrevista d'Esperança Camps amb motiu de Terres bàrbares: silencis familiars, repressió franquista a València i el paper dels periodistes."
+            "summary": "Entrevista d'Esperança Camps amb motiu de Terres bàrbares: silencis familiars, repressió franquista a València i el paper dels periodistes.",
+            "photo": {
+              "src": "assets/img/en-parlen/vilaweb-2026.webp",
+              "alt": "Vicent Flor, entrevistat a VilaWeb"
+            }
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -1218,7 +1281,11 @@
             "tag": "La Vanguardia",
             "title": "Vicent Flor: el PP està trencant consensos històrics sobre la llengua",
             "url": "https://www.lavanguardia.com/local/valencia/20251005/11123509/vicent-flor-pp-esta-yendo-mas-lengua-rompiendo-consensos-historicos.html",
-            "summary": "Entrevista amb motiu de Contra la llengua dels valencians sobre la política lingüística del PP valencià."
+            "summary": "Entrevista amb motiu de Contra la llengua dels valencians sobre la política lingüística del PP valencià.",
+            "photo": {
+              "src": "assets/img/en-parlen/lavanguardia-2025.webp",
+              "alt": "Vicent Flor, entrevistat a La Vanguardia"
+            }
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -1226,7 +1293,11 @@
             "tag": "VilaWeb",
             "title": "Vicent Flor: «Els espanyolistes i antivalencians no són idiotes, és gent que vol eliminar el valencià»",
             "url": "https://www.vilaweb.cat/noticies/vicent-flor-els-espanyolistes-i-antivalencians-no-son-idiotes-son-gent-que-volen-acabar-amb-el-valencia/",
-            "summary": "Entrevista d'Esperança Camps amb motiu de Contra la llengua dels valencians: el secessionisme lingüístic com a estratègia deliberada per arraconar el català."
+            "summary": "Entrevista d'Esperança Camps amb motiu de Contra la llengua dels valencians: el secessionisme lingüístic com a estratègia deliberada per arraconar el català.",
+            "photo": {
+              "src": "assets/img/en-parlen/vilaweb-2025.webp",
+              "alt": "Vicent Flor, entrevistat a VilaWeb"
+            }
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -1234,35 +1305,57 @@
             "tag": "El Temps",
             "title": "Vicent Flor: «Mazón és el president més antivalencià de la història de l'autonomia»",
             "url": "https://www.eltemps.cat/article/66543/vicent-flor-mazon-es-el-president-mes-antivalencia-de-la-historia-de-lautonomia",
-            "summary": "Entrevista de Violeta Tena amb motiu de Contra la llengua dels valencians: el blaverisme i el secessionisme lingüístic continuen vius."
+            "summary": "Entrevista de Violeta Tena amb motiu de Contra la llengua dels valencians: el blaverisme i el secessionisme lingüístic continuen vius.",
+            "photo": {
+              "src": "assets/img/en-parlen/eltemps-2025.webp",
+              "alt": "Vicent Flor, entrevistat a El Temps"
+            }
           },
           {
             "date": "15/11/2023",
             "tag": "VilaWeb",
             "title": "Vicent Flor: «Extracció colonial de rendes, això passa al País Valencià»",
             "url": "https://www.vilaweb.cat/noticies/vicent-flor-extraccio-colonial-rendes-pais-valencia/",
-            "summary": "Entrevista d'Andreu Barnils en acabar l'etapa al capdavant de la Institució Alfons el Magnànim: finançament, anticatalanisme i blaverisme."
+            "summary": "Entrevista d'Andreu Barnils en acabar l'etapa al capdavant de la Institució Alfons el Magnànim: finançament, anticatalanisme i blaverisme.",
+            "photo": {
+              "src": "assets/img/en-parlen/vilaweb-2023.webp",
+              "alt": "Vicent Flor, entrevistat a VilaWeb"
+            }
           },
           {
             "date": "01/2019",
             "tag": "Llegir en català",
             "title": "Vicent Flor: «Davant la minorització de la nostra llengua, València i Barcelona s'han de mirar més»",
             "url": "https://www.llegir.cat/2019/01/vicent-flor-davant-la-minoritzacio-de-la-nostra-llengua-valencia-i-barcelona-shan-de-mirar-mes/",
-            "summary": "Entrevista d'Álvaro Muñoz sobre la gestió al capdavant de la Institució Alfons el Magnànim, el valencià en l'alta cultura i la relació editorial entre el País Valencià i Catalunya."
+            "summary": "Entrevista d'Álvaro Muñoz sobre la gestió al capdavant de la Institució Alfons el Magnànim, el valencià en l'alta cultura i la relació editorial entre el País Valencià i Catalunya.",
+            "photo": {
+              "src": "assets/img/en-parlen/llegir-2019.webp",
+              "alt": "Vicent Flor, entrevistat a Llegir en català"
+            }
           },
           {
             "date": "2018",
             "tag": "Caràcters",
             "title": "Entrevista a Vicent Flor",
             "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6493406",
-            "summary": "Entrevista de Carles Fenollosa a la revista Caràcters (núm. 83)."
+            "summary": "Entrevista de Carles Fenollosa a la revista Caràcters (núm. 83).",
+            "photo": {
+              "src": "assets/img/vicent-flor-retrat.webp",
+              "alt": "Vicent Flor",
+              "fit": "contain"
+            }
           },
           {
             "date": "2012",
             "tag": "Caràcters",
             "title": "«El blaverisme ha estat un dels factors clau que han donat la majoria social al PP»",
             "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3962416",
-            "summary": "Entrevista d'Antoni Rubio a la revista Caràcters (núm. 58)."
+            "summary": "Entrevista d'Antoni Rubio a la revista Caràcters (núm. 58).",
+            "photo": {
+              "src": "assets/img/vicent-flor-retrat.webp",
+              "alt": "Vicent Flor",
+              "fit": "contain"
+            }
           }
         ]
       },
@@ -1276,14 +1369,23 @@
             "title": "Terres bàrbares",
             "url": "https://www.eldiario.es/comunitat-valenciana/val/marti-dominguez-vicent-flor-i-montse-virgili-finalistes-xxviie-premi-joaquim-amat-piniella_1_13727212.html",
             "summary": "Finalista del XXVII Premi Joaquim Amat-Piniella (Manresa) amb Terres bàrbares, juntament amb Martí Domínguez i Montse Virgili. El guanyador es coneixerà el 24 de febrer de 2027.",
-            "link_label": "Llegir la notícia a elDiario.es"
+            "link_label": "Llegir la notícia a elDiario.es",
+            "photo": {
+              "src": "assets/img/en-parlen/amat-piniella-2026.webp",
+              "alt": "Cartell dels finalistes del XXVII Premi Joaquim Amat-Piniella"
+            }
           },
           {
             "date": "2021",
             "tag": "Premi Joanot Martorell",
             "title": "El carrer de baix",
             "url": "https://www.grup62.cat/llibre-el-carrer-de-baix/343398",
-            "summary": "Premi Joanot Martorell de narrativa 2021 per la novel·la El carrer de baix (Edicions 62, 2022)."
+            "summary": "Premi Joanot Martorell de narrativa 2021 per la novel·la El carrer de baix (Edicions 62, 2022).",
+            "photo": {
+              "src": "assets/img/llibre-el-carrer-de-baix.webp",
+              "alt": "Portada de El carrer de baix",
+              "fit": "contain"
+            }
           }
         ]
       },
