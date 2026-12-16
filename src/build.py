@@ -441,6 +441,15 @@ def entry_card(a, topics=None):
     if a.get("link_label"):
         more = f'\n    <p class="mt-3 text-sm"><a href="{e(a["url"])}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-medium text-orange-600 hover:text-orange-700 hover:underline">{e(a["link_label"])}{icon("arrow-right", 16, "ml-1")}</a></p>'
     chips = ""
+    if a.get("url"):
+        title_html = f'<a {ext(a["url"])} class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">{e(a["title"])}</a>'
+    else:
+        title_html = e(a["title"])
+    gallery = ""
+    if a.get("images"):
+        gallery = '\n    <div class="entry-gallery">' + "".join(
+            f'<a href="/{e(im["src"])}" target="_blank" rel="noopener"><img src="/{e(im["src"])}" alt="{e(im["alt"])}" loading="lazy"></a>'
+            for im in a["images"]) + "</div>"
     book = ""
     if a.get("book"):
         book = f'<div class="flex items-center gap-1.5 font-semibold text-neutral-800">{icon("book-open", 16, "text-orange-500")}<span>{e(a["book"])}</span></div>\n      '
@@ -466,9 +475,9 @@ def entry_card(a, topics=None):
       <div class="flex items-center gap-1.5">{icon("tag", 16, "text-amber-600")}<span class="text-amber-700 font-medium px-2 py-0.5 bg-amber-50 rounded-full">{e(a["tag"])}</span></div>
     </div>
     <h3 class="text-2xl font-bold text-neutral-900 mb-1 group-hover:text-amber-700 transition-colors">
-      <a {ext(a["url"])} class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">{e(a["title"])}</a>
+      {title_html}
     </h3>
-    {summary}{more}{shot}
+    {summary}{more}{shot}{gallery}
     {chips}
   </div>
 </article>'''

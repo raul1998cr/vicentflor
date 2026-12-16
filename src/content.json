@@ -1111,6 +1111,14 @@
             "summary": "Xavier Serra presenta el llibre, que reuneix escrits sobre el secessionisme lingüístic al País Valencià després de la dictadura, i el compara amb els casos de Moldàvia i de la Franja (vol. 10, 2026)."
           },
           {
+            "book": "Terres bàrbares",
+            "date": "29/08/2026",
+            "tag": "La Vanguardia",
+            "title": "Ressenya a La Vanguardia",
+            "url": "https://www.lavanguardia.com/cultura/culturas/20260829/11618999/francesc-segui-feu-res-roin.amp.html",
+            "summary": "Ressenya de Terres bàrbares a la secció de cultura de La Vanguardia."
+          },
+          {
             "book": "Contra la llengua dels valencians",
             "date": "08/05/2026",
             "tag": "La Veu dels Llibres",
@@ -1160,11 +1168,11 @@
           },
           {
             "book": "Contra la llengua dels valencians",
-            "date": "2026",
+            "date": "12/2025",
             "tag": "Caràcters",
-            "title": "Ressenya a la revista Caràcters",
+            "title": "Ressenya de Carles Miret",
             "url": "https://divulgacionturia.uv.es/index.php/caracters/article/view/755",
-            "summary": "Ressenya de Contra la llengua dels valencians a Caràcters, revista de la Universitat de València."
+            "summary": "Carles Miret ressenya Contra la llengua dels valencians a la revista Caràcters (núm. 104, desembre de 2025)."
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -1575,7 +1583,30 @@
       {
         "id": "presentacions",
         "title": "Presentacions",
-        "items": []
+        "items": [
+          {
+            "book": "Terres bàrbares",
+            "date": "17/11/2026",
+            "tag": "Silla",
+            "title": "Presentació de Terres bàrbares a Silla",
+            "url": "",
+            "summary": "Presentació de la novel·la a la Biblioteca Pública Xelo Carbonell i Company de Silla, dins de la 36a Setmana de les Lletres Valencianes.",
+            "images": [
+              {
+                "src": "assets/img/actes/silla-2026-presentacio.webp",
+                "alt": "Vicent Flor durant la presentació de Terres bàrbares a la Biblioteca Pública de Silla"
+              },
+              {
+                "src": "assets/img/actes/silla-2026-cartell.webp",
+                "alt": "Cartell de la presentació de Terres bàrbares a Silla, 36a Setmana de les Lletres Valencianes"
+              },
+              {
+                "src": "assets/img/actes/silla-2026-anunci.webp",
+                "alt": "Anunci de la presentació de Terres bàrbares a la Biblioteca Pública Xelo Carbonell i Company"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "clubs-de-lectura",
