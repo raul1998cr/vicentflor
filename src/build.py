@@ -264,7 +264,7 @@ def home():
     facts = "".join(f'''
 <div class="about-fact">
   <div class="about-icon">{icon(a["icon"], 20)}</div>
-  <div><h3>{e(a["title"])}</h3><p>{e(a["text"])}</p></div>
+  <div><h3>{e(a["title"])}</h3><p>{rich(a["text"])}</p></div>
 </div>''' for a in h["about"][1:])
     areas = "".join(f'''
 <div data-reveal>
@@ -421,6 +421,11 @@ def subnav(sections):
         f'<a href="#{sec["id"]}" class="px-5 py-2 rounded-full bg-white border border-neutral-200 text-neutral-700 font-medium hover:border-orange-500 hover:text-orange-600 transition-colors">{e(sec["title"])}</a>'
         for sec in sections)
     return f'<nav class="flex flex-wrap justify-center gap-3 mb-16" aria-label="Subseccions">{links}</nav>'
+
+
+def rich(t):
+    """Escapa el text i converteix *així* en cursiva."""
+    return re.sub(r"\*(.+?)\*", r"<em>\1</em>", e(t))
 
 
 def section_title(sec, icon_name="book-open"):

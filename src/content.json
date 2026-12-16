@@ -18,23 +18,23 @@
         "text": "Vicent Flor (València, 1971). Llig i escric llibres, novel·les i assaigs. També escric articles d'investigació en revistes especialitzades i, en premsa digital, anàlisis social i cultural, ressenyes de llibres i articles d'opinió."
       },
       {
+        "icon": "pen-tool",
+        "title": "Què escric?",
+        "text": "Els meus darrers dos llibres són la novel·la *Terres bàrbares* (#terresbàrbares) i l'assaig *Contra la llengua dels valencians. Una batalla per la cultura* (#contralallengua). També escric ressenyes de llibres per a La Veu dels Llibres (#elsmeusllibres), anàlisi social i cultural per a l'edició valenciana d'eldiario.es (#capaltard i #colpcultural) i articles d'opinió per al diari La Veu (#dicelquepense)."
+      },
+      {
         "icon": "graduation-cap",
-        "title": "Formació",
+        "title": "Què he estudiat?",
         "text": "Soc llicenciat en ciències polítiques i en antropologia social i cultural (ambdues carreres per la UNED) i doctor en sociologia (Universitat de València)."
       },
       {
         "icon": "briefcase",
-        "title": "Trajectòria Professional",
-        "text": "Vaig ser durant més de quinze anys professor de sociologia a la Universitat de València i director de la Institució Alfons el Magnànim de 2015 a 2024. Soc conservador de museu i gestor cultural. Vaig guanyar una plaça com a funcionari de carrera i vaig triar tornar al Museu Valencià de la Il·lustració i de la Modernitat (1998-2015 i 2024-2026), però, pel que siga, els actuals responsables polítics em van canviar a la secció de \"logística i búsqueda de recursos culturals\" de l'àrea de cultura de la Diputació de València."
-      },
-      {
-        "icon": "pen-tool",
-        "title": "Escriptura",
-        "text": "Els meus darrers dos llibres són la novel·la Terres bàrbares (#terresbàrbares) i l'assaig Contra la llengua dels valencians (#contralallengua). També escric ressenyes de llibres per a La Veu dels Llibres (#elsmeusllibres), articles d'opinió per al diari La Veu (#dicelquepense) i anàlisi social i cultural per a l'edició valenciana d'eldiario.es (#capaltard i #colpcultural)."
+        "title": "Què he fet i on treballe?",
+        "text": "Vaig ser durant més de quinze anys professor de sociologia a la Universitat de València i director de la Institució Alfons el Magnànim de 2015 a 2024. Soc conservador de museu i gestor cultural. Vaig guanyar una plaça de funcionari de carrera i vaig triar tornar al Museu Valencià de la Il·lustració i de la Modernitat (1998-2015 i 2024-2026), però, pel que siga, els actuals responsables polítics em van canviar a la secció de \"logística i búsqueda de recursos culturals\" de l'àrea de cultura de la Diputació de València."
       },
       {
         "icon": "heart",
-        "title": "Interessos Personals",
+        "title": "Què m'interessa?",
         "text": "M'agrada llegir, viatjar, passejar per la Vall de Gallinera i el vi en companyia de bona gent. Abans m'interessava més el futbol. Continue sent, tot i Peter Lim i la Curva Nord, seguidor del València CF."
       }
     ],
@@ -1111,12 +1111,28 @@
             "summary": "Xavier Serra presenta el llibre, que reuneix escrits sobre el secessionisme lingüístic al País Valencià després de la dictadura, i el compara amb els casos de Moldàvia i de la Franja (vol. 10, 2026)."
           },
           {
+            "book": "Contra la llengua dels valencians",
+            "date": "08/05/2026",
+            "tag": "La Veu dels Llibres",
+            "title": "«Contra la llengua dels valencians», de Pedro García Pilán",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/contra-la-llengua-dels-valencians-de-vicent-flor-13906/",
+            "summary": "Pedro García Pilán analitza l'assaig sobre els atacs al valencià durant dècades i la seua subordinació al castellà, i el presenta com una obra rigorosa i necessària."
+          },
+          {
             "book": "Terres bàrbares",
             "date": "05/05/2026",
             "tag": "elDiario.es",
             "title": "«El ritme que no cessa», de Lourdes Toledo",
             "url": "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/ritme-no-cessa_132_13194126.html",
             "summary": "Lourdes Toledo considera que Terres bàrbares confirma el talent de Vicent Flor per al ritme i la construcció narrativa, amb una trama que enganxa des de les primeres pàgines."
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "16/04/2026",
+            "tag": "Blog de la Revista de Llengua i Dret",
+            "title": "«Cartografia d'una lluita persistent i fatigosa», de Rafael Castelló-Cogollos",
+            "url": "https://eapc-rld.blog.gencat.cat/2026/04/16/cartografia-duna-lluita-persistent-i-fatigosa-rafael-castello-cogollos/",
+            "summary": "Rafael Castelló-Cogollos valora l'assaig com una descripció útil del secessionisme lingüístic valencià com a estratègia sistemàtica."
           },
           {
             "book": "Terres bàrbares",
@@ -1141,6 +1157,30 @@
             "title": "«Sobre les terres bàrbares», de Núria Cadenes",
             "url": "https://www.vilaweb.cat/noticies/sobre-les-terres-barbares/",
             "summary": "Núria Cadenes recomana Terres bàrbares, una novel·la que barreja fets reals i ficció sobre la memòria i la dificultat de la veritat a València."
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "2026",
+            "tag": "Caràcters",
+            "title": "Ressenya a la revista Caràcters",
+            "url": "https://divulgacionturia.uv.es/index.php/caracters/article/view/755",
+            "summary": "Ressenya de Contra la llengua dels valencians a Caràcters, revista de la Universitat de València."
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "11/2025",
+            "tag": "Editorial Afers",
+            "title": "«Una batalla contra els valencians: un diagnòstic incòmode», de Daniel P. Grau",
+            "url": "https://editorialafers.blogspot.com/2025/11/una-batalla-contra-els-valencians-un.html",
+            "summary": "Daniel P. Grau comenta l'assaig de Vicent Flor sobre el secessionisme lingüístic i el considera un diagnòstic incòmode però necessari."
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "15/10/2025",
+            "tag": "VilaWeb",
+            "title": "«Contra la llengua dels valencians», de Núria Cadenes",
+            "url": "https://www.vilaweb.cat/noticies/contra-llengua-valencians-nuria-cadenes/",
+            "summary": "Núria Cadenes explica com, segons el llibre, el blaverisme busca mantindre el valencià subordinat al castellà i el País Valencià sotmés a la nació espanyola."
           }
         ]
       },
@@ -1149,6 +1189,7 @@
         "title": "Entrevistes",
         "items": [
           {
+            "book": "Terres bàrbares",
             "date": "04/03/2026",
             "tag": "El Temps",
             "title": "Vicent Flor: «Els maltractadors de la dictadura franquista eren persones normals»",
@@ -1156,11 +1197,36 @@
             "summary": "Entrevista de Xavier Aliaga amb motiu de Terres bàrbares: un periodista que descobreix un secret familiar i una realitat que no es pot reduir a bons i dolents."
           },
           {
+            "book": "Terres bàrbares",
             "date": "19/02/2026",
             "tag": "VilaWeb",
             "title": "Vicent Flor: «Moltes vegades les famílies són clans d'ocultació»",
             "url": "https://www.vilaweb.cat/noticies/vicent-flor-moltes-vegades-les-families-son-clans-docultacio/",
             "summary": "Entrevista d'Esperança Camps amb motiu de Terres bàrbares: silencis familiars, repressió franquista a València i el paper dels periodistes."
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "05/10/2025",
+            "tag": "La Vanguardia",
+            "title": "Vicent Flor: el PP està trencant consensos històrics sobre la llengua",
+            "url": "https://www.lavanguardia.com/local/valencia/20251005/11123509/vicent-flor-pp-esta-yendo-mas-lengua-rompiendo-consensos-historicos.html",
+            "summary": "Entrevista amb motiu de Contra la llengua dels valencians sobre la política lingüística del PP valencià."
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "01/10/2025",
+            "tag": "VilaWeb",
+            "title": "Vicent Flor: «Els espanyolistes i antivalencians no són idiotes, és gent que vol eliminar el valencià»",
+            "url": "https://www.vilaweb.cat/noticies/vicent-flor-els-espanyolistes-i-antivalencians-no-son-idiotes-son-gent-que-volen-acabar-amb-el-valencia/",
+            "summary": "Entrevista d'Esperança Camps amb motiu de Contra la llengua dels valencians: el secessionisme lingüístic com a estratègia deliberada per arraconar el català."
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "27/09/2025",
+            "tag": "El Temps",
+            "title": "Vicent Flor: «Mazón és el president més antivalencià de la història de l'autonomia»",
+            "url": "https://www.eltemps.cat/article/66543/vicent-flor-mazon-es-el-president-mes-antivalencia-de-la-historia-de-lautonomia",
+            "summary": "Entrevista de Violeta Tena amb motiu de Contra la llengua dels valencians: el blaverisme i el secessionisme lingüístic continuen vius."
           },
           {
             "date": "15/11/2023",
