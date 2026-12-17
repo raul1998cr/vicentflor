@@ -57,7 +57,7 @@ SOCIAL_ICON = {"Bluesky": "bluesky", "X": "x", "LinkedIn": "linkedin",
 
 NAV = [("/", "Presentació"), ("/llibres", "Llibres"), ("/en-parlen", "En parlen"),
        ("/entrevistes", "Entrevistes"),
-       ("/articles", "Articles"), ("/investigacio", "Investigació"), ("/actes", "Actes")]
+       ("/articles", "Articles"), ("/investigacio", "Investigació"), ("/actes", "Actes"), ("/premis", "Premis")]
 FOOT_NAV = NAV
 
 
@@ -634,7 +634,7 @@ def sectioned_page(key, path, icons, empty=None, footer_html=""):
             inner = f'<p class="text-neutral-600 text-lg bg-white rounded-xl border border-neutral-100 p-8 text-center" data-reveal>{e(empty or "")}</p>'
         secs.append(f'''
 <section id="{sec["id"]}" data-article-section>
-  {section_title(sec, icons.get(sec["id"], "book-open"))}
+  {section_title(sec, icons.get(sec["id"], "book-open")) if len(P["sections"]) > 1 else ""}
   {note}
   <div class="flex flex-col gap-6">{inner}
   </div>
@@ -642,7 +642,7 @@ def sectioned_page(key, path, icons, empty=None, footer_html=""):
     body = f'''<div class="min-h-screen bg-neutral-50 pt-32 pb-16">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     {page_header(P["title"], P["intro"], mb="mb-10")}
-    {subnav(P["sections"])}
+    {subnav(P["sections"]) if len(P["sections"]) > 1 else ""}
     {article_filters() if key == "articles" else ""}
     <div class="space-y-20">{"".join(secs)}
     </div>
@@ -729,7 +729,8 @@ def main():
     write("index.html", home())
     write("llibres/index.html", books())
     write("en-parlen/index.html", sectioned_page(
-        "en_parlen", "/en-parlen", {"ressenyes": "feather", "premis": "award", "lectors": "heart"}))
+        "en_parlen", "/en-parlen", {"ressenyes": "feather", "lectors": "heart"}))
+    write("premis/index.html", sectioned_page("premis", "/premis", {"premis": "award"}))
     write("entrevistes/index.html", sectioned_page(
         "entrevistes", "/entrevistes", {"premsa": "file-text", "radio": "mic", "tv": "video"}))
     write("articles/index.html", articles_page())

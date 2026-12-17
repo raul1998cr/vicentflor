@@ -39,7 +39,7 @@
         "icon": "award",
         "href": "/en-parlen",
         "title": "En parlen",
-        "text": "Ressenyes, premis i lectors"
+        "text": "Ressenyes i lectors"
       },
       {
         "icon": "user",
@@ -64,6 +64,12 @@
         "href": "/actes",
         "title": "Actes",
         "text": "Presentacions i clubs de lectura"
+      },
+      {
+        "icon": "award",
+        "href": "/premis",
+        "title": "Premis",
+        "text": "Premis i reconeixements"
       }
     ],
     "follow": {
@@ -288,6 +294,10 @@
     "/entrevistes": {
       "title": "Entrevistes - Vicent Flor",
       "description": "Entrevistes a Vicent Flor en premsa, ràdio, pòdcasts i televisió."
+    },
+    "/premis": {
+      "title": "Premis - Vicent Flor",
+      "description": "Premis i reconeixements a l'obra de Vicent Flor: Premi Joanot Martorell 2021 i finalista del Premi Joaquim Amat-Piniella."
     }
   },
   "articles": {
@@ -1148,7 +1158,7 @@
   },
   "en_parlen": {
     "title": "En parlen",
-    "intro": "Què es diu de l'obra de Vicent Flor: ressenyes, premis i l'opinió dels lectors",
+    "intro": "Què es diu de l'obra de Vicent Flor: ressenyes i l'opinió dels lectors",
     "sections": [
       {
         "id": "ressenyes",
@@ -1315,35 +1325,16 @@
               "src": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2022/02/0703_vicent_flor_alfons_magnanim_valencia_23-04-21_mathias_rodriguez_la_veu.jpg",
               "alt": "Vicent Flor"
             }
-          }
-        ]
-      },
-      {
-        "id": "premis",
-        "title": "Premis i guardons",
-        "items": [
-          {
-            "date": "2026",
-            "tag": "Premi Joaquim Amat-Piniella",
-            "title": "Terres bàrbares",
-            "url": "https://www.eldiario.es/comunitat-valenciana/val/marti-dominguez-vicent-flor-i-montse-virgili-finalistes-xxviie-premi-joaquim-amat-piniella_1_13727212.html",
-            "summary": "Finalista del XXVII Premi Joaquim Amat-Piniella (Manresa) amb Terres bàrbares, juntament amb Martí Domínguez i Montse Virgili. El guanyador es coneixerà el 24 de febrer de 2027.",
-            "link_label": "Llegir la notícia a elDiario.es",
-            "photo": {
-              "src": "assets/img/en-parlen/amat-piniella-2026.webp",
-              "alt": "Cartell dels finalistes del XXVII Premi Joaquim Amat-Piniella"
-            }
           },
           {
-            "date": "2021",
-            "tag": "Premi Joanot Martorell",
-            "title": "El carrer de baix",
-            "url": "https://www.grup62.cat/llibre-el-carrer-de-baix/343398",
-            "summary": "Premi Joanot Martorell de narrativa 2021 per la novel·la El carrer de baix (Edicions 62, 2022).",
+            "book": "El carrer de baix",
+            "tag": "Núvol",
+            "title": "«L'adolescència trencada»",
+            "url": "https://www.nuvol.com/llibres/ladolescencia-trencada-234141",
+            "summary": "«Els lectors restem acollits per una veu narrativa carregada d’humanitat que fa que la trama ens arribi amb la delicadesa de qui sap explicar les coses més esborronants d’una manera senzilla.»",
             "photo": {
-              "src": "assets/img/llibre-el-carrer-de-baix.webp",
-              "alt": "Portada de El carrer de baix",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/nuvol-adolescencia-trencada.webp",
+              "alt": "Vicent Flor"
             }
           }
         ]
@@ -1515,17 +1506,6 @@
             "width": 1000,
             "height": 492,
             "alt": "Captura del comentari de TIRANT sobre El carrer de baix a Goodreads"
-          },
-          {
-            "book": "El carrer de baix",
-            "date": "07/03/2023",
-            "tag": "Goodreads",
-            "title": "Comentari de Mar",
-            "url": "https://www.goodreads.com/review/show/5339848487",
-            "image": "/assets/img/lectors/el-carrer-de-baix-comentari-10.webp",
-            "width": 1000,
-            "height": 339,
-            "alt": "Captura del comentari de Mar sobre El carrer de baix a Goodreads"
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -2137,6 +2117,17 @@
             }
           },
           {
+            "date": "08/10/2023",
+            "tag": "Coses Dites",
+            "title": "Vicent Flor: Valencians i catalans, cosins germans?",
+            "url": "https://open.spotify.com/episode/23NNGDReqN02zG8SIzL6fX",
+            "summary": "Episodi del pòdcast Coses Dites amb Vicent Flor.",
+            "photo": {
+              "src": "https://i.scdn.co/image/ab6765630000ba8a173e74cc5ab0ab3b70477565",
+              "alt": "Coses Dites"
+            }
+          },
+          {
             "date": "2020",
             "tag": "Cròniques de l'Aïllament",
             "title": "Vicent Flor a l'aïllament",
@@ -2219,6 +2210,43 @@
               "src": "https://i.ytimg.com/vi/hE7LYXDeKO4/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
             }
+          }
+        ]
+      }
+    ]
+  },
+  "premis": {
+    "title": "Premis",
+    "intro": "Premis i reconeixements a l'obra de Vicent Flor",
+    "sections": [
+      {
+        "id": "premis",
+        "title": "Premis",
+        "items": [
+          {
+            "date": "2026",
+            "tag": "Premi Joaquim Amat-Piniella",
+            "title": "Terres bàrbares",
+            "url": "https://www.eldiario.es/comunitat-valenciana/val/marti-dominguez-vicent-flor-i-montse-virgili-finalistes-xxviie-premi-joaquim-amat-piniella_1_13727212.html",
+            "summary": "Finalista del XXVII Premi Joaquim Amat-Piniella (Manresa) amb Terres bàrbares, juntament amb Martí Domínguez i Montse Virgili. El guanyador es coneixerà el 24 de febrer de 2027.",
+            "link_label": "Llegir la notícia a elDiario.es",
+            "photo": {
+              "src": "assets/img/en-parlen/amat-piniella-2026.webp",
+              "alt": "Cartell dels finalistes del XXVII Premi Joaquim Amat-Piniella"
+            }
+          },
+          {
+            "date": "2021",
+            "tag": "Premi Joanot Martorell",
+            "title": "El carrer de baix",
+            "url": "https://www.nuvol.com/llibres/vicent-flor-i-miquel-angel-llauger-premis-ciutat-de-gandia-2021-229699",
+            "summary": "Premi Joanot Martorell de narrativa (Premis Ciutat de Gandia 2021) per la novel·la El carrer de baix (Edicions 62, 2022).",
+            "photo": {
+              "src": "assets/img/llibre-el-carrer-de-baix.webp",
+              "alt": "Portada de El carrer de baix",
+              "fit": "contain"
+            },
+            "link_label": "Llegir la notícia a Núvol"
           }
         ]
       }
