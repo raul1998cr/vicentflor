@@ -56,6 +56,7 @@ SOCIAL_ICON = {"Bluesky": "bluesky", "X": "x", "LinkedIn": "linkedin",
                "Facebook": "facebook", "Instagram": "instagram"}
 
 NAV = [("/", "Presentació"), ("/llibres", "Llibres"), ("/en-parlen", "En parlen"),
+       ("/entrevistes", "Entrevistes"),
        ("/articles", "Articles"), ("/investigacio", "Investigació"), ("/actes", "Actes")]
 FOOT_NAV = NAV
 
@@ -253,7 +254,13 @@ def page(path, body, extra_head=""):
 
 def home():
     h = C["home"]
-    f = h["featured"]
+    col = h["collage"]
+    collage = "".join(
+        f'\n      <a href="{e(b["href"])}" class="collage-item collage-{e(b["slug"])}" title="{e(b["title"])}">'
+        f'<img src="/{e(b["src"])}" alt="Coberta de {e(b["title"])}" loading="lazy"></a>' for b in col["books"])
+    quotes = "".join(
+        f'\n      <figure class="quote-card" data-reveal><blockquote>«{rich(q["text"])}»</blockquote>'
+        f'<figcaption>{e(q["author"])}</figcaption></figure>' for q in h["quotes"])
     hero = h["hero"]
     news = ""
     if hero.get("news"):
@@ -284,10 +291,9 @@ def home():
     <div class="hero-text text-center md:text-left" data-reveal>
       <span class="inline-block bg-orange-500 text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg mb-6 uppercase tracking-wider">{e(hero["kicker"])}</span>
       <h1 class="text-5xl md:text-7xl font-bold text-neutral-900 mb-4 leading-tight tracking-tight">{first} <span class="text-orange-500">{last}</span></h1>
-      <p class="text-xl md:text-2xl text-neutral-500 mb-6 font-light">{e(h["subtitle"])}</p>
-      <p class="text-lg text-neutral-600 {'mb-4' if hero.get('news') else 'mb-10'} max-w-xl leading-relaxed">{e(hero["lead"])}</p>{news}
+      <p class="hero-book text-5xl md:text-7xl font-bold text-neutral-800 mb-4 leading-tight tracking-tight italic">{e(hero["title2"])}</p>{news}
       <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-        <a href="/llibres#ficcio" class="inline-flex items-center justify-center px-8 py-4 bg-orange-500 hover:bg-orange-600 text-white font-medium rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg shadow-orange-500/30">Descobrir Terres bàrbares {icon("arrow-right", 20, "ml-2")}</a>
+        <a href="/llibres#ficcio" class="inline-flex items-center justify-center px-8 py-4 bg-orange-500 hover:bg-orange-600 text-white font-medium rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg shadow-orange-500/30">Descobreix&nbsp;<em>Terres Bàrbares</em> {icon("arrow-right", 20, "ml-2")}</a>
         <a href="/llibres" class="inline-flex items-center justify-center px-8 py-4 bg-white border-2 border-neutral-200 text-neutral-700 font-medium rounded-lg hover:border-orange-500 hover:text-orange-600 transition-all duration-300">Tots els llibres</a>
       </div>
     </div>
@@ -295,24 +301,11 @@ def home():
 </section>
 
 <section class="py-20 bg-neutral-100 relative overflow-hidden">
-  <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-orange-500/5 to-transparent skew-x-12"></div>
-  <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
-    <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-neutral-200" data-reveal>
-      <div class="flex flex-col md:flex-row">
-        <div class="md:w-2/5 relative min-h-[400px]">
-          <img src="/{f["image"]}" alt="{e(f["image_alt"])}" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
-        </div>
-        <div class="md:w-3/5 p-10 md:p-14 flex flex-col justify-center">
-          <h2 class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-2">{e(f["kicker"])}</h2>
-          <h3 class="text-4xl font-bold text-neutral-900 mb-2">{e(f["title"])}</h3>
-          <p class="text-xl text-neutral-500 italic mb-6">{e(f["subtitle"])}</p>
-          <p class="text-neutral-600 text-lg leading-relaxed mb-8">{e(f["text"])}</p>
-          <div class="flex flex-col sm:flex-row gap-4 mt-auto">
-            <a {ext(f["buy_url"])} class="inline-flex items-center justify-center px-8 py-3 bg-neutral-900 hover:bg-neutral-800 text-white font-medium rounded-lg transition-all duration-300 shadow-lg group">{icon("shopping-cart", 18, "mr-2 group-hover:scale-110 transition-transform")}Comprar Ara</a>
-            <a href="/llibres" class="inline-flex items-center justify-center px-8 py-3 bg-white border-2 border-neutral-200 text-neutral-700 font-medium rounded-lg hover:border-orange-500 hover:text-orange-600 transition-all duration-300">Veure Tots els Llibres {icon("arrow-right", 18, "ml-2")}</a>
-          </div>
-        </div>
-      </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <h2 class="section-kicker mb-10">{e(col["title"])}</h2>
+    <div class="books-collage" data-reveal>{collage}
+    </div>
+    <div class="quotes-grid">{quotes}
     </div>
   </div>
 </section>
@@ -336,7 +329,7 @@ def home():
 <section class="py-20 bg-neutral-100 border-t border-neutral-200">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="text-4xl font-light text-neutral-900 mb-12 text-center tracking-tight">Àrees d'<span class="text-orange-600 font-medium">Activitat</span></h2>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">{areas}
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">{areas}
     </div>
   </div>
 </section>
@@ -464,9 +457,10 @@ def entry_card(a, topics=None):
     if a.get("photo"):
         ph = a["photo"]
         fit = " is-contain" if ph.get("fit") == "contain" else ""
-        link = ext(a["url"]) if a.get("url") else f'href="/{e(ph["src"])}"'
+        src_url = ph["src"] if ph["src"].startswith("http") else "/" + ph["src"]
+        link = ext(a["url"]) if a.get("url") else f'href="{e(src_url)}"'
         photo = (f'\n  <a {link} class="entry-photo{fit}" tabindex="-1" aria-hidden="true">'
-                 f'<img src="/{e(ph["src"])}" alt="{e(ph["alt"])}" loading="lazy" decoding="async"></a>')
+                 f'<img src="{e(src_url)}" alt="{e(ph["alt"])}" loading="lazy" decoding="async"></a>')
     if topics is not None:
         labels = {t["id"]: t["label"] for t in C["articles"]["topics"]}
         search = fold(" ".join([a["title"], a["summary"], a["tag"]] + [labels[t] for t in topics]))
@@ -735,7 +729,9 @@ def main():
     write("index.html", home())
     write("llibres/index.html", books())
     write("en-parlen/index.html", sectioned_page(
-        "en_parlen", "/en-parlen", {"ressenyes": "feather", "entrevistes": "user", "premis": "award", "lectors": "heart"}))
+        "en_parlen", "/en-parlen", {"ressenyes": "feather", "premis": "award", "lectors": "heart"}))
+    write("entrevistes/index.html", sectioned_page(
+        "entrevistes", "/entrevistes", {"premsa": "file-text", "radio": "mic", "tv": "video"}))
     write("articles/index.html", articles_page())
     write("investigacio/index.html", research())
     A = C["actes"]
