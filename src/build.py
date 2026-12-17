@@ -448,7 +448,7 @@ def entry_card(a, topics=None):
         book = f'<div class="flex items-center gap-1.5 font-semibold text-neutral-800">{icon("book-open", 16, "text-orange-500")}<span>{e(a["book"])}</span></div>\n      '
     date = (f'<div class="flex items-center gap-1.5">{icon("calendar", 16, "text-neutral-400")}<time>{e(a["date"])}</time></div>'
             if a.get("date") else "")
-    summary = f'<p class="text-sm text-neutral-600 mt-2">{e(a["summary"])}</p>' if a.get("summary") else ""
+    summary = f'<p class="text-sm text-neutral-600 mt-2">{rich(a["summary"])}</p>' if a.get("summary") else ""
     shot = ""
     if a.get("image"):
         shot = (f'\n    <a {ext(a["url"])} class="block mt-4 rounded-lg overflow-hidden border border-neutral-200 hover:border-orange-500 transition-colors">'
