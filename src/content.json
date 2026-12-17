@@ -1162,9 +1162,8 @@
             "url": "https://www.nuvol.com/llibres/dos-periodistes-a-la-recerca-de-la-veritat-473246",
             "summary": "«El gran mèrit de Terres bàrbares és que confronta el lector amb la fragilitat de la veritat mateixa.»",
             "photo": {
-              "src": "assets/img/llibre-terres-barbares.webp",
-              "alt": "Portada de Terres bàrbares",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/nuvol-vicent-flor.webp",
+              "alt": "Vicent Flor"
             }
           },
           {
@@ -2138,17 +2137,6 @@
             }
           },
           {
-            "date": "",
-            "tag": "Diari La Veu",
-            "title": "La Nostra Veu #75 | Vicent Flor",
-            "url": "https://www.youtube.com/watch?v=hE7LYXDeKO4",
-            "summary": "Conversa amb Vicent Flor al pòdcast La Nostra Veu, del Diari La Veu.",
-            "photo": {
-              "src": "https://i.ytimg.com/vi/hE7LYXDeKO4/hqdefault.jpg",
-              "alt": "Miniatura del vídeo"
-            }
-          },
-          {
             "date": "2020",
             "tag": "Cròniques de l'Aïllament",
             "title": "Vicent Flor a l'aïllament",
@@ -2177,6 +2165,28 @@
             }
           },
           {
+            "date": "17/04/2012",
+            "tag": "Benigànim Digital TV",
+            "title": "Entrevista a Vicent Flor",
+            "url": "https://www.youtube.com/watch?v=7cK6XUQf0uE",
+            "summary": "Entrevista a Benigànim Digital TV, publicada per Editorial Afers.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/7cK6XUQf0uE/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
+            "date": "18/02/2010",
+            "tag": "Debat d'idees valencianistes",
+            "title": "Vicent Flor en el Debat d'idees valencianistes",
+            "url": "https://www.youtube.com/watch?v=2x5INE6r8Os",
+            "summary": "Intervenció de Vicent Flor en el Debat d'idees valencianistes.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/2x5INE6r8Os/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
             "book": "El carrer de baix",
             "date": "",
             "tag": "Ona Llibres",
@@ -2201,23 +2211,12 @@
           },
           {
             "date": "",
-            "tag": "Debat d'idees valencianistes",
-            "title": "Vicent Flor en el Debat d'idees valencianistes",
-            "url": "https://www.youtube.com/watch?v=2x5INE6r8Os",
-            "summary": "Intervenció de Vicent Flor en el Debat d'idees valencianistes.",
+            "tag": "Diari La Veu",
+            "title": "La Nostra Veu #75 | Vicent Flor",
+            "url": "https://www.youtube.com/watch?v=hE7LYXDeKO4",
+            "summary": "Conversa amb Vicent Flor al pòdcast La Nostra Veu, del Diari La Veu.",
             "photo": {
-              "src": "https://i.ytimg.com/vi/2x5INE6r8Os/hqdefault.jpg",
-              "alt": "Miniatura del vídeo"
-            }
-          },
-          {
-            "date": "17/04/2012",
-            "tag": "Benigànim Digital TV",
-            "title": "Entrevista a Vicent Flor",
-            "url": "https://www.youtube.com/watch?v=7cK6XUQf0uE",
-            "summary": "Entrevista a Benigànim Digital TV, publicada per Editorial Afers.",
-            "photo": {
-              "src": "https://i.ytimg.com/vi/7cK6XUQf0uE/hqdefault.jpg",
+              "src": "https://i.ytimg.com/vi/hE7LYXDeKO4/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
             }
           }
