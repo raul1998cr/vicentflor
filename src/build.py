@@ -274,14 +274,11 @@ def home():
   <div><h3>{e(a["title"])}</h3><p>{rich(a["text"])}</p></div>
 </div>''' for a in h["about"][1:])
     areas = "".join(f'''
-<div data-reveal>
-  <a href="{e(a["href"])}" class="block h-full p-8 bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 transform hover:scale-105 group border border-neutral-200 hover:border-orange-500">
-    <div class="w-14 h-14 bg-orange-50 border border-orange-100 rounded-lg flex items-center justify-center mb-6 group-hover:bg-orange-500 group-hover:border-orange-500 transition-colors duration-500">{icon(a["icon"], 28, "text-orange-500 group-hover:text-white transition-colors duration-500")}</div>
-    <h3 class="text-2xl font-medium text-neutral-900 mb-3 group-hover:text-orange-600 transition-colors">{e(a["title"])}</h3>
-    <p class="text-neutral-600 font-light">{e(a["text"])}</p>
-    <div class="mt-6 flex items-center text-orange-600 font-medium text-sm group-hover:text-orange-500">EXPLORAR {icon("arrow-right", 24, "ml-2 w-4 h-4 transform group-hover:translate-x-2 transition-transform")}</div>
-  </a>
-</div>''' for a in h["areas"])
+<a href="{e(a["href"])}" class="section-card group" data-reveal>
+  <span class="section-card-icon">{icon(a["icon"], 22)}</span>
+  <span class="section-card-body"><span class="section-card-title">{e(a["title"])}</span><span class="section-card-text">{e(a["text"])}</span></span>
+  {icon("arrow-right", 18, "section-card-arrow")}
+</a>''' for a in h["areas"])
     body = f'''
 <section class="hero relative overflow-hidden bg-neutral-50">
   <div class="hero-media" aria-hidden="false">
@@ -326,10 +323,10 @@ def home():
   </div>
 </section>
 
-<section class="py-20 bg-neutral-100 border-t border-neutral-200">
+<section class="py-16 bg-neutral-100 border-t border-neutral-200">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <h2 class="text-4xl font-light text-neutral-900 mb-12 text-center tracking-tight">Àrees d'<span class="text-orange-600 font-medium">Activitat</span></h2>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">{areas}
+    <h2 class="section-kicker mb-8">Seccions</h2>
+    <div class="sections-grid">{areas}
     </div>
   </div>
 </section>
@@ -362,6 +359,10 @@ def books():
             row = "md:flex-row-reverse" if i % 2 else "md:flex-row"
             tags = f'<span class="px-3 py-1 bg-neutral-900 text-white text-xs font-bold rounded-full tracking-wider">{e(b["year"])}</span>'
             tags += f'<span class="px-3 py-1 bg-neutral-100 text-neutral-600 text-xs font-medium rounded-full border border-neutral-200 uppercase tracking-tighter">{e(b["publisher"])}</span>'
+            if b.get("year2"):
+                tags += f'<span class="px-3 py-1 bg-neutral-900 text-white text-xs font-bold rounded-full tracking-wider">{e(b["year2"])}</span>'
+            if b.get("note"):
+                tags += f'<span class="px-3 py-1 bg-neutral-100 text-neutral-600 text-xs font-medium rounded-full border border-neutral-200">{e(b["note"])}</span>'
             if b.get("editions"):
                 tags += f'<span class="px-3 py-1 bg-neutral-100 text-neutral-600 text-xs font-medium rounded-full border border-neutral-200 uppercase tracking-tighter">{e(b["editions"])}</span>'
             if b.get("award"):
@@ -370,7 +371,7 @@ def books():
             cards.append(f'''
 <div class="flex flex-col {row} gap-8 items-stretch bg-white rounded-2xl shadow-sm border border-neutral-200 hover:shadow-xl transition-all duration-500 overflow-hidden group" data-reveal>
   <div class="w-full md:w-1/3 relative bg-neutral-50 flex items-center justify-center p-8 min-h-[400px]">
-    <div class="relative w-48 md:w-56 shadow-2xl transform transition-transform duration-500 group-hover:scale-105">
+    <div class="relative w-60 md:w-72 shadow-2xl transform transition-transform duration-500 group-hover:scale-105">
       <img src="/{b["cover"]}" alt="{e(b["title"])}" class="w-full h-auto object-cover rounded-sm shadow-lg border border-neutral-200" loading="lazy">
       <div class="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-r from-white/30 to-transparent mix-blend-overlay"></div>
     </div>
@@ -381,7 +382,7 @@ def books():
       <h3 class="text-3xl font-bold text-neutral-900 mb-2 tracking-tight">{e(b["title"])}</h3>
       {sub}
     </div>
-    <p class="text-neutral-600 mb-10 leading-relaxed font-light text-lg">{e(b["description"])}</p>
+    <div class="book-desc text-neutral-600 mb-10 leading-relaxed font-light text-lg">{"".join(f"<p>{rich(x)}</p>" for x in b["description"].split(chr(10)*2))}</div>
     <div class="flex flex-col sm:flex-row gap-4 mt-auto">
       <a {ext(b["buy_url"])} class="inline-flex items-center justify-center px-8 py-3.5 bg-neutral-900 hover:bg-neutral-800 text-white font-medium rounded-lg transition-all duration-300 transform hover:translate-y-[-2px] shadow-lg group/btn">{icon("shopping-cart", 18, "mr-2.5 group-hover/btn:scale-110 transition-transform")}Comprar Llibre</a>
       <a {ext(b["info_url"])} class="inline-flex items-center justify-center px-8 py-3.5 bg-white hover:bg-neutral-50 text-neutral-900 font-medium rounded-lg border border-neutral-300 hover:border-neutral-900 transition-all duration-300 transform hover:translate-y-[-2px]">Més Informació {icon("external-link", 16, "ml-2.5 opacity-50")}</a>

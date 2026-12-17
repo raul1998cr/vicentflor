@@ -8,7 +8,7 @@ Contacte: vicent.flor@gmail.com
 
 - [Vicent Flor - Escriptor](https://vicentflor.com/): Lloc web oficial de Vicent Flor, escriptor i sociòleg valencià. Llibres, articles, investigació i actes.
 - [Llibres - Vicent Flor](https://vicentflor.com/llibres): Llibres de Vicent Flor: novel·les (Terres bàrbares, El carrer de baix) i assajos sobre la societat valenciana.
-- [En parlen - Vicent Flor](https://vicentflor.com/en-parlen): Ressenyes, premis i opinions de lectors sobre l'obra de Vicent Flor.
+- [En parlen - Vicent Flor](https://vicentflor.com/en-parlen): Ressenyes i opinions de lectors sobre l'obra de Vicent Flor.
 - [Articles - Vicent Flor](https://vicentflor.com/articles): Articles de Vicent Flor a Diari La Veu, elDiario.es i La Veu dels Llibres.
 - [Investigació - Vicent Flor](https://vicentflor.com/investigacio): Publicacions acadèmiques de Vicent Flor en sociologia i ciència política: articles, capítols i tesi doctoral.
 - [Actes - Vicent Flor](https://vicentflor.com/actes): Presentacions de llibres i clubs de lectura amb Vicent Flor.
@@ -17,9 +17,9 @@ Contacte: vicent.flor@gmail.com
 
 ## Llibres
 
-- Terres Bàrbares: La desfeta valenciana (Edicions 62, 2026). https://www.grup62.cat/llibre-terres-barbares/442973
+- Terres Bàrbares (Edicions 62, 2026). https://www.grup62.cat/llibre-terres-barbares/442973
 - El carrer de baix (Edicions 62, 2022). https://www.grup62.cat/llibre-el-carrer-de-baix/343398
-- Contra la llengua dels valencians: Una batalla per la cultura (Afers, 2024). https://www.editorialafers.cat/ca/recerca-i-pensament/632-contra-la-llengua-dels-valencians-una-batalla-per-la-cultura-9791387680084.html
+- Contra la llengua dels valencians: Una batalla per la cultura (Afers, 2025). https://www.editorialafers.cat/ca/recerca-i-pensament/632-contra-la-llengua-dels-valencians-una-batalla-per-la-cultura-9791387680084.html
 - Nosaltres som el València: Futbol, poder i identitat (Afers, 2020). https://www.editorialafers.cat/ca/els-llibres-del-contemporani/492-nosaltres-som-el-valencia-futbol-poder-i-identitats-9788416260867.html
 - Societat Anònima: Els valencians, els diners i la política (Afers, 2015). https://www.editorialafers.cat/ca/els-llibres-del-contemporani/389-societat-anonima-9788416260072.html
 - Noves glòries a Espanya: Anticatalanisme i identitat valenciana (Afers, 2011). https://www.editorialafers.cat/ca/recerca-i-pensament/549-noves-glories-a-espanya-anticatalanisme-i-identitat-valenciana-9788418618291.html
