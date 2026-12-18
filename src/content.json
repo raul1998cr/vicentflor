@@ -1211,9 +1211,8 @@
             "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/contra-la-llengua-dels-valencians-de-vicent-flor-13906/",
             "summary": "«Ens trobem davant un treball fruit del ferm compromís de l’autor, escrit tant des de la militància com d’una decidida voluntat de fer del coneixement sociològic un servei públic. Un llibre que deixa, malgrat tot, una finestra oberta a l’esperança. A més, com ja s’ha apuntat, està ben escrit i la seua lectura és amena i accessible a tothom. Un llibre, doncs, que cal llegir.»",
             "photo": {
-              "src": "assets/img/en-parlen/laveudelsllibres-contra-la-llengua.webp",
-              "alt": "Portada de Contra la llengua dels valencians a La Veu dels Llibres",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/garcia-pilan-vicent-flor.webp",
+              "alt": "Vicent Flor"
             }
           },
           {
@@ -1318,6 +1317,30 @@
           },
           {
             "book": "El carrer de baix",
+            "date": "07/11/2022",
+            "tag": "Revista Saó",
+            "title": "«El carrer de baix», de Josep Palomero",
+            "url": "https://revistasao.cat/el-carrer-de-baix/",
+            "summary": "«L'obra és redona, es tanca bé i no deixa caps solts.»",
+            "photo": {
+              "src": "https://revistasao.cat/wp-content/uploads/2022/11/56-scaled.jpg",
+              "alt": "Ressenya d'El carrer de baix a Saó"
+            }
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "22/07/2022",
+            "tag": "El Temps",
+            "title": "«Novel·la i societat valenciana», de Ramon Pla i Arxé",
+            "url": "https://www.eltemps.cat/article/17484/novella-i-societat-valenciana",
+            "summary": "«Vicent Flor ho aconsegueix, i fa aflorar, en el “cas”, la tendresa i la tragèdia.»",
+            "photo": {
+              "src": "https://www.eltemps.cat/imatges/og/22669.jpeg",
+              "alt": "Ressenya d'El carrer de baix a El Temps"
+            }
+          },
+          {
+            "book": "El carrer de baix",
             "date": "05/02/2022",
             "tag": "La Veu dels Llibres",
             "title": "«Geografies existencials en ‘El carrer de baix’», de Valèria Gaillard",
@@ -1331,13 +1354,14 @@
           {
             "book": "El carrer de baix",
             "tag": "Núvol",
-            "title": "«L'adolescència trencada»",
+            "title": "«L'adolescència trencada», d'Anna Carreras i Aubets",
             "url": "https://www.nuvol.com/llibres/ladolescencia-trencada-234141",
             "summary": "«Els lectors restem acollits per una veu narrativa carregada d’humanitat que fa que la trama ens arribi amb la delicadesa de qui sap explicar les coses més esborronants d’una manera senzilla.»",
             "photo": {
               "src": "assets/img/en-parlen/nuvol-adolescencia-trencada.webp",
               "alt": "Vicent Flor"
-            }
+            },
+            "date": "04/02/2022"
           }
         ]
       },
@@ -2054,6 +2078,17 @@
             }
           },
           {
+            "date": "12/06/2021",
+            "tag": "La Veu dels Llibres",
+            "title": "Vicent Flor, els llibres del Magnànim",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/entrevistes/vicent-flor-els-llibres-del-magnanim-2262/",
+            "summary": "Entrevista de Vicent Garcia Devís sobre la Institució Alfons el Magnànim: la seua història, les publicacions en valencià i el context cultural.",
+            "photo": {
+              "src": "assets/img/en-parlen/laveudelsllibres-entrevista-2021.webp",
+              "alt": "Vicent Flor entre prestatgeries de llibres"
+            }
+          },
+          {
             "date": "01/2019",
             "tag": "Llegir en català",
             "title": "Vicent Flor: «Davant la minorització de la nostra llengua, València i Barcelona s'han de mirar més»",
@@ -2127,6 +2162,18 @@
             "photo": {
               "src": "https://i.scdn.co/image/ab6765630000ba8a173e74cc5ab0ab3b70477565",
               "alt": "Coses Dites"
+            }
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "11/05/2023",
+            "tag": "El Turrumpero",
+            "title": "Entrevista a Vicent Flor. I al Racó de Tastallibres, El carrer de baix",
+            "url": "https://open.spotify.com/episode/2QnkafQcYuEyO2RtT9QSEP",
+            "summary": "Entrevista sobre El carrer de baix: l'amor, la mort, l'amistat, la vida rural i els joves en acolliment.",
+            "photo": {
+              "src": "https://i.scdn.co/image/ab6765630000ba8a9c2e564c8d1f7d0080ce60ef",
+              "alt": "El Turrumpero"
             }
           },
           {
