@@ -63,13 +63,14 @@
     
     <div class="space-y-20">
 <section id="ressenyes" data-article-section>
-  <div class="flex items-center gap-4 mb-8 border-b border-neutral-200 pb-4" data-reveal>
-    <svg width="28" height="28" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.67 19a2 2 0 0 0 1.416-.588l6.154-6.172a6 6 0 0 0-8.49-8.49L5.586 9.914A2 2 0 0 0 5 11.328V18a1 1 0 0 0 1 1z"></path><path d="M16 8 2 22"></path><path d="M17.5 15H9"></path></svg>
-    <h2 class="text-3xl font-bold text-neutral-900 tracking-tight uppercase">Ressenyes</h2>
+  <div class="flex flex-wrap items-end gap-x-6 gap-y-3 mb-8 border-b border-neutral-200 pb-4" data-reveal>
+    <div class="flex items-center gap-4"><svg width="28" height="28" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.67 19a2 2 0 0 0 1.416-.588l6.154-6.172a6 6 0 0 0-8.49-8.49L5.586 9.914A2 2 0 0 0 5 11.328V18a1 1 0 0 0 1 1z"></path><path d="M16 8 2 22"></path><path d="M17.5 15H9"></path></svg>
+    <h2 class="text-3xl font-bold text-neutral-900 tracking-tight uppercase">Ressenyes</h2></div>
+    <div class="book-chips" role="group" aria-label="Filtra per llibre"><button type="button" class="book-chip is-active" data-book-filter="">Tots</button><button type="button" class="book-chip" data-book-filter="terres barbares">Terres bàrbares</button><button type="button" class="book-chip" data-book-filter="contra la llengua dels valencians">Contra la llengua dels valencians</button><button type="button" class="book-chip" data-book-filter="el carrer de baix">El carrer de baix</button><button type="button" class="book-chip" data-book-filter="noves glories a espanya">Noves glòries a Espanya</button><button type="button" class="book-chip" data-book-filter="nosaltres som el valencia">Nosaltres som el València</button><button type="button" class="book-chip" data-book-filter="societat anonima">Societat anònima</button></div>
   </div>
   
-  <div class="flex flex-col gap-6">
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+  <div class="flex flex-col gap-6" data-book-list>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="terres barbares" data-sort="20260305">
   <a href="https://www.nuvol.com/llibres/dos-periodistes-a-la-recerca-de-la-veritat-473246" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/nuvol-vicent-flor.webp" alt="Vicent Flor" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -84,7 +85,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="contra la llengua dels valencians" data-sort="20261023">
   <a href="https://revistavalencianadefilologia.net/index.php/rvf/article/view/281/199" target="_blank" rel="noopener noreferrer" class="entry-photo is-contain" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/rvf-10.webp" alt="Portada de la Revista Valenciana de Filologia, núm. 10" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -99,7 +100,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="terres barbares" data-sort="20260829">
   <a href="https://www.lavanguardia.com/cultura/culturas/20260829/11618999/francesc-segui-feu-res-roin.html" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/lavanguardia-terres-barbares.webp" alt="Imatge de la ressenya de Terres bàrbares a La Vanguardia" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -114,7 +115,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="contra la llengua dels valencians" data-sort="20260508">
   <a href="https://www.diarilaveu.cat/laveudelsllibres/infollibres/contra-la-llengua-dels-valencians-de-vicent-flor-13906/" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/garcia-pilan-vicent-flor.webp" alt="Vicent Flor" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -129,7 +130,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="terres barbares" data-sort="20260505">
   <a href="https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/ritme-no-cessa_132_13194126.html" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/eldiario-terres-barbares.webp" alt="Vicent Flor amb Lourdes Toledo a la Fira del Llibre de València" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -144,13 +145,13 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="contra la llengua dels valencians" data-sort="20260416">
   <a href="https://eapc-rld.blog.gencat.cat/2026/04/16/cartografia-duna-lluita-persistent-i-fatigosa-rafael-castello-cogollos/" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/castello-cogollos-manifestacio.webp" alt="Manifestació en defensa del valencià" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Contra la llengua dels valencians</span></div>
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>16/04/2026</time></div>
-      <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-amber-600" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" fill="currentColor" r=".5"></circle></svg><span class="text-amber-700 font-medium px-2 py-0.5 bg-amber-50 rounded-full">Blog de la Revista de Llengua i Dret</span></div>
+      <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-amber-600" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" fill="currentColor" r=".5"></circle></svg><span class="text-amber-700 font-medium px-2 py-0.5 bg-amber-50 rounded-full">Revista de Llengua i Dret</span></div>
     </div>
     <h3 class="text-2xl font-bold text-neutral-900 mb-1 group-hover:text-amber-700 transition-colors">
       <a href="https://eapc-rld.blog.gencat.cat/2026/04/16/cartografia-duna-lluita-persistent-i-fatigosa-rafael-castello-cogollos/" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">«Cartografia d&#x27;una lluita persistent i fatigosa», de Rafael Castelló-Cogollos</a>
@@ -159,7 +160,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="terres barbares" data-sort="20260401">
   <a href="https://www.diarilaveu.cat/opinio/quan-parla-el-silenci-630041/" target="_blank" rel="noopener noreferrer" class="entry-photo is-contain" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/diarilaveu-quan-parla-el-silenci.webp" alt="Imatge de l&#x27;article de Salvador Vendrell a Diari La Veu" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -174,7 +175,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="terres barbares" data-sort="20260320">
   <a href="https://www.diarilaveu.cat/laveudelsllibres/infollibres/terres-barbares-de-vicent-flor-2-13201/" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/llucia-casanova.webp" alt="Llúcia Casanova" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -189,7 +190,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="terres barbares" data-sort="20260311">
   <a href="https://www.vilaweb.cat/noticies/sobre-les-terres-barbares/" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/vilaweb-terres-barbares.webp" alt="Imatge de la ressenya de Terres bàrbares a VilaWeb" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -204,7 +205,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="contra la llengua dels valencians" data-sort="20251200">
   <a href="https://divulgacionturia.uv.es/index.php/caracters/article/view/755" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/miret-mapa.webp" alt="Mapa topogràfic de la península Ibèrica" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -219,13 +220,13 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="contra la llengua dels valencians" data-sort="20251101">
   <a href="https://editorialafers.blogspot.com/2025/11/una-batalla-contra-els-valencians-un.html" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/afers-contra-la-llengua.webp" alt="Imatge de la ressenya a l&#x27;Editorial Afers" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Contra la llengua dels valencians</span></div>
-      <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>11/2025</time></div>
-      <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-amber-600" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" fill="currentColor" r=".5"></circle></svg><span class="text-amber-700 font-medium px-2 py-0.5 bg-amber-50 rounded-full">Editorial Afers</span></div>
+      <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>01/11/2025</time></div>
+      <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-amber-600" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" fill="currentColor" r=".5"></circle></svg><span class="text-amber-700 font-medium px-2 py-0.5 bg-amber-50 rounded-full">Levante-EMV</span></div>
     </div>
     <h3 class="text-2xl font-bold text-neutral-900 mb-1 group-hover:text-amber-700 transition-colors">
       <a href="https://editorialafers.blogspot.com/2025/11/una-batalla-contra-els-valencians-un.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">«Una batalla contra els valencians: un diagnòstic incòmode», de Daniel P. Grau</a>
@@ -234,7 +235,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="contra la llengua dels valencians" data-sort="20251015">
   <a href="https://www.vilaweb.cat/noticies/contra-llengua-valencians-nuria-cadenes/" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/vilaweb-contra-la-llengua.webp" alt="Imatge de la ressenya de Contra la llengua dels valencians a VilaWeb" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -249,7 +250,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="el carrer de baix" data-sort="20221107">
   <a href="https://revistasao.cat/el-carrer-de-baix/" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="https://revistasao.cat/wp-content/uploads/2022/11/56-scaled.jpg" alt="Ressenya d&#x27;El carrer de baix a Saó" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -264,7 +265,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="el carrer de baix" data-sort="20220722">
   <a href="https://www.eltemps.cat/article/17484/novella-i-societat-valenciana" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="https://www.eltemps.cat/imatges/og/22669.jpeg" alt="Ressenya d&#x27;El carrer de baix a El Temps" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -279,7 +280,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="el carrer de baix" data-sort="20220205">
   <a href="https://www.diarilaveu.cat/laveudelsllibres/narrativa/geografies-existencials-en-el-carrer-de-baix-de-vicent-flor-3352/" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2022/02/0703_vicent_flor_alfons_magnanim_valencia_23-04-21_mathias_rodriguez_la_veu.jpg" alt="Vicent Flor" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -294,7 +295,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="el carrer de baix" data-sort="20220204">
   <a href="https://www.nuvol.com/llibres/ladolescencia-trencada-234141" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="/assets/img/en-parlen/nuvol-adolescencia-trencada.webp" alt="Vicent Flor" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -309,18 +310,18 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100 has-photo" data-reveal data-book="societat anonima" data-sort="20160300">
   <a href="https://editorialafers.blogspot.com/2016/03/una-invisibilitat-que-ve-de-lluny-i-que.html" target="_blank" rel="noopener noreferrer" class="entry-photo" tabindex="-1" aria-hidden="true"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrnFKmLCiUkGMivvmv0usOkCrawe1zfTEB2mz1XRvXdFdMuJ4bxZB4XwidD5z_5R-5pp8gEoPRvD4UDS5Zxobzn2TTJvTQycAEkW2ewAKfhfFXowbi2RiaUhG_eTsRmkEgHMYhpTMAbVaC/w1200-h630-p-k-no-nu/02-Flor.jpg" alt="Vicent Flor" loading="lazy" decoding="async"></a>
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Societat anònima</span></div>
       <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-neutral-400" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18"></path></svg><time>03/2016</time></div>
-      <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-amber-600" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" fill="currentColor" r=".5"></circle></svg><span class="text-amber-700 font-medium px-2 py-0.5 bg-amber-50 rounded-full">Editorial Afers</span></div>
+      <div class="flex items-center gap-1.5"><svg width="16" height="16" class="text-amber-600" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" fill="currentColor" r=".5"></circle></svg><span class="text-amber-700 font-medium px-2 py-0.5 bg-amber-50 rounded-full">Saó, núm. 413</span></div>
     </div>
     <h3 class="text-2xl font-bold text-neutral-900 mb-1 group-hover:text-amber-700 transition-colors">
       <a href="https://editorialafers.blogspot.com/2016/03/una-invisibilitat-que-ve-de-lluny-i-que.html" target="_blank" rel="noopener noreferrer" class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">«Una invisibilitat que ve de lluny i que cal trencar», de Pedro García Pilán</a>
     </h3>
-    <p class="text-sm text-neutral-600 mt-2">Ressenya de Pedro García Pilán sobre Societat anònima, publicada al blog d&#x27;Editorial Afers.</p>
+    <p class="text-sm text-neutral-600 mt-2">«Entre les virtuts del llibre cal destacar que no es limita a realitzar la radiografia d’una realitat especialment desafortunada: el mateix diagnòstic és susceptible de proporcionar-nos les armes.»</p>
     
   </div>
 </article>
@@ -333,7 +334,7 @@
   </div>
   <p class="text-neutral-500 -mt-4 mb-8">Valoracions i comentaris dels lectors a Goodreads.</p>
   <div class="flex flex-col gap-6">
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="terres barbares" data-sort="00000000">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Terres bàrbares</span></div>
@@ -348,7 +349,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="terres barbares" data-sort="20260525">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Terres bàrbares</span></div>
@@ -363,7 +364,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="terres barbares" data-sort="20260709">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Terres bàrbares</span></div>
@@ -378,7 +379,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="terres barbares" data-sort="20260410">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Terres bàrbares</span></div>
@@ -393,7 +394,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="terres barbares" data-sort="20260807">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Terres bàrbares</span></div>
@@ -408,7 +409,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="el carrer de baix" data-sort="00000000">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>El carrer de baix</span></div>
@@ -423,7 +424,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="el carrer de baix" data-sort="20220326">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>El carrer de baix</span></div>
@@ -438,7 +439,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="el carrer de baix" data-sort="20250607">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>El carrer de baix</span></div>
@@ -453,7 +454,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="el carrer de baix" data-sort="20220220">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>El carrer de baix</span></div>
@@ -468,7 +469,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="el carrer de baix" data-sort="20221208">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>El carrer de baix</span></div>
@@ -483,7 +484,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="el carrer de baix" data-sort="20220417">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>El carrer de baix</span></div>
@@ -498,7 +499,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="el carrer de baix" data-sort="20230914">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>El carrer de baix</span></div>
@@ -513,7 +514,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="el carrer de baix" data-sort="20250720">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>El carrer de baix</span></div>
@@ -528,7 +529,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="el carrer de baix" data-sort="20240204">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>El carrer de baix</span></div>
@@ -543,7 +544,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="el carrer de baix" data-sort="20240309">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>El carrer de baix</span></div>
@@ -558,7 +559,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="contra la llengua dels valencians" data-sort="00000000">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Contra la llengua dels valencians</span></div>
@@ -573,7 +574,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="contra la llengua dels valencians" data-sort="20251104">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Contra la llengua dels valencians</span></div>
@@ -588,7 +589,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="contra la llengua dels valencians" data-sort="20251025">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Contra la llengua dels valencians</span></div>
@@ -603,7 +604,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="contra la llengua dels valencians" data-sort="20260105">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Contra la llengua dels valencians</span></div>
@@ -618,7 +619,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="contra la llengua dels valencians" data-sort="20260707">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Contra la llengua dels valencians</span></div>
@@ -633,7 +634,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="noves glories a espanya" data-sort="00000000">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Noves glòries a Espanya</span></div>
@@ -648,7 +649,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="societat anonima" data-sort="00000000">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Societat anònima</span></div>
@@ -663,7 +664,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="societat anonima" data-sort="20260522">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Societat anònima</span></div>
@@ -678,7 +679,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="nosaltres som el valencia" data-sort="00000000">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Nosaltres som el València</span></div>
@@ -693,7 +694,7 @@
     
   </div>
 </article>
-<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal>
+<article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="nosaltres som el valencia" data-sort="20250706">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       <div class="flex items-center gap-1.5 font-semibold text-neutral-800"><svg width="16" height="16" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg><span>Nosaltres som el València</span></div>

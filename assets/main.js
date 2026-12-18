@@ -106,3 +106,22 @@
   }
   apply(false);
 })();
+
+// Ressenyes: filtre per llibre
+(function () {
+  var list = document.querySelector('[data-book-list]');
+  if (!list) return;
+  var cards = Array.prototype.slice.call(list.children);
+  var chips = document.querySelectorAll('.book-chip');
+  function apply(book) {
+    chips.forEach(function (c) { c.classList.toggle('is-active', c.dataset.bookFilter === book); });
+    var shown = book ? cards.filter(function (c) { return c.dataset.book === book; })
+      .sort(function (a, b) { return (b.dataset.sort || '').localeCompare(a.dataset.sort || ''); }) : cards;
+    cards.forEach(function (c) { c.hidden = shown.indexOf(c) < 0; });
+    shown.forEach(function (c) { list.appendChild(c); });
+    var note = list.querySelector('.book-empty');
+    if (!shown.length) { if (!note) { note = document.createElement('p'); note.className = 'book-empty text-neutral-500 text-center py-8'; note.textContent = 'Encara no hi ha ressenyes d\u2019aquest llibre.'; list.appendChild(note); } note.hidden = false; }
+    else if (note) note.hidden = true;
+  }
+  chips.forEach(function (c) { c.addEventListener('click', function () { apply(c.dataset.bookFilter); }); });
+})();

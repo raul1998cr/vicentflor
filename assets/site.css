@@ -202,3 +202,7 @@ mark.hl { background: #fed7aa; color: inherit; border-radius: 2px; padding: 0 1p
 .section-card-arrow{flex:none;color:#d4d4d4;transition:all .25s ease}
 .section-card:hover .section-card-arrow{color:#ea580c;transform:translateX(3px)}
 .book-desc p+p{margin-top:1rem}
+.book-chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-left:auto}
+.book-chip{font-size:.8rem;padding:.3rem .75rem;border-radius:999px;border:1px solid #e5e5e5;background:#fff;color:#525252;transition:all .2s;cursor:pointer}
+.book-chip:hover{border-color:#f97316;color:#ea580c}
+.book-chip.is-active{background:#ea580c;border-color:#ea580c;color:#fff}

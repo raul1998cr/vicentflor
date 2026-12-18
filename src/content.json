@@ -1230,7 +1230,7 @@
           {
             "book": "Contra la llengua dels valencians",
             "date": "16/04/2026",
-            "tag": "Blog de la Revista de Llengua i Dret",
+            "tag": "Revista de Llengua i Dret",
             "title": "«Cartografia d'una lluita persistent i fatigosa», de Rafael Castelló-Cogollos",
             "url": "https://eapc-rld.blog.gencat.cat/2026/04/16/cartografia-duna-lluita-persistent-i-fatigosa-rafael-castello-cogollos/",
             "summary": "«És un assaig útil i oportú, que serà una referència en la bibliografia sobre la situació sociolingüística valenciana en els pròxims anys. En un moment en què la pressió sobre el valencià ha augmentat, la capacitat de Vicent Flor per posar ordre en un debat sovint confús és, per si sola, un servei de gran valor.»",
@@ -1290,8 +1290,8 @@
           },
           {
             "book": "Contra la llengua dels valencians",
-            "date": "11/2025",
-            "tag": "Editorial Afers",
+            "date": "01/11/2025",
+            "tag": "Levante-EMV",
             "title": "«Una batalla contra els valencians: un diagnòstic incòmode», de Daniel P. Grau",
             "url": "https://editorialafers.blogspot.com/2025/11/una-batalla-contra-els-valencians-un.html",
             "summary": "«La de Flor és, sens dubte, una anàlisi dura —perquè la realitat és dura i pot arribar a ser-ho encara més— però no pessimista. Al darrere hi ha una voluntat de despertar la consciència cívica dels valencians.»",
@@ -1363,15 +1363,23 @@
           {
             "book": "Societat anònima",
             "date": "03/2016",
-            "tag": "Editorial Afers",
+            "tag": "Saó, núm. 413",
             "title": "«Una invisibilitat que ve de lluny i que cal trencar», de Pedro García Pilán",
             "url": "https://editorialafers.blogspot.com/2016/03/una-invisibilitat-que-ve-de-lluny-i-que.html",
-            "summary": "Ressenya de Pedro García Pilán sobre Societat anònima, publicada al blog d'Editorial Afers.",
+            "summary": "«Entre les virtuts del llibre cal destacar que no es limita a realitzar la radiografia d’una realitat especialment desafortunada: el mateix diagnòstic és susceptible de proporcionar-nos les armes.»",
             "photo": {
               "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrnFKmLCiUkGMivvmv0usOkCrawe1zfTEB2mz1XRvXdFdMuJ4bxZB4XwidD5z_5R-5pp8gEoPRvD4UDS5Zxobzn2TTJvTQycAEkW2ewAKfhfFXowbi2RiaUhG_eTsRmkEgHMYhpTMAbVaC/w1200-h630-p-k-no-nu/02-Flor.jpg",
               "alt": "Vicent Flor"
             }
           }
+        ],
+        "book_filter": [
+          "Terres bàrbares",
+          "Contra la llengua dels valencians",
+          "El carrer de baix",
+          "Noves glòries a Espanya",
+          "Nosaltres som el València",
+          "Societat anònima"
         ]
       },
       {
@@ -2030,6 +2038,19 @@
           },
           {
             "book": "Contra la llengua dels valencians",
+            "tag": "El Punt Avui",
+            "title": "Vicent Flor: «El secessionisme lingüístic és una cortina de fum per a subordinar el valencià al castellà»",
+            "url": "https://www.elpuntavui.cat/politica/article/17-politica/2597527-el-secessionisme-lingueistic-es-una-cortina-de-fum-per-a-subordinar-el-valencia-al-castella.html",
+            "summary": "Entrevista de Ricard Chulià sobre el secessionisme lingüístic i la subordinació del valencià al castellà.",
+            "photo": {
+              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
+              "alt": "Portada de Contra la llengua dels valencians",
+              "fit": "contain"
+            },
+            "date": "22/11/2025"
+          },
+          {
+            "book": "Contra la llengua dels valencians",
             "date": "05/10/2025",
             "tag": "La Vanguardia",
             "title": "Vicent Flor: el PP està trencant consensos històrics sobre la llengua",
@@ -2153,18 +2174,6 @@
               "alt": "Vicent Flor",
               "fit": "contain"
             }
-          },
-          {
-            "book": "Contra la llengua dels valencians",
-            "tag": "El Punt Avui",
-            "title": "Vicent Flor: «El secessionisme lingüístic és una cortina de fum per a subordinar el valencià al castellà»",
-            "url": "https://www.elpuntavui.cat/politica/article/17-politica/2597527-el-secessionisme-lingueistic-es-una-cortina-de-fum-per-a-subordinar-el-valencia-al-castella.html",
-            "summary": "Entrevista a El Punt Avui sobre el secessionisme lingüístic i la subordinació del valencià al castellà.",
-            "photo": {
-              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
-              "alt": "Portada de Contra la llengua dels valencians",
-              "fit": "contain"
-            }
           }
         ]
       },
@@ -2237,6 +2246,17 @@
         "title": "TV/Vídeos",
         "items": [
           {
+            "date": "08/11/2025",
+            "tag": "Diari La Veu",
+            "title": "La Nostra Veu #75 | Vicent Flor",
+            "url": "https://www.youtube.com/watch?v=hE7LYXDeKO4",
+            "summary": "Conversa amb Vicent Flor al pòdcast La Nostra Veu, del Diari La Veu.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/hE7LYXDeKO4/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
             "date": "14/02/2022",
             "tag": "TeleSafor",
             "title": "Magazin TS: Vicent Flor",
@@ -2244,6 +2264,29 @@
             "summary": "Entrevista a Vicent Flor al magazin de TeleSafor.",
             "photo": {
               "src": "https://i.ytimg.com/vi/lvg4_ltFxqI/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "14/01/2022",
+            "tag": "Ona Llibres",
+            "title": "Presentació de «El carrer de baix» a Barcelona",
+            "url": "https://www.youtube.com/watch?v=90_N6k5-aBg&t=9s",
+            "summary": "Debat entre l'editora Pilar Beltran, els periodistes Valèria Gaillard i Vicent Sanchis i l'autor Vicent Flor a Ona Llibres.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/90_N6k5-aBg/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
+            "date": "29/05/2019",
+            "tag": "Desafíos (llibre)",
+            "title": "Entrevista a Vicent Flor",
+            "url": "https://www.youtube.com/watch?v=r-hFh4TYmwk&t=822s",
+            "summary": "Desafíos del libro. Presente y futuro del mercado editorial.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/r-hFh4TYmwk/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
             }
           },
@@ -2266,40 +2309,6 @@
             "summary": "Intervenció de Vicent Flor en el Debat d'idees valencianistes.",
             "photo": {
               "src": "https://i.ytimg.com/vi/2x5INE6r8Os/hqdefault.jpg",
-              "alt": "Miniatura del vídeo"
-            }
-          },
-          {
-            "book": "El carrer de baix",
-            "date": "",
-            "tag": "Ona Llibres",
-            "title": "Vicent Flor presenta «El carrer de baix»",
-            "url": "https://www.youtube.com/watch?v=90_N6k5-aBg&t=9s",
-            "summary": "Vicent Flor presenta la seua primera novel·la, El carrer de baix.",
-            "photo": {
-              "src": "https://i.ytimg.com/vi/90_N6k5-aBg/hqdefault.jpg",
-              "alt": "Miniatura del vídeo"
-            }
-          },
-          {
-            "date": "",
-            "tag": "Desafíos (llibre)",
-            "title": "Entrevista a Vicent Flor",
-            "url": "https://www.youtube.com/watch?v=r-hFh4TYmwk&t=822s",
-            "summary": "Entrevista en vídeo per al projecte Desafíos, de periodisme.",
-            "photo": {
-              "src": "https://i.ytimg.com/vi/r-hFh4TYmwk/hqdefault.jpg",
-              "alt": "Miniatura del vídeo"
-            }
-          },
-          {
-            "date": "",
-            "tag": "Diari La Veu",
-            "title": "La Nostra Veu #75 | Vicent Flor",
-            "url": "https://www.youtube.com/watch?v=hE7LYXDeKO4",
-            "summary": "Conversa amb Vicent Flor al pòdcast La Nostra Veu, del Diari La Veu.",
-            "photo": {
-              "src": "https://i.ytimg.com/vi/hE7LYXDeKO4/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
             }
           }
