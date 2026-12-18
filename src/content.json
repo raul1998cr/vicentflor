@@ -2110,7 +2110,7 @@
           {
             "date": "19/07/2022",
             "tag": "Saó",
-            "title": "Entrevista a Vicent Flor",
+            "title": "Vicent Flor: «El nacionalisme espanyol voldria tindre un estat homogeni, i quan diuen unitat volen dir uniformitat»",
             "url": "https://revistasao.cat/entrevista-a-vicent-flor/",
             "summary": "Entrevista de Vicent Boscà sobre el paper social de les festes, l'ús del valencià en els àmbits festius i el futur de les festes després de la covid.",
             "photo": {
@@ -2143,13 +2143,12 @@
           {
             "date": "2018",
             "tag": "Caràcters",
-            "title": "Entrevista a Vicent Flor",
-            "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6493406",
+            "title": "Vicent Flor: «Es tracta de donar eines a la ciutadania perquè debata amb més coneixement»",
+            "url": "https://roderic.uv.es/server/api/core/bitstreams/e3d84d3a-5281-474e-8e5b-8fabea415d69/content",
             "summary": "Entrevista de Carles Fenollosa a la revista Caràcters (núm. 83).",
             "photo": {
-              "src": "assets/img/vicent-flor-retrat.webp",
-              "alt": "Vicent Flor",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/caracters-83.webp",
+              "alt": "Vicent Flor"
             }
           },
           {
@@ -2166,13 +2165,12 @@
           {
             "date": "2012",
             "tag": "Caràcters",
-            "title": "«El blaverisme ha estat un dels factors clau que han donat la majoria social al PP»",
-            "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3962416",
+            "title": "Vicent Flor: «El blaverisme ha estat un dels factors clau que han donat la majoria social al PP»",
+            "url": "https://roderic.uv.es/server/api/core/bitstreams/6f3436ef-4baf-45b8-9f47-012cd56c1437/content",
             "summary": "Entrevista d'Antoni Rubio a la revista Caràcters (núm. 58).",
             "photo": {
-              "src": "assets/img/vicent-flor-retrat.webp",
-              "alt": "Vicent Flor",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/caracters-58.webp",
+              "alt": "Vicent Flor"
             }
           }
         ]
