@@ -2147,7 +2147,7 @@
             "url": "https://roderic.uv.es/server/api/core/bitstreams/e3d84d3a-5281-474e-8e5b-8fabea415d69/content",
             "summary": "Entrevista de Carles Fenollosa a la revista Caràcters (núm. 83).",
             "photo": {
-              "src": "assets/img/en-parlen/caracters-83.webp",
+              "src": "assets/img/en-parlen/caracters-83.webp?v=2",
               "alt": "Vicent Flor"
             }
           },
@@ -2169,7 +2169,7 @@
             "url": "https://roderic.uv.es/server/api/core/bitstreams/6f3436ef-4baf-45b8-9f47-012cd56c1437/content",
             "summary": "Entrevista d'Antoni Rubio a la revista Caràcters (núm. 58).",
             "photo": {
-              "src": "assets/img/en-parlen/caracters-58.webp",
+              "src": "assets/img/en-parlen/caracters-58.webp?v=2",
               "alt": "Vicent Flor"
             }
           }
