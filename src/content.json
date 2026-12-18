@@ -1186,8 +1186,8 @@
             "url": "https://revistavalencianadefilologia.net/index.php/rvf/article/view/281/199",
             "summary": "«Està molt ben explicat en el llibre de Flor que l'objectiu del secessionisme lingüístic no era promoure l’ús del valencià, sinó precisament impedir que el seu ús social s’eixamplés i s’acostés a l’ús i implantació del castellà.»",
             "photo": {
-              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
-              "alt": "Portada de Contra la llengua dels valencians",
+              "src": "assets/img/en-parlen/rvf-10.webp",
+              "alt": "Portada de la Revista Valenciana de Filologia, núm. 10",
               "fit": "contain"
             }
           },
@@ -1235,9 +1235,8 @@
             "url": "https://eapc-rld.blog.gencat.cat/2026/04/16/cartografia-duna-lluita-persistent-i-fatigosa-rafael-castello-cogollos/",
             "summary": "«És un assaig útil i oportú, que serà una referència en la bibliografia sobre la situació sociolingüística valenciana en els pròxims anys. En un moment en què la pressió sobre el valencià ha augmentat, la capacitat de Vicent Flor per posar ordre en un debat sovint confús és, per si sola, un servei de gran valor.»",
             "photo": {
-              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
-              "alt": "Portada de Contra la llengua dels valencians",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/castello-cogollos-manifestacio.webp",
+              "alt": "Manifestació en defensa del valencià"
             }
           },
           {
@@ -1261,9 +1260,8 @@
             "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/terres-barbares-de-vicent-flor-2-13201/",
             "summary": "«Vicent Flor ens agafa de la mà i ens fa compartir amb ell pensaments i reflexions de vegades doloroses. Sempre incòmodes. També alliberadores. La veritat ja ho té això. Crema.»",
             "photo": {
-              "src": "assets/img/en-parlen/laveudelsllibres-terres-barbares.webp",
-              "alt": "Portada de Terres bàrbares a La Veu dels Llibres",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/llucia-casanova.webp",
+              "alt": "Llúcia Casanova"
             }
           },
           {
@@ -1286,9 +1284,8 @@
             "url": "https://divulgacionturia.uv.es/index.php/caracters/article/view/755",
             "summary": "«Flor tracta d’impugnar la lògica nacional espanyola des de la concepció processual de les construccions culturals, dels simbolismes dominants i de la violència implícita de certes percepcions socials.»",
             "photo": {
-              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
-              "alt": "Portada de Contra la llengua dels valencians",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/miret-mapa.webp",
+              "alt": "Mapa topogràfic de la península Ibèrica"
             }
           },
           {
@@ -1362,6 +1359,18 @@
               "alt": "Vicent Flor"
             },
             "date": "04/02/2022"
+          },
+          {
+            "book": "Societat anònima",
+            "date": "03/2016",
+            "tag": "Editorial Afers",
+            "title": "«Una invisibilitat que ve de lluny i que cal trencar», de Pedro García Pilán",
+            "url": "https://editorialafers.blogspot.com/2016/03/una-invisibilitat-que-ve-de-lluny-i-que.html",
+            "summary": "Ressenya de Pedro García Pilán sobre Societat anònima, publicada al blog d'Editorial Afers.",
+            "photo": {
+              "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrnFKmLCiUkGMivvmv0usOkCrawe1zfTEB2mz1XRvXdFdMuJ4bxZB4XwidD5z_5R-5pp8gEoPRvD4UDS5Zxobzn2TTJvTQycAEkW2ewAKfhfFXowbi2RiaUhG_eTsRmkEgHMYhpTMAbVaC/w1200-h630-p-k-no-nu/02-Flor.jpg",
+              "alt": "Vicent Flor"
+            }
           }
         ]
       },
@@ -2078,6 +2087,17 @@
             }
           },
           {
+            "date": "19/07/2022",
+            "tag": "Saó",
+            "title": "Entrevista a Vicent Flor",
+            "url": "https://revistasao.cat/entrevista-a-vicent-flor/",
+            "summary": "Entrevista de Vicent Boscà sobre el paper social de les festes, l'ús del valencià en els àmbits festius i el futur de les festes després de la covid.",
+            "photo": {
+              "src": "https://revistasao.cat/wp-content/uploads/2022/07/30-1024x683.jpg",
+              "alt": "Vicent Flor, entrevistat a Saó"
+            }
+          },
+          {
             "date": "12/06/2021",
             "tag": "La Veu dels Llibres",
             "title": "Vicent Flor, els llibres del Magnànim",
@@ -2112,6 +2132,17 @@
             }
           },
           {
+            "date": "27/09/2016",
+            "tag": "Saó",
+            "title": "Vicent Flor: «Espanya és una estructura política en la qual uns guanyen i altres perdem»",
+            "url": "https://revistasao.cat/vicent-flor-entrevista/",
+            "summary": "Entrevista de Vicent Boscà i Teresa Ciges sobre la relació del País Valencià amb l'Estat: dominació econòmica, cultural i lingüística, centralisme i infraestructures.",
+            "photo": {
+              "src": "https://revistasao.cat/wp-content/uploads/2016/09/vicent-flor.jpg",
+              "alt": "Vicent Flor, entrevistat a Saó"
+            }
+          },
+          {
             "date": "2012",
             "tag": "Caràcters",
             "title": "«El blaverisme ha estat un dels factors clau que han donat la majoria social al PP»",
@@ -2120,6 +2151,18 @@
             "photo": {
               "src": "assets/img/vicent-flor-retrat.webp",
               "alt": "Vicent Flor",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "tag": "El Punt Avui",
+            "title": "Vicent Flor: «El secessionisme lingüístic és una cortina de fum per a subordinar el valencià al castellà»",
+            "url": "https://www.elpuntavui.cat/politica/article/17-politica/2597527-el-secessionisme-lingueistic-es-una-cortina-de-fum-per-a-subordinar-el-valencia-al-castella.html",
+            "summary": "Entrevista a El Punt Avui sobre el secessionisme lingüístic i la subordinació del valencià al castellà.",
+            "photo": {
+              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
+              "alt": "Portada de Contra la llengua dels valencians",
               "fit": "contain"
             }
           }
