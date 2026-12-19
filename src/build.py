@@ -444,7 +444,7 @@ def book_attrs(a):
 
 
 def book_filter(sec):
-    chips = '<button type="button" class="book-chip is-active" data-book-filter="">Tots</button>' + "".join(
+    chips = '<button type="button" class="book-chip is-active" data-book-filter="">Totes</button>' + "".join(
         f'<button type="button" class="book-chip" data-book-filter="{e(fold(t))}">{e(t)}</button>' for t in sec["book_filter"])
     return f'''<div class="flex flex-wrap items-end gap-x-6 gap-y-3 mb-8 border-b border-neutral-200 pb-4" data-reveal>
     <div class="flex items-center gap-4">{icon("feather", 28, "text-orange-500")}

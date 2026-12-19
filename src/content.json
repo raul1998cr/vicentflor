@@ -1180,6 +1180,18 @@
           },
           {
             "book": "Contra la llengua dels valencians",
+            "date": "12/2026",
+            "tag": "L’Avenç, núm. 536",
+            "title": "«Dir qui som, una qüestió de poder. El cas del País Valencià», per Genís Barnosell",
+            "url": "https://editorialafers.blogspot.com/2026/12/dir-qui-som-una-questio-de-poder-el-cas.html?q=vicent+flor",
+            "summary": "«Llegiu-vos aquest llibre i recomaneu-lo, a veure si tots plegats acabem anant més enllà dels discursos i actuem de veritat com si tot el domini lingüístic fos també nostre i de cadascú.»",
+            "photo": {
+              "src": "assets/img/en-parlen/lavenc-536.webp",
+              "alt": "Manifestació «Una llengua per guanyar»"
+            }
+          },
+          {
+            "book": "Contra la llengua dels valencians",
             "date": "23/10/2026",
             "tag": "Revista Valenciana de Filologia",
             "title": "«La recuperació del català tingué dos èxits importants al País Valencià: l’escola i la literatura», de Xavier Serra",
@@ -1373,18 +1385,6 @@
           },
           {
             "book": "Nosaltres som el València",
-            "date": "13/06/2020",
-            "tag": "Actualidad Valencia",
-            "title": "«'Nosaltres som el València', sobre el nou assaig de Vicent Flor», de Manuel Carceller",
-            "url": "https://actualidadvalencia.com/ca/nosaltres-som-el-valencia/",
-            "summary": "«Esportivament i socialment, la centralitat del València CF com a club amb potencial representativitat de tot el País Valencià és indubtable.»",
-            "photo": {
-              "src": "assets/img/en-parlen/manuel-carceller.webp",
-              "alt": "Manuel Carceller"
-            }
-          },
-          {
-            "book": "Nosaltres som el València",
             "date": "2020",
             "tag": "Journal of Catalan Studies, núm. 22",
             "title": "«Entendre l’abast social del futbol a partir del València CF», de Carles Viñas",
@@ -1393,6 +1393,18 @@
             "photo": {
               "src": "assets/img/en-parlen/carles-vinas.webp",
               "alt": "Carles Viñas"
+            }
+          },
+          {
+            "book": "Nosaltres som el València",
+            "date": "13/06/2020",
+            "tag": "Actualidad Valencia",
+            "title": "«'Nosaltres som el València', sobre el nou assaig de Vicent Flor», de Manuel Carceller",
+            "url": "https://actualidadvalencia.com/ca/nosaltres-som-el-valencia/",
+            "summary": "«Esportivament i socialment, la centralitat del València CF com a club amb potencial representativitat de tot el País Valencià és indubtable.»",
+            "photo": {
+              "src": "assets/img/en-parlen/manuel-carceller.webp",
+              "alt": "Manuel Carceller"
             }
           },
           {
