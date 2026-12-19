@@ -1360,6 +1360,42 @@
             "date": "04/02/2022"
           },
           {
+            "book": "Nosaltres som el València",
+            "date": "2021",
+            "tag": "Afers, núm. 98 (2021-2022)",
+            "title": "«La rellevància de l’esport per explicar els models socials», per Pere Fullana",
+            "url": "https://editorialafers.blogspot.com/2021/10/la-rellevancia-de-lesport-per-explicar.html?q=pere+fullana",
+            "summary": "«El València FC ajuda a fer més comprensible la societat valenciana, al mateix temps que representa una manera de conèixer-la millor.»",
+            "photo": {
+              "src": "assets/img/en-parlen/pere-fullana-vicent-flor.webp",
+              "alt": "Vicent Flor"
+            }
+          },
+          {
+            "book": "Nosaltres som el València",
+            "date": "13/06/2020",
+            "tag": "Actualidad Valencia",
+            "title": "«'Nosaltres som el València', sobre el nou assaig de Vicent Flor», de Manuel Carceller",
+            "url": "https://actualidadvalencia.com/ca/nosaltres-som-el-valencia/",
+            "summary": "«Esportivament i socialment, la centralitat del València CF com a club amb potencial representativitat de tot el País Valencià és indubtable.»",
+            "photo": {
+              "src": "assets/img/en-parlen/manuel-carceller.webp",
+              "alt": "Manuel Carceller"
+            }
+          },
+          {
+            "book": "Nosaltres som el València",
+            "date": "2020",
+            "tag": "Journal of Catalan Studies, núm. 22",
+            "title": "«Entendre l’abast social del futbol a partir del València CF», de Carles Viñas",
+            "url": "https://revista.anglo-catalan.org/ojs/index.php/jocs/article/view/6/6",
+            "summary": "«És una contribució valuosa per, a través del futbol, comprendre el rerefons social i polític.»",
+            "photo": {
+              "src": "assets/img/en-parlen/carles-vinas.webp",
+              "alt": "Carles Viñas"
+            }
+          },
+          {
             "book": "Societat anònima",
             "date": "03/2016",
             "tag": "Saó, núm. 413",
@@ -2017,7 +2053,7 @@
             "tag": "El Temps",
             "title": "Vicent Flor: «Els maltractadors de la dictadura franquista eren persones normals»",
             "url": "https://www.eltemps.cat/article/67071/vicent-flor-els-maltractadors-de-la-dictadura-franquista-eren-persones-normals",
-            "summary": "Entrevista de Xavier Aliaga amb motiu de Terres bàrbares: un periodista que descobreix un secret familiar i una realitat que no es pot reduir a bons i dolents.",
+            "summary": "Entrevista de Xavier Aliaga amb motiu de *Terres bàrbares*: un periodista que descobreix un secret familiar i una realitat que no es pot reduir a bons i dolents.",
             "photo": {
               "src": "assets/img/en-parlen/eltemps-2026.webp",
               "alt": "Vicent Flor, entrevistat a El Temps"
@@ -2029,7 +2065,7 @@
             "tag": "VilaWeb",
             "title": "Vicent Flor: «Moltes vegades les famílies són clans d'ocultació»",
             "url": "https://www.vilaweb.cat/noticies/vicent-flor-moltes-vegades-les-families-son-clans-docultacio/",
-            "summary": "Entrevista d'Esperança Camps amb motiu de Terres bàrbares: silencis familiars, repressió franquista a València i el paper dels periodistes.",
+            "summary": "Entrevista d'Esperança Camps amb motiu de *Terres bàrbares*: silencis familiars, repressió franquista a València i el paper dels periodistes.",
             "photo": {
               "src": "assets/img/en-parlen/vilaweb-2026.webp",
               "alt": "Vicent Flor, entrevistat a VilaWeb"
@@ -2042,9 +2078,8 @@
             "url": "https://www.elpuntavui.cat/politica/article/17-politica/2597527-el-secessionisme-lingueistic-es-una-cortina-de-fum-per-a-subordinar-el-valencia-al-castella.html",
             "summary": "Entrevista de Ricard Chulià sobre el secessionisme lingüístic i la subordinació del valencià al castellà.",
             "photo": {
-              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
-              "alt": "Portada de Contra la llengua dels valencians",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/elpuntavui-2025.webp",
+              "alt": "Vicent Flor"
             },
             "date": "22/11/2025"
           },
@@ -2054,7 +2089,7 @@
             "tag": "La Vanguardia",
             "title": "Vicent Flor: el PP està trencant consensos històrics sobre la llengua",
             "url": "https://www.lavanguardia.com/local/valencia/20251005/11123509/vicent-flor-pp-esta-yendo-mas-lengua-rompiendo-consensos-historicos.html",
-            "summary": "Entrevista amb motiu de Contra la llengua dels valencians sobre la política lingüística del PP valencià.",
+            "summary": "Entrevista amb motiu de *Contra la llengua dels valencians* sobre la política lingüística del PP valencià.",
             "photo": {
               "src": "assets/img/en-parlen/lavanguardia-2025.webp",
               "alt": "Vicent Flor, entrevistat a La Vanguardia"
@@ -2066,7 +2101,7 @@
             "tag": "VilaWeb",
             "title": "Vicent Flor: «Els espanyolistes i antivalencians no són idiotes, és gent que vol eliminar el valencià»",
             "url": "https://www.vilaweb.cat/noticies/vicent-flor-els-espanyolistes-i-antivalencians-no-son-idiotes-son-gent-que-volen-acabar-amb-el-valencia/",
-            "summary": "Entrevista d'Esperança Camps amb motiu de Contra la llengua dels valencians: el secessionisme lingüístic com a estratègia deliberada per arraconar el català.",
+            "summary": "Entrevista d'Esperança Camps amb motiu de *Contra la llengua dels valencians*: el secessionisme lingüístic com a estratègia deliberada per arraconar el català.",
             "photo": {
               "src": "assets/img/en-parlen/vilaweb-2025.webp",
               "alt": "Vicent Flor, entrevistat a VilaWeb"
@@ -2078,10 +2113,22 @@
             "tag": "El Temps",
             "title": "Vicent Flor: «Mazón és el president més antivalencià de la història de l'autonomia»",
             "url": "https://www.eltemps.cat/article/66543/vicent-flor-mazon-es-el-president-mes-antivalencia-de-la-historia-de-lautonomia",
-            "summary": "Entrevista de Violeta Tena amb motiu de Contra la llengua dels valencians: el blaverisme i el secessionisme lingüístic continuen vius.",
+            "summary": "Entrevista de Violeta Tena amb motiu de *Contra la llengua dels valencians*: el blaverisme i el secessionisme lingüístic continuen vius.",
             "photo": {
               "src": "assets/img/en-parlen/eltemps-2025.webp",
               "alt": "Vicent Flor, entrevistat a El Temps"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "16/03/2024",
+            "tag": "El Punt Avui",
+            "title": "Vicent Flor: «Vox no és pròpiament un partit blaver, sinó unitarista»",
+            "url": "https://www.elpuntavui.cat/politica/article/17-politica/2397306-vox-no-es-propiament-un-partit-blaver-sino-unitarista.html",
+            "summary": "Entrevista de Pere Bosch amb motiu de la segona edició de *Noves glòries a Espanya*: blaverisme i assalt del PP i Vox a les institucions.",
+            "photo": {
+              "src": "assets/img/en-parlen/elpuntavui-2024.webp",
+              "alt": "Vicent Flor"
             }
           },
           {
@@ -2195,7 +2242,7 @@
             "tag": "Ràdio Benicarló",
             "title": "Vicent Flor i el futur del valencià en la nostra societat",
             "url": "https://www.radiobenicarlo.org/podcasts/lentrevista/vicent-flor-i-el-futur-del-valencia-en-la-nostra-societat/",
-            "summary": "L'entrevista de Ràdio Benicarló sobre Contra la llengua dels valencians: les arrels del conflicte lingüístic i el lloc del valencià davant el castellà.",
+            "summary": "L'entrevista de Ràdio Benicarló sobre *Contra la llengua dels valencians*: les arrels del conflicte lingüístic i el lloc del valencià davant el castellà.",
             "photo": {
               "src": "https://img.enacasthq.com/x-_FtkPicCH5qlPi8Ao3Hc4e9PWDNri24VXp_SAmuqs/rs:fit:1400:0:0/aHR0cHM6Ly9lbmFjYXN0LmNvbS9tZWRpYS9sb2dvc19wcm9ncmFtZXMvMTY2MzY2MzM1Ni9MT0dPX0VOVFJFVklTVEEucG5n.jpg",
               "alt": "L'entrevista, Ràdio Benicarló",
@@ -2219,7 +2266,7 @@
             "tag": "El Turrumpero",
             "title": "Entrevista a Vicent Flor. I al Racó de Tastallibres, El carrer de baix",
             "url": "https://open.spotify.com/episode/2QnkafQcYuEyO2RtT9QSEP",
-            "summary": "Entrevista sobre El carrer de baix: l'amor, la mort, l'amistat, la vida rural i els joves en acolliment.",
+            "summary": "Entrevista sobre *El carrer de baix*: l'amor, la mort, l'amistat, la vida rural i els joves en acolliment.",
             "photo": {
               "src": "https://i.scdn.co/image/ab6765630000ba8a9c2e564c8d1f7d0080ce60ef",
               "alt": "El Turrumpero"
