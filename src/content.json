@@ -1428,7 +1428,8 @@
             "photo": {
               "src": "assets/img/en-parlen/lasprovincias-2020.webp",
               "alt": "Vicent Flor"
-            }
+            },
+            "summary": "«El fútbol es, además de deporte, pasión y hasta vicio personal, un espacio inigualable de relación y conformación de la identidad y la representación colectiva.»"
           },
           {
             "book": "Nosaltres som el València",
@@ -1440,6 +1441,18 @@
             "photo": {
               "src": "assets/img/en-parlen/manuel-carceller.webp",
               "alt": "Manuel Carceller"
+            }
+          },
+          {
+            "book": "Nosaltres som el València",
+            "date": "30/05/2020",
+            "tag": "La Vanguardia",
+            "title": "«El Madrid, principal adversario para el Valencia; el Barça, rival ocasional»",
+            "url": "https://www.lavanguardia.com/deportes/20200530/481471333860/el-madrid-principal-adversario-para-el-valencia-el-barca-rival-ocasional.html",
+            "photo": {
+              "src": "assets/img/llibre-nosaltres-som-el-valencia.webp",
+              "alt": "Coberta de Nosaltres som el València",
+              "fit": "contain"
             }
           },
           {
@@ -1464,6 +1477,19 @@
             "photo": {
               "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEip1sdZzfNW1x9vBPwiB1h6CzrtqV5ywsZ-ZQ4WB9GlQDpHR-G6LgMg3Ywva0dmsE50waBkYvz_1WZz9EiaFti7fPVKzcWcnIam1T9fn6cBaOnOKu0OOXgeBRY-uKYpqYU1D12ijrNfuQ-7/w1200-h630-p-k-no-nu/Flor.jpeg",
               "alt": "Vicent Flor"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "",
+            "tag": "Recerques",
+            "title": "Ressenya de Noves glòries a Espanya a la revista Recerques",
+            "url": "https://raco.cat/index.php/Recerques/ca/article/view/371098",
+            "summary": "«Flor n’obté una anàlisi intel·ligent, un exercici modèlic de sociologia històrica, política i dels moviments socials; amb tots aquests ingredients es cuina una plat exquisit perquè és bo i perquè qui el tastarà es nodrirà d’un millor coneixement de la realitat.»",
+            "photo": {
+              "src": "assets/img/llibre-noves-glories-a-espanya.webp",
+              "alt": "Coberta de Noves glòries a Espanya",
+              "fit": "contain"
             }
           }
         ],
@@ -2611,6 +2637,18 @@
             "photo": {
               "src": "https://revistasao.cat/wp-content/uploads/2022/07/30-1024x683.jpg",
               "alt": "Vicent Flor, entrevistat a Saó"
+            }
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "28/02/2022",
+            "tag": "elDiario.es",
+            "title": "Vicent Flor: «El terme ‘mena’ és una manera de deshumanitzar l’altre»",
+            "url": "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/vicent-flor-terme-mena-manera-deshumanitzar-l-altre_132_8788132.html",
+            "summary": "Entrevista de Laura Martínez amb motiu d'*El carrer de baix*, premi Joanot Martorell de narrativa.",
+            "photo": {
+              "src": "https://static.eldiario.es/clip/c3cdfa40-8823-4c73-a100-5b103d0b8c83_facebook-aspect-ratio-1200-675_default_0.jpg",
+              "alt": "Vicent Flor"
             }
           },
           {
