@@ -1409,9 +1409,21 @@
           },
           {
             "book": "Nosaltres som el València",
-            "date": "06/2020",
+            "date": "29/06/2020",
             "tag": "Las Provincias",
-            "title": "«Fútbol e identidad»",
+            "title": "«Nosaltres som el València», de José Ricardo March",
+            "url": "https://www.lasprovincias.es/comunitat/opinion/nosaltres-valencia-20200629001226-ntvo.html",
+            "summary": "«Es un sugestivo acercamiento al club de Mestalla y, por extensión, al fútbol, en formato breve, que resulta muy necesaria e interesante.»",
+            "photo": {
+              "src": "assets/img/en-parlen/lasprovincias-2020-march.webp",
+              "alt": "José Ricardo March"
+            }
+          },
+          {
+            "book": "Nosaltres som el València",
+            "date": "22/06/2020",
+            "tag": "Las Provincias",
+            "title": "«Fútbol e identidad», de Miquel Nadal",
             "url": "https://www.lasprovincias.es/comunitat/opinion/futbol-identidad-20200622235308-ntvo.html",
             "photo": {
               "src": "assets/img/en-parlen/lasprovincias-2020.webp",
@@ -1439,6 +1451,18 @@
             "summary": "«Entre les virtuts del llibre cal destacar que no es limita a realitzar la radiografia d’una realitat especialment desafortunada: el mateix diagnòstic és susceptible de proporcionar-nos les armes.»",
             "photo": {
               "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrnFKmLCiUkGMivvmv0usOkCrawe1zfTEB2mz1XRvXdFdMuJ4bxZB4XwidD5z_5R-5pp8gEoPRvD4UDS5Zxobzn2TTJvTQycAEkW2ewAKfhfFXowbi2RiaUhG_eTsRmkEgHMYhpTMAbVaC/w1200-h630-p-k-no-nu/02-Flor.jpg",
+              "alt": "Vicent Flor"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "2012",
+            "tag": "Catalan Review, núm. 26",
+            "title": "«Noves glòries i anticatalanisme al País Valencià», per Henry Ettinghausen",
+            "url": "https://editorialafers.blogspot.com/2021/09/noves-glories-i-anticatalanisme-pais.html",
+            "summary": "«El principal mèrit consisteix en el fet que tracta molt seriosament, però no sense tocs ben apropiats d’ironia, un moviment que ha estat reduït a vegades a «un simple aplec d’indocumentats i d’analfabets», o bé un «búnquer-barraqueta».»",
+            "photo": {
+              "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEip1sdZzfNW1x9vBPwiB1h6CzrtqV5ywsZ-ZQ4WB9GlQDpHR-G6LgMg3Ywva0dmsE50waBkYvz_1WZz9EiaFti7fPVKzcWcnIam1T9fn6cBaOnOKu0OOXgeBRY-uKYpqYU1D12ijrNfuQ-7/w1200-h630-p-k-no-nu/Flor.jpeg",
               "alt": "Vicent Flor"
             }
           }
@@ -2564,6 +2588,18 @@
             "photo": {
               "src": "assets/img/en-parlen/vilaweb-2023.webp",
               "alt": "Vicent Flor, entrevistat a VilaWeb"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "04/12/2022",
+            "tag": "VilaWeb",
+            "title": "Vicent Flor: «El blaverisme, el regionalisme anticatalanista, és hegemònic al País Valencià»",
+            "url": "https://www.vilaweb.cat/noticies/vicent-flor-el-blaverisme-i-el-regionalisme-anticatalanista-es-hegemonic-al-pais-valencia/",
+            "summary": "Entrevista d'Esperança Camps amb motiu de la reedició, onze anys després, del llibre *Noves glòries a Espanya*, en què fa una dissecció de la presència del blaverisme al País Valencià.",
+            "photo": {
+              "src": "https://imatges.vilaweb.cat/nacional/wp-content/uploads/2022/12/Vicent-Flor-2022_FotoPRATSiCAMPS-1-04105611-1024x683.jpg",
+              "alt": "Vicent Flor"
             }
           },
           {
