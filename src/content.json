@@ -1397,6 +1397,29 @@
           },
           {
             "book": "Nosaltres som el València",
+            "date": "25/09/2020",
+            "tag": "Plaza Deportiva",
+            "title": "«'Nosaltres som el València', un llibre necessari», de Josep Bosch",
+            "url": "https://plazadeportiva.valenciaplaza.com/nosaltres-som-el-valencia",
+            "summary": "«El futbol pertany als milions de persones que s'hi identifica.»",
+            "photo": {
+              "src": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-614869.jpg",
+              "alt": "Nosaltres som el València"
+            }
+          },
+          {
+            "book": "Nosaltres som el València",
+            "date": "06/2020",
+            "tag": "Las Provincias",
+            "title": "«Fútbol e identidad»",
+            "url": "https://www.lasprovincias.es/comunitat/opinion/futbol-identidad-20200622235308-ntvo.html",
+            "photo": {
+              "src": "assets/img/en-parlen/lasprovincias-2020.webp",
+              "alt": "Vicent Flor"
+            }
+          },
+          {
+            "book": "Nosaltres som el València",
             "date": "13/06/2020",
             "tag": "Actualidad Valencia",
             "title": "«'Nosaltres som el València', sobre el nou assaig de Vicent Flor», de Manuel Carceller",
@@ -2099,7 +2122,7 @@
             "book": "Contra la llengua dels valencians",
             "date": "05/10/2025",
             "tag": "La Vanguardia",
-            "title": "Vicent Flor: el PP està trencant consensos històrics sobre la llengua",
+            "title": "Vicent Flor: «El PP està trencant consensos històrics sobre la llengua»",
             "url": "https://www.lavanguardia.com/local/valencia/20251005/11123509/vicent-flor-pp-esta-yendo-mas-lengua-rompiendo-consensos-historicos.html",
             "summary": "Entrevista amb motiu de *Contra la llengua dels valencians* sobre la política lingüística del PP valencià.",
             "photo": {
@@ -2185,6 +2208,42 @@
             "photo": {
               "src": "assets/img/en-parlen/laveudelsllibres-entrevista-2021.webp",
               "alt": "Vicent Flor entre prestatgeries de llibres"
+            }
+          },
+          {
+            "book": "Nosaltres som el València",
+            "date": "08/10/2020",
+            "tag": "El Periòdic",
+            "title": "Vicent Flor: «Amb independència de Meriton, el València CF és sentimentalment dels seus aficionats»",
+            "url": "https://www.elperiodic.com/val/valencia/vicent-flor-independencia-meriton-valencia-sentimentalment-dels-seus-aficionats_705545",
+            "summary": "Entrevista d'Iñaki López amb motiu de *Nosaltres som el València* sobre la gestió de Meriton i el futur del club.",
+            "photo": {
+              "src": "https://archivos.elperiodic.com/archivos/imagenes/noticias/2020/10/08/img-20200619-190205_og.jpg",
+              "alt": "Vicent Flor"
+            }
+          },
+          {
+            "book": "Nosaltres som el València",
+            "date": "07/10/2020",
+            "tag": "Rebelión",
+            "title": "Vicent Flor: «Los Estados nación controlan y politizan el fútbol»",
+            "url": "https://rebelion.org/los-estados-nacion-controlan-y-politizan-el-futbol/",
+            "summary": "Entrevista d'Enric Llopis amb motiu de *Nosaltres som el València* sobre futbol, política i identitats.",
+            "photo": {
+              "src": "https://rebelion.org/wp-content/uploads/2020/10/foto-Vicent-Flor.jpg",
+              "alt": "Vicent Flor"
+            }
+          },
+          {
+            "book": "Nosaltres som el València",
+            "date": "14/07/2020",
+            "tag": "VilaWeb",
+            "title": "Vicent Flor: «L’afeccionat del Madrid menysprea el del València»",
+            "url": "https://www.vilaweb.cat/noticies/vicent-flor-laficionat-del-madrid-menysprea-el-del-valencia/",
+            "summary": "Entrevista de Núria Cadenes amb motiu de *Nosaltres som el València* sobre el futbol com a reflex de la societat valenciana.",
+            "photo": {
+              "src": "https://imatges.vilaweb.cat/nacional/wp-content/uploads/2020/07/Vicent-Flor-13085921-e1594623700772-1024x664.jpg",
+              "alt": "Vicent Flor"
             }
           },
           {
