@@ -2888,9 +2888,8 @@
             "url": "https://www.eltemps.cat/documents/el-temps_2016_01_1647_0065_0067.pdf",
             "summary": "Entrevista de Xavier Aliaga amb motiu de *Societat anònima*.",
             "photo": {
-              "src": "assets/img/llibre-societat-anonima.webp",
-              "alt": "Coberta de Societat Anònima",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/eltemps-2016.webp",
+              "alt": "Vicent Flor"
             }
           },
           {
@@ -2917,6 +2916,18 @@
             }
           },
           {
+            "date": "01/10/2015",
+            "tag": "El Punt Avui",
+            "title": "Vicent Flor: «És ineludible que els valencians plantem cara a Madrid»",
+            "url": "https://www.elpuntavui.cat/politica/article/17-politica/901236-les-ineludible-que-els-valencians-plantem-cara-a-madridr.html",
+            "photo": {
+              "src": "assets/img/en-parlen/elpuntavui-2015.webp",
+              "alt": "Vicent Flor"
+            },
+            "book": "Societat Anònima",
+            "summary": "El sociòleg considera que el País Valencià ha de convertir-se en un problema per al govern espanyol si vol eixir de la invisibilitat. Subratlla que és el moment de reforçar els consensos que hi ha en matèria de finançament i autogovern. Entrevista de Tere Rodríguez."
+          },
+          {
             "date": "02/12/2014",
             "tag": "VilaWeb",
             "title": "Vicent Flor: «Els grups nazis sempre han estat protegits o tolerats al València»",
@@ -2940,24 +2951,15 @@
           },
           {
             "book": "Noves glòries a Espanya",
-            "date": "04/2012",
-            "tag": "Afers (blog)",
+            "date": "11/04/2012",
+            "tag": "FullQuatre",
             "title": "Vicent Flor: «Als seus ulls sóc un ‘catalanista’ però també un traïdor»",
             "url": "https://editorialafers.blogspot.com/2012/04/vicent-flor-als-seus-ulls-soc-un.html",
             "photo": {
               "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7ofHNm7JgDSCfeejeTuM2clqomCfOdwlBx5ZoU1KMGusvN18h-SNZN5PXoRpPo25fFiNWqcWT67F5fa4vbzvrgQN0TL5FHj7PEMYCuxdkVOXTVCWlUtHgWJrUNelF60nFaHJIyHyds3c/w1200-h630-p-k-no-nu/Flor1.JPG",
               "alt": "Vicent Flor"
-            }
-          },
-          {
-            "date": "",
-            "tag": "El Punt Avui",
-            "title": "Vicent Flor: «És ineludible que els valencians plantem cara a Madrid»",
-            "url": "https://www.elpuntavui.cat/politica/article/17-politica/901236-les-ineludible-que-els-valencians-plantem-cara-a-madridr.html",
-            "photo": {
-              "src": "assets/img/vicent-flor-retrat.webp",
-              "alt": "Vicent Flor"
-            }
+            },
+            "summary": "Entrevista de Carles Fenollosa per al desaparegut FullQuatre."
           }
         ]
       },
