@@ -1870,7 +1870,7 @@
   },
   "actes": {
     "title": "Actes",
-    "intro": "Presentacions de llibres i trobades amb clubs de lectura",
+    "intro": "Presentacions de llibres, trobades amb clubs de lectura i xarrades",
     "sections": [
       {
         "id": "presentacions",
@@ -2320,6 +2320,25 @@
             "photo": {
               "src": "assets/img/llibre-el-carrer-de-baix.webp",
               "alt": "Coberta de El carrer de baix",
+              "fit": "contain"
+            }
+          }
+        ]
+      },
+      {
+        "id": "xarrades",
+        "title": "Xarrades",
+        "items": [
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "11/12/2025",
+            "tag": "València (l'Horta)",
+            "title": "El valencià i la identitat valenciana",
+            "url": "https://www.upv.es/entidades/acu/va/2025/11/24/el-valencia-i-la-identitat-valenciana-2/",
+            "summary": "Sala d'Actes de l'Escola Tècnica Superior d'Enginyeria Aeroespacial i Disseny Industrial, Universitat Politècnica de València. Organitza l'Àrea d'Acció Cultural de la UPV.",
+            "photo": {
+              "src": "https://www.upv.es/entidades/acu/wp-content/uploads/2025/12/conferencia_valencianoPost-01-819x1024.jpg",
+              "alt": "Cartell de la xarrada El valencià i la identitat valenciana",
               "fit": "contain"
             }
           }

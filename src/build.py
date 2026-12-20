@@ -764,7 +764,7 @@ def main():
     contact = (f'<p class="text-center text-lg text-neutral-600 mt-16">{e(A["contact"])}'
                f'<a href="mailto:{e(SITE["email"])}" class="font-medium text-orange-600 hover:text-orange-500 underline underline-offset-4">{e(SITE["email"])}</a>.</p>')
     write("actes/index.html", sectioned_page(
-        "actes", "/actes", {"presentacions": "calendar", "clubs-de-lectura": "user"}, A["empty"], contact))
+        "actes", "/actes", {"presentacions": "calendar", "clubs-de-lectura": "user", "xarrades": "mic"}, A["empty"], contact))
     write("404.html", not_found())
     # Adreces antigues de la web de Hostinger: redirigeixen a les noves.
     for old, new in C["redirects"].items():
