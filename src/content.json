@@ -1160,11 +1160,11 @@
   },
   "en_parlen": {
     "title": "En parlen",
-    "intro": "Què es diu de l'obra de Vicent Flor: ressenyes i l'opinió dels lectors",
+    "intro": "Què es diu de l'obra de Vicent Flor?: ressenyes i articles i l'opinió dels lectors",
     "sections": [
       {
         "id": "ressenyes",
-        "title": "Ressenyes",
+        "title": "Ressenyes i articles",
         "items": [
           {
             "book": "Terres bàrbares",
@@ -1548,17 +1548,6 @@
           },
           {
             "book": "Noves glòries a Espanya",
-            "date": "02/2013",
-            "tag": "Afers (blog)",
-            "title": "«Noves glòries a Espanya»",
-            "url": "https://editorialafers.blogspot.com/2013/02/noves-glories-espanya.html",
-            "photo": {
-              "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKr5M33xNVKHi7d15Feruak06TV8V_B_Xj8OigyDEQQpFb3oasUazo0wVPWwEyyKtj4BKt_lPd-DLJ-JCbzQq3ihTcPpoTuQxOciD5YwsCFVqcRHJMQCBaKJilBTrADTo6_kEYGGWjCdU/w1200-h630-p-k-no-nu/61-RP-FLOR.jpg",
-              "alt": "Vicent Flor"
-            }
-          },
-          {
-            "book": "Noves glòries a Espanya",
             "date": "2012",
             "tag": "Catalan Review, núm. 26",
             "title": "«Noves glòries i anticatalanisme al País Valencià», per Henry Ettinghausen",
@@ -1571,12 +1560,23 @@
           },
           {
             "book": "Noves glòries a Espanya",
-            "date": "12/2012",
-            "tag": "Afers (blog)",
-            "title": "«Espanyolisme anticatalanista i identitat valenciana»",
+            "date": "2012",
+            "tag": "Segle XX. Revista Catalana d’Història, núm. 5",
+            "title": "«Espanyolisme anticatalanista i identitat valenciana», per Julián Sanz",
             "url": "https://editorialafers.blogspot.com/2012/12/espanyolisme-anticatalanista-i.html",
             "photo": {
               "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiWAT5e1JEIQmA2oYq5HFY6dc0eW3p-wq0HnWxSNQAU00z9I0WCVX57KRK2kKU9aEVIg1RnDgcfLJEICx-T7bv23dtAY1FOXSZ-KkpHzPYFSfqJgEgZ2rZFCMy9-fQD7kwAFwfrz6xkAc/w1200-h630-p-k-no-nu/DSC06309.JPG",
+              "alt": "Vicent Flor"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "29/05/2012",
+            "tag": "Ara",
+            "title": "«Noves glòries a Espanya», per Àlex Vilanova Pla",
+            "url": "https://editorialafers.blogspot.com/2013/02/noves-glories-espanya.html",
+            "photo": {
+              "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKr5M33xNVKHi7d15Feruak06TV8V_B_Xj8OigyDEQQpFb3oasUazo0wVPWwEyyKtj4BKt_lPd-DLJ-JCbzQq3ihTcPpoTuQxOciD5YwsCFVqcRHJMQCBaKJilBTrADTo6_kEYGGWjCdU/w1200-h630-p-k-no-nu/61-RP-FLOR.jpg",
               "alt": "Vicent Flor"
             }
           }
@@ -2701,6 +2701,18 @@
           },
           {
             "book": "Noves glòries a Espanya",
+            "date": "11/11/2024",
+            "tag": "El Món",
+            "title": "Vicent Flor: «Mazón és un irresponsable que ha fet un govern d'irresponsables»",
+            "url": "https://elmon.cat/politica/vicent-flor-mazon-irresponsable-govern-irresponsables-925531/",
+            "summary": "Entrevista de Vicent Sanchis sobre la dreta valenciana, del blaverisme a la gestió de la dana.",
+            "photo": {
+              "src": "https://elmon.cat/app/uploads/sites/15/2024/11/whatsapp-image-2024-11-11-at-19.08.38.jpeg",
+              "alt": "Vicent Flor"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
             "date": "16/03/2024",
             "tag": "El Punt Avui",
             "title": "Vicent Flor: «Vox no és pròpiament un partit blaver, sinó unitarista»",
@@ -2731,6 +2743,16 @@
             "photo": {
               "src": "assets/img/en-parlen/vilaweb-2023.webp",
               "alt": "Vicent Flor, entrevistat a VilaWeb"
+            }
+          },
+          {
+            "date": "10/10/2023",
+            "tag": "Va de llibres",
+            "title": "El qüestionari lector de Vicent Flor",
+            "url": "https://www.vadellibres.com/2023/10/10/el-questionari-lector-de-vicent-flor/",
+            "photo": {
+              "src": "assets/img/vicent-flor-retrat.webp",
+              "alt": "Vicent Flor"
             }
           },
           {
@@ -2824,6 +2846,16 @@
             "photo": {
               "src": "assets/img/en-parlen/llegir-2019.webp",
               "alt": "Vicent Flor, entrevistat a Llegir en català"
+            }
+          },
+          {
+            "date": "09/01/2019",
+            "tag": "El País",
+            "title": "Entrevista a Vicent Flor a El País",
+            "url": "https://elpais.com/cat/2019/01/09/actualidad/1547068493_034904.html",
+            "photo": {
+              "src": "assets/img/vicent-flor-retrat.webp",
+              "alt": "Vicent Flor"
             }
           },
           {
@@ -2921,7 +2953,11 @@
             "date": "",
             "tag": "El Punt Avui",
             "title": "Vicent Flor: «És ineludible que els valencians plantem cara a Madrid»",
-            "url": "https://www.elpuntavui.cat/politica/article/17-politica/901236-les-ineludible-que-els-valencians-plantem-cara-a-madridr.html"
+            "url": "https://www.elpuntavui.cat/politica/article/17-politica/901236-les-ineludible-que-els-valencians-plantem-cara-a-madridr.html",
+            "photo": {
+              "src": "assets/img/vicent-flor-retrat.webp",
+              "alt": "Vicent Flor"
+            }
           }
         ]
       },
