@@ -2783,7 +2783,7 @@
             "title": "El qüestionari lector de Vicent Flor",
             "url": "https://www.vadellibres.com/2023/10/10/el-questionari-lector-de-vicent-flor/",
             "photo": {
-              "src": "assets/img/vicent-flor-retrat.webp",
+              "src": "assets/img/en-parlen/vadellibres-2023.webp",
               "alt": "Vicent Flor"
             }
           },
@@ -2883,12 +2883,13 @@
           {
             "date": "09/01/2019",
             "tag": "El País",
-            "title": "Entrevista a Vicent Flor a El País",
+            "title": "Vicent Flor: «Barcelona mira molt poc a València»",
             "url": "https://elpais.com/cat/2019/01/09/actualidad/1547068493_034904.html",
             "photo": {
               "src": "assets/img/vicent-flor-retrat.webp",
               "alt": "Vicent Flor"
-            }
+            },
+            "summary": "Entrevista de Maria Josep Serra. «Vicent Flor, al capdavant de l'Institut Alfons el Magnànim de València, creat el 1948, vol convertir l'organisme en un pol de reflexió al nivell de Madrid i Barcelona, on busca lligams.»"
           },
           {
             "date": "2018",
