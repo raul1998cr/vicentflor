@@ -2248,6 +2248,19 @@
               "alt": "Coberta de Contra la llengua dels valencians",
               "fit": "contain"
             }
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "06/2022",
+            "tag": "Ondara (la Marina Alta)",
+            "title": "Presentació de El carrer de baix a Ondara",
+            "url": "https://laveu.ondara.org/2022/06/07/presentacio-del-llibre-el-carrer-de-baix-de-vicent-flor-premi-joanot-martorell-a-la-casa-de-cultura-dondara/",
+            "summary": "Casa de Cultura d'Ondara.",
+            "photo": {
+              "src": "assets/img/llibre-el-carrer-de-baix.webp",
+              "alt": "Coberta de El carrer de baix",
+              "fit": "contain"
+            }
           }
         ]
       },
@@ -3027,6 +3040,18 @@
           },
           {
             "book": "El carrer de baix",
+            "date": "23/06/2022",
+            "tag": "À Punt Ràdio",
+            "title": "Pròxima parada: parlem de literatura amb Teresa Pasqual i Vicent Flor",
+            "url": "https://www.apuntmedia.es/programes/proxima-parada/complets/23-06-2022-proxima-parada-cinquena-hora_135_1525513.html",
+            "summary": "Conversa literària al programa *Pròxima parada* d'À Punt Ràdio (cinquena hora).",
+            "photo": {
+              "src": "https://static.apuntmedia.es/clip/77c68884-e461-4f49-81fc-b53d318c5136_facebook-aspect-ratio_default_0.jpg",
+              "alt": "Pròxima parada"
+            }
+          },
+          {
+            "book": "El carrer de baix",
             "date": "10/02/2022",
             "tag": "À Punt Ràdio",
             "title": "Pròxima parada, amb Vicent Flor",
@@ -3059,6 +3084,17 @@
               "src": "https://static.apuntmedia.es/clip/24bf29bb-9b93-486e-b0bd-82bb325c20cb_facebook-aspect-ratio_default_0.jpg",
               "alt": "Pròxima parada"
             }
+          },
+          {
+            "date": "13/02/2019",
+            "tag": "À Punt Ràdio",
+            "title": "Plaerdemavida: segona edició de #PlaerDePoesia",
+            "url": "https://www.apuntmedia.es/programes/plaerdemavida/programes-radio/13-02-2019-segona-edicio-plaerdepoesia_135_1387087.html",
+            "summary": "Participació de Vicent Flor, com a director de la Institució Alfons el Magnànim, al programa *Plaerdemavida*.",
+            "photo": {
+              "src": "https://static.apuntmedia.es/clip/ab4c1f9c-e875-4cd8-b980-86daaf1aac12_facebook-aspect-ratio_default_0.jpg",
+              "alt": "Plaerdemavida"
+            }
           }
         ]
       },
@@ -3090,6 +3126,29 @@
             }
           },
           {
+            "date": "30/06/2022",
+            "tag": "À Punt",
+            "title": "El camí cap a l'Estatut d'Autonomia",
+            "url": "https://www.apuntmedia.es/noticies/politica/estatut-d-autonomia_1_1527168.html",
+            "summary": "Vicent Flor, sociòleg, explica el camí cap a l'Estatut d'Autonomia valencià.",
+            "photo": {
+              "src": "https://static.apuntmedia.es/clip/f55ce68e-cd1f-4bcc-b6c0-f92391fc3d68_facebook-aspect-ratio_default_0.jpg",
+              "alt": "À Punt"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "29/06/2022",
+            "tag": "À Punt",
+            "title": "Què va significar la Batalla de València?",
+            "url": "https://www.apuntmedia.es/noticies/politica/va-significar-batalla-valencia_1_1526925.html",
+            "summary": "Vicent Flor parla del blaverisme i de la Transició valenciana.",
+            "photo": {
+              "src": "https://static.apuntmedia.es/clip/357ddae4-7808-413e-a89f-308e83a43166_facebook-aspect-ratio_default_0.jpg",
+              "alt": "À Punt"
+            }
+          },
+          {
             "date": "14/02/2022",
             "tag": "TeleSafor",
             "title": "Magazin TS: Vicent Flor",
@@ -3110,6 +3169,28 @@
             "photo": {
               "src": "https://i.ytimg.com/vi/90_N6k5-aBg/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
+            }
+          },
+          {
+            "date": "18/12/2021",
+            "tag": "À Punt",
+            "title": "Com es va formar la identitat valenciana actual?",
+            "url": "https://www.apuntmedia.es/alacarta/articles/va-formar-identitat-valenciana-actual_1_1474855.html",
+            "summary": "Josep Vicent entrevista Vicent Flor sobre la formació de la identitat valenciana.",
+            "photo": {
+              "src": "https://static.apuntmedia.es/clip/a60002f1-c8ba-4d42-9024-ae84771795ca_facebook-aspect-ratio_default_0.png",
+              "alt": "À Punt"
+            }
+          },
+          {
+            "date": "07/11/2021",
+            "tag": "La Comarca Científica",
+            "title": "Nacionalismes, nacionalistes i nacions | Reportatge valencià",
+            "url": "https://www.lacomarcacientifica.com/reportatge-nacionalismes/",
+            "summary": "Reportatge d'Alexis Lara en què Vicent Flor és entrevistat com a sociòleg.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/WUSEIqbpaYA/hqdefault.jpg",
+              "alt": "La Comarca Científica"
             }
           },
           {
@@ -3143,6 +3224,17 @@
             "photo": {
               "src": "https://i.ytimg.com/vi/2x5INE6r8Os/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
+            }
+          },
+          {
+            "date": "",
+            "tag": "La Comarca Científica",
+            "title": "Documental «Viatge a l'Extrema Dreta»",
+            "url": "https://www.youtube.com/watch?v=wzsZXqAVDCk",
+            "summary": "Documental de La Comarca Científica amb la participació de Vicent Flor.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/wzsZXqAVDCk/hqdefault.jpg",
+              "alt": "Viatge a l'Extrema Dreta"
             }
           }
         ]
