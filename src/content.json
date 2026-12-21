@@ -1570,20 +1570,34 @@
             "title": "«Espanyolisme anticatalanista i identitat valenciana», per Julián Sanz",
             "url": "https://editorialafers.blogspot.com/2012/12/espanyolisme-anticatalanista-i.html",
             "photo": {
-              "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiWAT5e1JEIQmA2oYq5HFY6dc0eW3p-wq0HnWxSNQAU00z9I0WCVX57KRK2kKU9aEVIg1RnDgcfLJEICx-T7bv23dtAY1FOXSZ-KkpHzPYFSfqJgEgZ2rZFCMy9-fQD7kwAFwfrz6xkAc/w1200-h630-p-k-no-nu/DSC06309.JPG",
-              "alt": "Vicent Flor"
+              "src": "assets/img/en-parlen/sanz-segle-xx.webp",
+              "alt": "Manifestació amb senyeres blaves"
+            },
+            "summary": "«Ofereix una anàlisi d'ampli espectre que cerca atendre a la complexitat, utilitzant eines de la sociologia i de la història cultural i política a través d'una redacció amena que enganxa al lector.»"
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "2012",
+            "tag": "Forma. Revista d'Estudis Comparatius, núm. 5",
+            "title": "«Quan la ‘marea blava’ ofrena noves glòries a Espanya i no sabem per què», per Jordi Geronès",
+            "url": "https://editorialafers.blogspot.com/2012/06/quan-la-marea-blava-ofrena-noves.html",
+            "photo": {
+              "src": "assets/img/llibre-noves-glories-a-espanya.webp",
+              "alt": "Coberta de Noves glòries a Espanya",
+              "fit": "contain"
             }
           },
           {
             "book": "Noves glòries a Espanya",
             "date": "29/05/2012",
             "tag": "Ara",
-            "title": "«Noves glòries a Espanya», per Àlex Vilanova Pla",
+            "title": "«Noves glòries a Espanya», per Àlex Vilanova",
             "url": "https://editorialafers.blogspot.com/2013/02/noves-glories-espanya.html",
             "photo": {
-              "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKr5M33xNVKHi7d15Feruak06TV8V_B_Xj8OigyDEQQpFb3oasUazo0wVPWwEyyKtj4BKt_lPd-DLJ-JCbzQq3ihTcPpoTuQxOciD5YwsCFVqcRHJMQCBaKJilBTrADTo6_kEYGGWjCdU/w1200-h630-p-k-no-nu/61-RP-FLOR.jpg",
+              "src": "assets/img/en-parlen/vilanova-ara.webp",
               "alt": "Vicent Flor"
-            }
+            },
+            "summary": "«Un llibre que hauria de ser de lectura obligatòria per a tots aquells que estan interessats en la política valenciana i més encara si estan allunyats de la zona de màxima influència del blaverisme, València ciutat i els seus voltants.»"
           }
         ],
         "book_filter": [
@@ -2265,6 +2279,28 @@
               "src": "assets/img/actes/ondara-2022.webp",
               "alt": "Presentació d'El carrer de baix a la Casa de Cultura d'Ondara"
             }
+          },
+          {
+            "book": "Societat Anònima",
+            "date": "21/12/2015",
+            "tag": "el Campello (l'Alacantí)",
+            "title": "Presentació de Societat Anònima al Campello",
+            "url": "https://www.diarilaveu.cat/cultura/vicent-flor-explica-al-campello-lespoli-del-pais-valencia-251396/",
+            "summary": "Amb l'alcalde Benjamí Soler i l'editor Vicent Olmos.",
+            "photo": {
+              "src": "assets/img/actes/campello-2015-3.webp",
+              "alt": "Vicent Flor presentant Societat Anònima al Campello"
+            },
+            "images": [
+              {
+                "src": "assets/img/actes/campello-2015-1.webp",
+                "alt": "Vicent Flor amb Benjamí Soler i Vicent Olmos al Campello"
+              },
+              {
+                "src": "assets/img/actes/campello-2015-2.webp",
+                "alt": "Llibres de Vicent Flor a la presentació del Campello"
+              }
+            ]
           },
           {
             "book": "Societat Anònima",
@@ -3241,7 +3277,8 @@
             "photo": {
               "src": "https://i.ytimg.com/vi/hE7LYXDeKO4/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
-            }
+            },
+            "book": "Contra la llengua dels valencians"
           },
           {
             "date": "30/06/2022",
@@ -3252,7 +3289,8 @@
             "photo": {
               "src": "https://static.apuntmedia.es/clip/f55ce68e-cd1f-4bcc-b6c0-f92391fc3d68_facebook-aspect-ratio_default_0.jpg",
               "alt": "À Punt"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           },
           {
             "book": "Noves glòries a Espanya",
@@ -3275,7 +3313,8 @@
             "photo": {
               "src": "https://i.ytimg.com/vi/lvg4_ltFxqI/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
-            }
+            },
+            "book": "El carrer de baix"
           },
           {
             "book": "El carrer de baix",
@@ -3298,29 +3337,32 @@
             "photo": {
               "src": "https://static.apuntmedia.es/clip/a60002f1-c8ba-4d42-9024-ae84771795ca_facebook-aspect-ratio_default_0.png",
               "alt": "À Punt"
-            }
+            },
+            "book": "Societat Anònima"
           },
           {
             "date": "07/11/2021",
             "tag": "La Comarca Científica",
-            "title": "Nacionalismes, nacionalistes i nacions | Reportatge valencià",
+            "title": "Nacionalismes, nacionalistes i nacions. El cas valencià",
             "url": "https://www.lacomarcacientifica.com/reportatge-nacionalismes/",
             "summary": "Reportatge d'Alexis Lara en què Vicent Flor és entrevistat com a sociòleg.",
             "photo": {
               "src": "https://i.ytimg.com/vi/WUSEIqbpaYA/hqdefault.jpg",
               "alt": "La Comarca Científica"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           },
           {
             "date": "29/05/2019",
-            "tag": "Desafíos (llibre)",
+            "tag": "Desafíos",
             "title": "Entrevista a Vicent Flor",
             "url": "https://www.youtube.com/watch?v=r-hFh4TYmwk&t=822s",
             "summary": "Desafíos del libro. Presente y futuro del mercado editorial.",
             "photo": {
               "src": "https://i.ytimg.com/vi/r-hFh4TYmwk/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
-            }
+            },
+            "book": "Institució Alfons el Magnànim"
           },
           {
             "date": "10/04/2019",
@@ -3331,7 +3373,8 @@
             "photo": {
               "src": "https://i.ytimg.com/vi/wzsZXqAVDCk/hqdefault.jpg",
               "alt": "Viatge a l'Extrema Dreta"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           },
           {
             "book": "Societat Anònima",
@@ -3354,7 +3397,8 @@
             "photo": {
               "src": "https://i.ytimg.com/vi/7cK6XUQf0uE/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           },
           {
             "date": "18/02/2010",
