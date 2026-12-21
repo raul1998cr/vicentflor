@@ -384,8 +384,8 @@ def books():
     </div>
     <div class="book-desc text-neutral-600 mb-10 leading-relaxed font-light text-lg">{"".join(f"<p>{rich(x)}</p>" for x in b["description"].split(chr(10)*2))}</div>
     <div class="flex flex-col sm:flex-row gap-4 mt-auto">
-      <a {ext(b["buy_url"])} class="inline-flex items-center justify-center px-8 py-3.5 bg-neutral-900 hover:bg-neutral-800 text-white font-medium rounded-lg transition-all duration-300 transform hover:translate-y-[-2px] shadow-lg group/btn">{icon("shopping-cart", 18, "mr-2.5 group-hover/btn:scale-110 transition-transform")}Comprar Llibre</a>
       <a {ext(b["info_url"])} class="inline-flex items-center justify-center px-8 py-3.5 bg-white hover:bg-neutral-50 text-neutral-900 font-medium rounded-lg border border-neutral-300 hover:border-neutral-900 transition-all duration-300 transform hover:translate-y-[-2px]">Més Informació {icon("external-link", 16, "ml-2.5 opacity-50")}</a>
+      <a {ext(b["buy_url"])} class="inline-flex items-center justify-center px-8 py-3.5 bg-neutral-900 hover:bg-neutral-800 text-white font-medium rounded-lg transition-all duration-300 transform hover:translate-y-[-2px] shadow-lg group/btn">{icon("shopping-cart", 18, "mr-2.5 group-hover/btn:scale-110 transition-transform")}Comprar Llibre</a>
     </div>
   </div>
 </div>''')
