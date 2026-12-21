@@ -1330,8 +1330,8 @@
             "url": "https://revistasao.cat/el-carrer-de-baix/",
             "summary": "«L'obra és redona, es tanca bé i no deixa caps solts.»",
             "photo": {
-              "src": "https://revistasao.cat/wp-content/uploads/2022/11/56-scaled.jpg",
-              "alt": "Ressenya d'El carrer de baix a Saó"
+              "src": "assets/img/en-parlen/palomero.webp",
+              "alt": "Josep Palomero"
             }
           },
           {
@@ -1449,9 +1449,8 @@
             "title": "«El Madrid, principal adversario para el Valencia; el Barça, rival ocasional»",
             "url": "https://www.lavanguardia.com/deportes/20200530/481471333860/el-madrid-principal-adversario-para-el-valencia-el-barca-rival-ocasional.html",
             "photo": {
-              "src": "assets/img/llibre-nosaltres-som-el-valencia.webp",
-              "alt": "Coberta de Nosaltres som el València",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/valencia-cf.webp",
+              "alt": "Plantilla del València CF"
             },
             "summary": "«La desafección es bidireccional. Desde Madrid se consideró una “horterada” jugar con la equipación de la senyera en el Santiago Bernabeu en 1977.»"
           },
@@ -1474,54 +1473,59 @@
             "title": "«De Societat Anònima a #societatanonima», per Alícia Villar",
             "url": "https://editorialafers.blogspot.com/2016/03/de-societatanonima-societatanonima-per.html",
             "photo": {
-              "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu3FrniHjeipb15N4g1KIJewRYASE7N9bkc_jWuIEUrHTgDu60eKLtiQG3jxwGd6IVcIKMN4BI2vKPHHFyeCwwlXZioFbxaKnQg25bPbvW9hUDQq448CyZR-4jPh0pF_vNeDLAE0Y53iqu/w1200-h630-p-k-no-nu/02-Flor.jpg",
-              "alt": "Vicent Flor"
+              "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu3FrniHjeipb15N4g1KIJewRYASE7N9bkc_jWuIEUrHTgDu60eKLtiQG3jxwGd6IVcIKMN4BI2vKPHHFyeCwwlXZioFbxaKnQg25bPbvW9hUDQq448CyZR-4jPh0pF_vNeDLAE0Y53iqu/s1600/02-Flor.jpg",
+              "alt": "Vicent Flor",
+              "fit": "contain"
             },
             "summary": "«*Societat Anònima* destaca per estar farcit de dades, xifres i referències a treballs precedents. L’autor mostra i demostra el seu coneixement especialitzat sobre l’estructura social valenciana.»"
           },
           {
             "book": "Societat Anònima",
             "date": "10/2015",
-            "tag": "Afers (blog)",
+            "tag": "Levante-EMV",
             "title": "«Valencia, ¿adónde vamos?», per Alejandro Mañes",
             "url": "https://editorialafers.blogspot.com/2015/10/valencia-adonde-vamos-por-alejandro.html",
             "photo": {
-              "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP7BAe0czbJsU1uTDMlj966hZXsssHPYIl9ViaRljuQQ3jFbOd2vZvXaWSAD411u8-5oIxCgXFwOojZOJ_Gn2tdhgYAfLtz98PUNj6o5pISTPiYX8aZIkztZkTaiYFhx2g_2JWnI94uMLj/w1200-h630-p-k-no-nu/02-Flor.jpg",
+              "src": "assets/img/en-parlen/manes-levante.webp",
               "alt": "Vicent Flor"
-            }
+            },
+            "summary": "«Vicent Flor hace una documentada crítica a los hechos más significativos de la realidad valenciana de los últimos tiempos desde una posición valencianista y progresista.»"
           },
           {
             "book": "Societat Anònima",
             "date": "08/2015",
-            "tag": "Afers (blog)",
+            "tag": "Levante-EMV",
             "title": "«Retrato de la debacle valenciana», per Paco Cerdà",
             "url": "https://editorialafers.blogspot.com/2015/08/societat-anonima-de-vicent-flor-retrato.html",
             "photo": {
               "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIy1_KiciOdvGOSPvEDqg6YURj7KK-0VtchMVHOd9wtPFZdt2kvTvMCe3k3R-Im6lZUHVeJZs3ADanQgc2xjMg9wA5zMq1ErAYhRyFS_EKIdtSUGfCQEBT2PiHdMGqdSQNRAawEZRQVYY/w1200-h630-p-k-no-nu/resized_AAB_2568.jpg",
               "alt": "Vicent Flor"
-            }
+            },
+            "summary": "«Un documentado ensayo del sociólogo Vicent Flor analiza la situación actual y las diferencias que lastran a los valencianos y pide alzar la voz frente al “vasallaje” del Estado.»"
           },
           {
             "book": "Societat Anònima",
             "date": "07/2015",
-            "tag": "Afers (blog)",
-            "title": "«‘Societat anònima’, de Vicent Flor, una lectura imprescindible para cualquier valenciano que tenga una mínima inquietud por la realidad que le rodea», per Borja Ribera",
+            "tag": "Sepia",
+            "title": "«‘Societat anònima’, de Vicent Flor», per Borja Ribera",
             "url": "https://editorialafers.blogspot.com/2015/07/societat-anonima-de-vicent-flor-una.html",
             "photo": {
               "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsmifaSFtaRjcPPL9tUka9qmJEZENMhP_C67o6f6xyuCdVfkeBdEDaofavBERNY5sODHtalKmiywJ4-a4vxGaxPi19YgVPjm4zKyzTQ_kop4u_RPCSLsHL5thU92D-Ps6jhGZprAlC09ih/w1200-h630-p-k-no-nu/10c1cecbc79520c04ba73bad2c747fe8b645e2e0_vicentflor-sa.jpg",
               "alt": "Vicent Flor"
-            }
+            },
+            "summary": "«Estamos ante una lectura imprescindible para cualquier valenciano que tenga una mínima inquietud por la realidad que le rodea. Y esta vez no hay excusas, porque el ensayo se lee con relativa facilidad, algo no siempre frecuente en obras de este tipo.»"
           },
           {
             "book": "Societat Anònima",
             "date": "07/2015",
-            "tag": "Afers (blog)",
+            "tag": "El Mundo",
             "title": "«¿El motor de España o el vagón final?», per Vicent Flor",
             "url": "https://editorialafers.blogspot.com/2015/07/el-motor-de-espana-o-el-vagon-final-per.html",
             "photo": {
               "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlBZ4VWGqekOLx5jdjTs6hJyBKOmG0Cj21lptcU5baAZ06V4yBXAKPcj8t5CdfD8VTPvWje4tTgEYLwLLepQOO-ODqNuboyWzC2L48neg1AQ2IGUSP8U667eCFSEL-_L4fD_djMW0BYy92/w1200-h630-p-k-no-nu/02-Flor.JPG",
               "alt": "Vicent Flor"
-            }
+            },
+            "summary": "«Si fuera verdad que somos el motor del estado, ¿por qué los valencianos disponemos de una renta per cápita inferior? ¿Y por qué los salarios medios son inferiores? ¿Y por qué el paro es más alto? ¿Y por qué hay más pobreza y exclusión social? Y eso que España no está para tirar cohetes. Hasta en la esperanza de vida estamos por debajo.»"
           },
           {
             "book": "Noves glòries a Espanya",
@@ -1530,9 +1534,10 @@
             "title": "«Com s'ha construït la nova identitat valenciana autonòmica», per Vicent Flor",
             "url": "https://editorialafers.blogspot.com/2014/04/com-sha-construit-la-nova-identitat.html",
             "photo": {
-              "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtVFOzIx8Q6AW-VEB4AL54aZywHdb7AYGJb-_IpIEqheUL0Y7HsDeXqHeh1rm5tsTU8ifthUtk6pOSKTp1pVD65v696n3eIrDVLanz9f_e1ytPbW8clTqaa4u3PUHAGLzjtFxlx6lz9A9d/w1200-h630-p-k-no-nu/02-Flor.JPG",
+              "src": "assets/img/en-parlen/sao-391.webp",
               "alt": "Vicent Flor"
-            }
+            },
+            "summary": "«El blaverisme ha esdevingut regionalisme rutinari, banal, no li cal estar permanentment explícit en el debat polític perquè sempre hi és. Ha esdevingut normal i s'activa quan interessa a grups determinats.»"
           },
           {
             "book": "Noves glòries a Espanya",
@@ -3254,6 +3259,18 @@
             "photo": {
               "src": "https://i.ytimg.com/vi/wzsZXqAVDCk/hqdefault.jpg",
               "alt": "Viatge a l'Extrema Dreta"
+            }
+          },
+          {
+            "book": "Societat Anònima",
+            "date": "29/07/2015",
+            "tag": "Levante-TV",
+            "title": "Entrevista a Vicent Flor a Levante TV («Societat anònima»)",
+            "url": "https://www.youtube.com/watch?v=BYKnT_aD9Ew",
+            "summary": "Xavi Blasco entrevista Vicent Flor amb motiu de l'edició del llibre *Societat anònima. Els valencians, els diners i la política*.",
+            "photo": {
+              "src": "assets/img/en-parlen/levante-tv-2015.webp",
+              "alt": "Vicent Flor a Levante TV"
             }
           },
           {
