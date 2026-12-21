@@ -2781,7 +2781,8 @@
             "photo": {
               "src": "https://www.eltemps.cat/imatges/og/27125.jpeg",
               "alt": "Vicent Flor"
-            }
+            },
+            "book": "Institució Alfons el Magnànim"
           },
           {
             "date": "15/11/2023",
@@ -2792,7 +2793,8 @@
             "photo": {
               "src": "assets/img/en-parlen/vilaweb-2023.webp",
               "alt": "Vicent Flor, entrevistat a VilaWeb"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           },
           {
             "date": "10/10/2023",
@@ -2802,7 +2804,8 @@
             "photo": {
               "src": "assets/img/en-parlen/vadellibres-2023.webp",
               "alt": "Vicent Flor"
-            }
+            },
+            "book": "Institució Alfons el Magnànim"
           },
           {
             "date": "22/09/2023",
@@ -2813,7 +2816,8 @@
             "photo": {
               "src": "assets/img/en-parlen/levante-2023.webp",
               "alt": "Vicent Flor"
-            }
+            },
+            "book": "Institució Alfons el Magnànim"
           },
           {
             "book": "Noves glòries a Espanya",
@@ -2836,7 +2840,8 @@
             "photo": {
               "src": "https://revistasao.cat/wp-content/uploads/2022/07/30-1024x683.jpg",
               "alt": "Vicent Flor, entrevistat a Saó"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           },
           {
             "book": "El carrer de baix",
@@ -2859,7 +2864,8 @@
             "photo": {
               "src": "assets/img/en-parlen/laveudelsllibres-entrevista-2021.webp",
               "alt": "Vicent Flor entre prestatgeries de llibres"
-            }
+            },
+            "book": "Institució Alfons el Magnànim"
           },
           {
             "date": "17/11/2020",
@@ -2870,7 +2876,8 @@
             "photo": {
               "src": "assets/img/vicent-flor-retrat.webp",
               "alt": "Vicent Flor"
-            }
+            },
+            "book": "Institució Alfons el Magnànim"
           },
           {
             "book": "Nosaltres som el València",
@@ -2917,7 +2924,8 @@
               "src": "assets/img/en-parlen/elpais-2019.webp",
               "alt": "Vicent Flor"
             },
-            "summary": "Entrevista de Maria Josep Serra. «Vicent Flor, al capdavant de l'Institut Alfons el Magnànim de València, creat el 1948, vol convertir l'organisme en un pol de reflexió al nivell de Madrid i Barcelona, on busca lligams.»"
+            "summary": "Entrevista de Maria Josep Serra. «Vicent Flor, al capdavant de l'Institut Alfons el Magnànim de València, creat el 1948, vol convertir l'organisme en un pol de reflexió al nivell de Madrid i Barcelona, on busca lligams.»",
+            "book": "Noves glòries a Espanya"
           },
           {
             "date": "01/2019",
@@ -2928,7 +2936,8 @@
             "photo": {
               "src": "assets/img/en-parlen/llegir-2019.webp",
               "alt": "Vicent Flor, entrevistat a Llegir en català"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           },
           {
             "date": "2018",
@@ -2939,7 +2948,8 @@
             "photo": {
               "src": "assets/img/en-parlen/caracters-83.webp?v=2",
               "alt": "Vicent Flor"
-            }
+            },
+            "book": "Institució Alfons el Magnànim"
           },
           {
             "date": "27/09/2016",
@@ -2950,7 +2960,8 @@
             "photo": {
               "src": "https://revistasao.cat/wp-content/uploads/2016/09/vicent-flor.jpg",
               "alt": "Vicent Flor, entrevistat a Saó"
-            }
+            },
+            "book": "Societat Anònima"
           },
           {
             "book": "Societat Anònima",
@@ -2985,7 +2996,8 @@
             "photo": {
               "src": "https://imatges.vilaweb.cat/nacional/wp-content/uploads/2015/10/Captura-de-pantalla-2015-10-07-a-les-5.40.33-PM.png",
               "alt": "Vicent Flor"
-            }
+            },
+            "book": "Societat Anònima"
           },
           {
             "date": "01/10/2015",
@@ -3008,7 +3020,8 @@
             "photo": {
               "src": "https://imatges.vilaweb.cat/antiga/wp-content/uploads/2022/11/884-26.jpg",
               "alt": "Vicent Flor"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           },
           {
             "book": "Noves glòries a Espanya",
@@ -3031,7 +3044,8 @@
             "photo": {
               "src": "assets/img/en-parlen/caracters-58.webp?v=2",
               "alt": "Vicent Flor"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           },
           {
             "date": "19/07/2011",
@@ -3042,8 +3056,18 @@
             "photo": {
               "src": "assets/img/en-parlen/sao-391.webp",
               "alt": "Vicent Flor"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           }
+        ],
+        "book_filter": [
+          "Terres bàrbares",
+          "Contra la llengua dels valencians",
+          "El carrer de baix",
+          "Noves glòries a Espanya",
+          "Nosaltres som el València",
+          "Societat anònima",
+          "Institució Alfons el Magnànim"
         ]
       },
       {
@@ -3094,7 +3118,8 @@
             "photo": {
               "src": "https://i.scdn.co/image/ab6765630000ba8a173e74cc5ab0ab3b70477565",
               "alt": "Coses Dites"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           },
           {
             "book": "El carrer de baix",
@@ -3109,7 +3134,7 @@
             }
           },
           {
-            "book": "El carrer de baix",
+            "book": "Institució Alfons el Magnànim",
             "date": "23/06/2022",
             "tag": "À Punt Ràdio",
             "title": "Pròxima parada: parlem de literatura amb Teresa Pasqual i Vicent Flor",
@@ -3153,7 +3178,8 @@
             "photo": {
               "src": "https://i.ytimg.com/vi/6LAbNxBTnjE/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
-            }
+            },
+            "book": "Institució Alfons el Magnànim"
           },
           {
             "date": "13/02/2019",
@@ -3164,7 +3190,8 @@
             "photo": {
               "src": "https://static.apuntmedia.es/clip/ab4c1f9c-e875-4cd8-b980-86daaf1aac12_facebook-aspect-ratio_default_0.jpg",
               "alt": "Plaerdemavida"
-            }
+            },
+            "book": "Institució Alfons el Magnànim"
           },
           {
             "date": "31/12/2015",
@@ -3175,8 +3202,18 @@
             "photo": {
               "src": "assets/img/en-parlen/cadenaser-2015.webp",
               "alt": "Vicent Flor a la Cadena SER"
-            }
+            },
+            "book": "Institució Alfons el Magnànim"
           }
+        ],
+        "book_filter": [
+          "Terres bàrbares",
+          "Contra la llengua dels valencians",
+          "El carrer de baix",
+          "Noves glòries a Espanya",
+          "Nosaltres som el València",
+          "Societat anònima",
+          "Institució Alfons el Magnànim"
         ]
       },
       {
@@ -3330,6 +3367,15 @@
               "alt": "Miniatura del vídeo"
             }
           }
+        ],
+        "book_filter": [
+          "Terres bàrbares",
+          "Contra la llengua dels valencians",
+          "El carrer de baix",
+          "Noves glòries a Espanya",
+          "Nosaltres som el València",
+          "Societat anònima",
+          "Institució Alfons el Magnànim"
         ]
       }
     ]

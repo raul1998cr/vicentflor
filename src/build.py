@@ -23,7 +23,7 @@ with open(os.path.join(SRC, "icons.json"), encoding="utf-8") as f:
 SITE = C["site"]
 BASE = "https://" + SITE["domain"]
 YEAR = datetime.date.today().year
-ASSET_VERSION = datetime.date.today().strftime("%Y%m%d")
+ASSET_VERSION = datetime.datetime.now().strftime("%Y%m%d%H%M")
 
 
 def e(s):
@@ -443,11 +443,11 @@ def book_attrs(a):
     return f' data-book="{e(fold(a["book"]))}" data-sort="{date_key(a.get("date"))}"'
 
 
-def book_filter(sec):
+def book_filter(sec, icon_name="feather"):
     chips = '<button type="button" class="book-chip is-active" data-book-filter="">Totes</button>' + "".join(
         f'<button type="button" class="book-chip" data-book-filter="{e(fold(t))}">{e(t)}</button>' for t in sec["book_filter"])
     return f'''<div class="flex flex-wrap items-end gap-x-6 gap-y-3 mb-8 border-b border-neutral-200 pb-4" data-reveal>
-    <div class="flex items-center gap-4">{icon("feather", 28, "text-orange-500")}
+    <div class="flex items-center gap-4">{icon(icon_name, 28, "text-orange-500")}
     <h2 class="text-3xl font-bold text-neutral-900 tracking-tight uppercase">{e(sec["title"])}</h2></div>
     <div class="book-chips" role="group" aria-label="Filtra per llibre">{chips}</div>
   </div>'''
@@ -659,9 +659,9 @@ def sectioned_page(key, path, icons, empty=None, footer_html=""):
             inner = f'<p class="text-neutral-600 text-lg bg-white rounded-xl border border-neutral-100 p-8 text-center" data-reveal>{e(empty or "")}</p>'
         secs.append(f'''
 <section id="{sec["id"]}" data-article-section>
-  {(book_filter(sec) if sec.get("book_filter") else section_title(sec, icons.get(sec["id"], "book-open"))) if len(P["sections"]) > 1 else ""}
+  {(book_filter(sec, "feather" if key == "en_parlen" else icons.get(sec["id"], "book-open")) if sec.get("book_filter") else section_title(sec, icons.get(sec["id"], "book-open"))) if len(P["sections"]) > 1 else ""}
   {note}
-  <div class="flex flex-col gap-6"{' data-book-list' if sec.get("book_filter") else ""}>{inner}
+  <div class="flex flex-col gap-6"{(' data-book-list data-empty="' + ("Encara no hi ha entrevistes d’aquest tema." if key == "entrevistes" else "Encara no hi ha ressenyes d’aquest llibre.") + '"') if sec.get("book_filter") else ""}>{inner}
   </div>
 </section>''')
     body = f'''<div class="min-h-screen bg-neutral-50 pt-32 pb-16">
