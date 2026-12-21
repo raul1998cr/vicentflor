@@ -1553,6 +1553,18 @@
           },
           {
             "book": "Noves glòries a Espanya",
+            "date": "19/05/2013",
+            "tag": "País Valencià Segle XXI",
+            "title": "«Cap a una segona batalla de València», per Pau Viciano",
+            "url": "https://editorialafers.blogspot.com/2013/05/cap-una-segona-batalla-de-valencia.html",
+            "summary": "«Des del primer dia que la dreta va ocupar el palau de la Generalitat, es va embarcar en una croada en «defensa de la identidad valenciana», que no es conformava d'haver imposat la simbologia regionalista a nivell institucional, sinó que pretenia eradicar qualsevol dissidència, per minoritària que fos, en la societat civil.»",
+            "photo": {
+              "src": "assets/img/en-parlen/viciano-2013.webp",
+              "alt": "Ressenya de Pau Viciano"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
             "date": "2012",
             "tag": "Catalan Review, núm. 26",
             "title": "«Noves glòries i anticatalanisme al País Valencià», per Henry Ettinghausen",
@@ -1589,6 +1601,18 @@
           },
           {
             "book": "Noves glòries a Espanya",
+            "date": "07/06/2012",
+            "tag": "Diari de Balears",
+            "title": "«Noves glòries a Espanya», per Gabriel Ensenyat",
+            "url": "https://editorialafers.blogspot.com/2012/06/noves-glories-espanya.html",
+            "summary": "«El blaverisme va néixer com una iniciativa dels representants directes del franquisme i de determinats sectors conservadors valencians. Els seus eixos foren —i són— l'anticatalanisme, l'autonomisme regional, el populisme i l'essencialisme.»",
+            "photo": {
+              "src": "assets/img/en-parlen/ensenyat.webp",
+              "alt": "Ressenya de Gabriel Ensenyat"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
             "date": "29/05/2012",
             "tag": "Ara",
             "title": "«Noves glòries a Espanya», per Àlex Vilanova",
@@ -1598,6 +1622,42 @@
               "alt": "Vicent Flor"
             },
             "summary": "«Un llibre que hauria de ser de lectura obligatòria per a tots aquells que estan interessats en la política valenciana i més encara si estan allunyats de la zona de màxima influència del blaverisme, València ciutat i els seus voltants.»"
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "31/03/2012",
+            "tag": "Xàtiva; punts de vista (bloc)",
+            "title": "«Noves glòries a Espanya», per Ximo Corts",
+            "url": "https://editorialafers.blogspot.com/2012/04/noves-glories-espanya.html",
+            "summary": "«El llibre resulta valuós per diversos motius: desfà visions simplistes o esbiaixades, sistematitza el fenomen blaver, posa a l'abast de les joves generacions els antecedents de la nostra història recent i fa reviure la memòria dels qui ja tenim certa edat.»",
+            "photo": {
+              "src": "assets/img/en-parlen/corts.webp",
+              "alt": "Ressenya de Ximo Corts"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "09/03/2012",
+            "tag": "El Triangle, núm. 1054",
+            "title": "«“Noves glòries a Espanya”, el retrat del blaverisme antimodern», per Ignasi Franch",
+            "url": "https://editorialafers.blogspot.com/2012/03/noves-glories-espanya-el-retrat-del.html",
+            "summary": "«El treball sembla cridat a ser un punt de pas ineludible per a futurs investigadors i per a qualsevol lector interessat en la matèria.»",
+            "photo": {
+              "src": "assets/img/en-parlen/franch.webp",
+              "alt": "Ressenya d'Ignasi Franch"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "2011",
+            "tag": "L'Espill, núm. 39",
+            "title": "«Una ideologia xenòfoba i antidemocràtica», per Pau Viciano",
+            "url": "https://roderic.uv.es/items/cfab0fb3-e5da-482b-95d2-0066538dc664",
+            "summary": "«Cal remarcar, entre els nombrosos encerts de l'obra de Flor, la caracterització del blaverisme com una forma de regionalisme espanyolista de resultats desastrosos per a la societat valenciana.»",
+            "photo": {
+              "src": "assets/img/en-parlen/viciano-espill.webp",
+              "alt": "Ressenya de Pau Viciano a L'Espill"
+            }
           }
         ],
         "book_filter": [
@@ -2313,6 +2373,18 @@
               "src": "assets/img/llibre-societat-anonima.webp",
               "alt": "Coberta de Societat Anònima",
               "fit": "contain"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "27/01/2012",
+            "tag": "Almussafes (la Ribera Baixa)",
+            "title": "Presentació de Noves glòries a Espanya a Almussafes",
+            "url": "https://www.elperiodic.com/almussafes/sociologo-valenciano-vicent-flor-presenta-almussafes-obra-noves-glories-espanya_156097",
+            "summary": "Amb el gestor cultural José María Bullón, l'alcalde Albert Girona i l'editor Vicent Olmos.",
+            "photo": {
+              "src": "assets/img/actes/almussafes-2012.webp",
+              "alt": "Presentació a Almussafes"
             }
           }
         ]
