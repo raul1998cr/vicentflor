@@ -3246,6 +3246,17 @@
             }
           },
           {
+            "date": "10/04/2019",
+            "tag": "La Comarca Científica",
+            "title": "Documental «Viatge a l'Extrema Dreta»",
+            "url": "https://www.youtube.com/watch?v=wzsZXqAVDCk",
+            "summary": "De la mà de Vicent Flor i uns altres científics socials ens preguntem quines són les fortaleses i febleses de l'extrema dreta valenciana, el recorregut històric del seu discurs, les causes del seu sorgiment i de l'auge actual i com i on està creixent a Internet.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/wzsZXqAVDCk/hqdefault.jpg",
+              "alt": "Viatge a l'Extrema Dreta"
+            }
+          },
+          {
             "date": "17/04/2012",
             "tag": "Benigànim Digital TV",
             "title": "Entrevista a Vicent Flor",
@@ -3265,17 +3276,6 @@
             "photo": {
               "src": "https://i.ytimg.com/vi/2x5INE6r8Os/hqdefault.jpg",
               "alt": "Miniatura del vídeo"
-            }
-          },
-          {
-            "date": "10/04/2019",
-            "tag": "La Comarca Científica",
-            "title": "Documental «Viatge a l'Extrema Dreta»",
-            "url": "https://www.youtube.com/watch?v=wzsZXqAVDCk",
-            "summary": "De la mà de Vicent Flor i uns altres científics socials ens preguntem quines són les fortaleses i febleses de l'extrema dreta valenciana, el recorregut històric del seu discurs, les causes del seu sorgiment i de l'auge actual i com i on està creixent a Internet.",
-            "photo": {
-              "src": "https://i.ytimg.com/vi/wzsZXqAVDCk/hqdefault.jpg",
-              "alt": "Viatge a l'Extrema Dreta"
             }
           }
         ]
