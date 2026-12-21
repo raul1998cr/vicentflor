@@ -1584,7 +1584,8 @@
             "photo": {
               "src": "assets/img/en-parlen/gerones-forma.webp",
               "alt": "Manifestació amb pancarta «València sí, català no»"
-            }
+            },
+            "summary": "«Vicent Flor ens llega una peça clau a l'hora d'avaluar amb coneixement de causa un temps i un país que ens interpel·len de ple.»"
           },
           {
             "book": "Noves glòries a Espanya",
@@ -2829,7 +2830,7 @@
               "src": "assets/img/en-parlen/vilaweb-2023.webp",
               "alt": "Vicent Flor, entrevistat a VilaWeb"
             },
-            "book": "Noves glòries a Espanya"
+            "book": "Institució Alfons el Magnànim"
           },
           {
             "date": "10/10/2023",
