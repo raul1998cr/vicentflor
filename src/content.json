@@ -2251,15 +2251,14 @@
           },
           {
             "book": "El carrer de baix",
-            "date": "06/2022",
+            "date": "03/06/2022",
             "tag": "Ondara (la Marina Alta)",
             "title": "Presentació de El carrer de baix a Ondara",
             "url": "https://laveu.ondara.org/2022/06/07/presentacio-del-llibre-el-carrer-de-baix-de-vicent-flor-premi-joanot-martorell-a-la-casa-de-cultura-dondara/",
             "summary": "Casa de Cultura d'Ondara.",
             "photo": {
-              "src": "assets/img/llibre-el-carrer-de-baix.webp",
-              "alt": "Coberta de El carrer de baix",
-              "fit": "contain"
+              "src": "assets/img/actes/ondara-2022.webp",
+              "alt": "Presentació d'El carrer de baix a la Casa de Cultura d'Ondara"
             }
           }
         ]
@@ -2653,7 +2652,7 @@
   },
   "entrevistes": {
     "title": "Entrevistes",
-    "intro": "Entrevistes a Vicent Flor en premsa, ràdio, pòdcasts i televisió",
+    "intro": "Entrevistes a Vicent Flor en premsa, ràdio, pòdcasts, televisió i vídeos",
     "sections": [
       {
         "id": "premsa",
@@ -2788,6 +2787,17 @@
             }
           },
           {
+            "date": "22/09/2023",
+            "tag": "Levante-EMV",
+            "title": "Vicent Flor: «El Magnànim s'ha convertit en còmplice del sector»",
+            "url": "https://www.levante-emv.com/cultura/panorama/2023/09/22/magnanim-s-convertit-complice-sector-92378075.html",
+            "summary": "El director Vicent Flor, arran del Premi a la Trajectòria Editorial dins dels Premis Plaça del Llibre 2023, reflexiona al voltant de l'actual línia editorial del Magnànim i altres aspectes que han fet de l'entitat un referent al sector de l'edició valenciana.",
+            "photo": {
+              "src": "assets/img/en-parlen/levante-2023.webp",
+              "alt": "Vicent Flor"
+            }
+          },
+          {
             "book": "Noves glòries a Espanya",
             "date": "04/12/2022",
             "tag": "VilaWeb",
@@ -2870,6 +2880,17 @@
             }
           },
           {
+            "date": "09/01/2019",
+            "tag": "El País",
+            "title": "Vicent Flor: «Barcelona mira molt poc a València»",
+            "url": "https://elpais.com/cat/2019/01/09/actualidad/1547068493_034904.html",
+            "photo": {
+              "src": "assets/img/en-parlen/elpais-2019.webp",
+              "alt": "Vicent Flor"
+            },
+            "summary": "Entrevista de Maria Josep Serra. «Vicent Flor, al capdavant de l'Institut Alfons el Magnànim de València, creat el 1948, vol convertir l'organisme en un pol de reflexió al nivell de Madrid i Barcelona, on busca lligams.»"
+          },
+          {
             "date": "01/2019",
             "tag": "Llegir en català",
             "title": "Vicent Flor: «Davant la minorització de la nostra llengua, València i Barcelona s'han de mirar més»",
@@ -2879,17 +2900,6 @@
               "src": "assets/img/en-parlen/llegir-2019.webp",
               "alt": "Vicent Flor, entrevistat a Llegir en català"
             }
-          },
-          {
-            "date": "09/01/2019",
-            "tag": "El País",
-            "title": "Vicent Flor: «Barcelona mira molt poc a València»",
-            "url": "https://elpais.com/cat/2019/01/09/actualidad/1547068493_034904.html",
-            "photo": {
-              "src": "assets/img/vicent-flor-retrat.webp",
-              "alt": "Vicent Flor"
-            },
-            "summary": "Entrevista de Maria Josep Serra. «Vicent Flor, al capdavant de l'Institut Alfons el Magnànim de València, creat el 1948, vol convertir l'organisme en un pol de reflexió al nivell de Madrid i Barcelona, on busca lligams.»"
           },
           {
             "date": "2018",
@@ -2972,17 +2982,6 @@
             }
           },
           {
-            "date": "2012",
-            "tag": "Caràcters",
-            "title": "Vicent Flor: «El blaverisme ha estat un dels factors clau que han donat la majoria social al PP»",
-            "url": "https://roderic.uv.es/server/api/core/bitstreams/6f3436ef-4baf-45b8-9f47-012cd56c1437/content",
-            "summary": "Entrevista d'Antoni Rubio a la revista Caràcters (núm. 58).",
-            "photo": {
-              "src": "assets/img/en-parlen/caracters-58.webp?v=2",
-              "alt": "Vicent Flor"
-            }
-          },
-          {
             "book": "Noves glòries a Espanya",
             "date": "11/04/2012",
             "tag": "FullQuatre",
@@ -2993,6 +2992,17 @@
               "alt": "Vicent Flor"
             },
             "summary": "Entrevista de Carles Fenollosa per al desaparegut FullQuatre."
+          },
+          {
+            "date": "2012",
+            "tag": "Caràcters",
+            "title": "Vicent Flor: «El blaverisme ha estat un dels factors clau que han donat la majoria social al PP»",
+            "url": "https://roderic.uv.es/server/api/core/bitstreams/6f3436ef-4baf-45b8-9f47-012cd56c1437/content",
+            "summary": "Entrevista d'Antoni Rubio a la revista Caràcters (núm. 58).",
+            "photo": {
+              "src": "assets/img/en-parlen/caracters-58.webp?v=2",
+              "alt": "Vicent Flor"
+            }
           }
         ]
       },
@@ -3083,17 +3093,6 @@
             }
           },
           {
-            "date": "2020",
-            "tag": "Cròniques de l'Aïllament",
-            "title": "Vicent Flor a l'aïllament",
-            "url": "https://www.youtube.com/watch?v=6LAbNxBTnjE",
-            "summary": "El llavors director de la Institució Alfons el Magnànim conta les noves rutines de la quarantena i com continua la feina des del teletreball.",
-            "photo": {
-              "src": "https://i.ytimg.com/vi/6LAbNxBTnjE/hqdefault.jpg",
-              "alt": "Miniatura del vídeo"
-            }
-          },
-          {
             "book": "Nosaltres som el València",
             "date": "23/09/2020",
             "tag": "À Punt Ràdio",
@@ -3106,6 +3105,17 @@
             }
           },
           {
+            "date": "2020",
+            "tag": "Cròniques de l'Aïllament",
+            "title": "Vicent Flor a l'aïllament",
+            "url": "https://www.youtube.com/watch?v=6LAbNxBTnjE",
+            "summary": "El llavors director de la Institució Alfons el Magnànim conta les noves rutines de la quarantena i com continua la feina des del teletreball.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/6LAbNxBTnjE/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
             "date": "13/02/2019",
             "tag": "À Punt Ràdio",
             "title": "Plaerdemavida: segona edició de #PlaerDePoesia",
@@ -3114,6 +3124,17 @@
             "photo": {
               "src": "https://static.apuntmedia.es/clip/ab4c1f9c-e875-4cd8-b980-86daaf1aac12_facebook-aspect-ratio_default_0.jpg",
               "alt": "Plaerdemavida"
+            }
+          },
+          {
+            "date": "31/12/2015",
+            "tag": "Cadena SER",
+            "title": "Entrevista a Vicent Flor a Radio Valencia (Cadena SER)",
+            "url": "https://cadenaser.com/emisora/2015/12/31/radio_valencia/1451553851_506757.html",
+            "summary": "Arturo Blay entrevista Vicent Flor sobre els nous reptes de la Institució Alfons el Magnànim.",
+            "photo": {
+              "src": "assets/img/en-parlen/cadenaser-2015.webp",
+              "alt": "Vicent Flor a la Cadena SER"
             }
           }
         ]
@@ -3247,11 +3268,11 @@
             }
           },
           {
-            "date": "",
+            "date": "10/04/2019",
             "tag": "La Comarca Científica",
             "title": "Documental «Viatge a l'Extrema Dreta»",
             "url": "https://www.youtube.com/watch?v=wzsZXqAVDCk",
-            "summary": "Documental de La Comarca Científica amb la participació de Vicent Flor.",
+            "summary": "De la mà de Vicent Flor i uns altres científics socials ens preguntem quines són les fortaleses i febleses de l'extrema dreta valenciana, el recorregut històric del seu discurs, les causes del seu sorgiment i de l'auge actual i com i on està creixent a Internet.",
             "photo": {
               "src": "https://i.ytimg.com/vi/wzsZXqAVDCk/hqdefault.jpg",
               "alt": "Viatge a l'Extrema Dreta"
