@@ -2265,6 +2265,19 @@
               "src": "assets/img/actes/ondara-2022.webp",
               "alt": "Presentació d'El carrer de baix a la Casa de Cultura d'Ondara"
             }
+          },
+          {
+            "book": "Societat Anònima",
+            "date": "05/11/2015",
+            "tag": "Sagunt (el Camp de Morvedre)",
+            "title": "Presentació de Societat Anònima a Sagunt",
+            "url": "https://aytosagunto.es/va/actualitat/vicent-flor-presentara-el-seu-llibre-societat-anonima-els-valencians-els-diners-i-la-politica-hui-dijous-en-la-biblioteca-cronista-chabret/",
+            "summary": "Biblioteca Cronista Chabret.",
+            "photo": {
+              "src": "assets/img/llibre-societat-anonima.webp",
+              "alt": "Coberta de Societat Anònima",
+              "fit": "contain"
+            }
           }
         ]
       },
@@ -2849,6 +2862,17 @@
             }
           },
           {
+            "date": "17/11/2020",
+            "tag": "Verlanga",
+            "title": "Somos lo que leemos: Vicent Flor",
+            "url": "https://verlanga.com/libros/somos-lo-que-leemos-vicent-flor/",
+            "summary": "Entrevista de Rafa Rodríguez Gimeno.",
+            "photo": {
+              "src": "assets/img/vicent-flor-retrat.webp",
+              "alt": "Vicent Flor"
+            }
+          },
+          {
             "book": "Nosaltres som el València",
             "date": "08/10/2020",
             "tag": "El Periòdic",
@@ -3006,6 +3030,17 @@
             "summary": "Entrevista d'Antoni Rubio a la revista Caràcters (núm. 58).",
             "photo": {
               "src": "assets/img/en-parlen/caracters-58.webp?v=2",
+              "alt": "Vicent Flor"
+            }
+          },
+          {
+            "date": "19/07/2011",
+            "tag": "Elsingulardigital.cat",
+            "title": "Vicent Flor: «La desatenció recíproca entre Catalunya i el País Valencià ha fet que Madrid guanyi la partida»",
+            "url": "https://editorialafers.blogspot.com/2011/07/entrevista-vicent-flor-socioleg-i.html",
+            "summary": "Entrevista d'Helena Sabaté.",
+            "photo": {
+              "src": "assets/img/en-parlen/sao-391.webp",
               "alt": "Vicent Flor"
             }
           }
