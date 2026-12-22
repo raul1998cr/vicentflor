@@ -2120,7 +2120,7 @@
             "date": "07/05/2026",
             "tag": "Alcoi (l'Alcoià)",
             "title": "Presentació de Contra la llengua dels valencians a Alcoi",
-            "url": "",
+            "url": "https://www.aramultimedia.com/ca/vicent-flor-presenta-a-alcoi-el-seu-llibre-contra-la-llengua-dels-valencians-una-batalla-per-la-cultura",
             "summary": "Centre Ovidi Montllor. Amb ACPV Alcoià-Comtat, Ricard Chulià i Elionor Ortolà.",
             "photo": {
               "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
@@ -2954,6 +2954,18 @@
             "book": "Institució Alfons el Magnànim"
           },
           {
+            "book": "Institució Alfons el Magnànim",
+            "date": "27/12/2023",
+            "tag": "Aquí Medios de Comunicación",
+            "title": "Vicent Flor: «Nuestro mejor homenaje es seguir publicando libros»",
+            "url": "https://aquimediosdecomunicacion.com/2023/12/27/nuestro-mejor-homenaje-es-seguir-publicando-libros",
+            "summary": "Entrevista de Fernando Torrecilla. Ocupa el cargo de director de Alfons el Magnànim, editorial que acaba de celebrar su 75 aniversario.",
+            "photo": {
+              "src": "assets/img/vicent-flor-retrat.webp",
+              "alt": "Vicent Flor"
+            }
+          },
+          {
             "date": "15/11/2023",
             "tag": "VilaWeb",
             "title": "Vicent Flor: «Extracció colonial de rendes, això passa al País Valencià»",
@@ -3215,6 +3227,19 @@
               "alt": "Vicent Flor"
             },
             "book": "Noves glòries a Espanya"
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "09/11/2011",
+            "tag": "Rebelión",
+            "title": "Vicent Flor: «El anticatalanismo es un discurso populista y reaccionario»",
+            "url": "https://rebelion.org/?p=531276",
+            "summary": "Entrevista d'Enric Llopis.",
+            "photo": {
+              "src": "assets/img/llibre-noves-glories-a-espanya.webp",
+              "alt": "Coberta de Noves glòries a Espanya",
+              "fit": "contain"
+            }
           },
           {
             "book": "Noves glòries a Espanya",
