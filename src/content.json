@@ -2959,9 +2959,9 @@
             "tag": "Aquí Medios de Comunicación",
             "title": "Vicent Flor: «Nuestro mejor homenaje es seguir publicando libros»",
             "url": "https://aquimediosdecomunicacion.com/2023/12/27/nuestro-mejor-homenaje-es-seguir-publicando-libros",
-            "summary": "Entrevista de Fernando Torrecilla. Ocupa el cargo de director de Alfons el Magnànim, editorial que acaba de celebrar su 75 aniversario.",
+            "summary": "Entrevista de Fernando Torrecilla con motivo del 75 aniversario de la Institució Alfons el Magnànim.",
             "photo": {
-              "src": "assets/img/vicent-flor-retrat.webp",
+              "src": "assets/img/en-parlen/aquimedios-2023.webp",
               "alt": "Vicent Flor"
             }
           },
@@ -3236,9 +3236,8 @@
             "url": "https://rebelion.org/?p=531276",
             "summary": "Entrevista d'Enric Llopis.",
             "photo": {
-              "src": "assets/img/llibre-noves-glories-a-espanya.webp",
-              "alt": "Coberta de Noves glòries a Espanya",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/rebelion-2011.webp",
+              "alt": "Vicent Flor amb Noves glòries a Espanya"
             }
           },
           {
