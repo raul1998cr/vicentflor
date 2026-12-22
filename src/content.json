@@ -1455,6 +1455,30 @@
             "summary": "«La desafección es bidireccional. Desde Madrid se consideró una “horterada” jugar con la equipación de la senyera en el Santiago Bernabeu en 1977.»"
           },
           {
+            "book": "Societat Anònima",
+            "date": "07/12/2016",
+            "tag": "Directa",
+            "title": "«País Valencià: un diagnòstic», per Andreu Navarra",
+            "url": "https://editorialafers.blogspot.com/2016/02/pais-valencia-un-diagnostic-per-andreu.html",
+            "summary": "«El llibre *Societat Anònima. Els valencians, els diners i la política*, de Vicent Flor, analitza i critica la realitat valenciana en un bon exemple de la tasca que ha de complir l'intel·lectual.»",
+            "photo": {
+              "src": "assets/img/en-parlen/navarra-directa.webp",
+              "alt": "Andreu Navarra"
+            }
+          },
+          {
+            "book": "Societat Anònima",
+            "date": "07/12/2016",
+            "tag": "El País",
+            "title": "«Solidaritat central», per Enric Sòria",
+            "url": "https://editorialafers.blogspot.com/2016/12/solidaritat-central-per-enric-soria.html",
+            "summary": "«El del País Valencià és un cas singular d'una comunitat pobra i estancada que, en compte de rebre ajuda, ha de finançar solidàriament comunitats que són més riques que ella.»",
+            "photo": {
+              "src": "assets/img/en-parlen/soria-elpais.webp",
+              "alt": "Enric Sòria"
+            }
+          },
+          {
             "book": "Societat anònima",
             "date": "03/2016",
             "tag": "Saó, núm. 413",
@@ -1478,6 +1502,18 @@
               "fit": "contain"
             },
             "summary": "«*Societat Anònima* destaca per estar farcit de dades, xifres i referències a treballs precedents. L’autor mostra i demostra el seu coneixement especialitzat sobre l’estructura social valenciana.»"
+          },
+          {
+            "book": "Societat Anònima",
+            "date": "2015",
+            "tag": "Lletres Valencianes, núm. 42",
+            "title": "«La veu anònima», per Víctor Martínez Sánchez",
+            "url": "https://editorialafers.blogspot.com/2015/12/la-veu-anonima-per-victor-martinez.html",
+            "summary": "«És una lectura no només recomanable, sinó necessària. Els valencians anem escassos de treballs com el de Vicent Flor, i mentre no hi haja ningú que faça ressonar eixa veu, ací estarem, condemnats a la subalternitat, com una societat anònima.»",
+            "photo": {
+              "src": "assets/img/en-parlen/martinez-lletres.webp",
+              "alt": "Societat Anònima"
+            }
           },
           {
             "book": "Societat Anònima",
@@ -1669,6 +1705,18 @@
             "photo": {
               "src": "assets/img/en-parlen/viciano-espill.webp",
               "alt": "Ressenya de Pau Viciano a L'Espill"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "08/05/2011",
+            "tag": "Levante-EMV",
+            "title": "«El poder invisible del blaverismo», per Paco Cerdà",
+            "url": "https://www.levante-emv.com/comunitat-valenciana/2011/05/08/invisible-blaverismo-13064007.html",
+            "summary": "Flor: «El blaverismo ha sido el instrumento más eficaz del nacionalismo español en tierras valencianas».",
+            "photo": {
+              "src": "assets/img/en-parlen/cerda-2011.webp",
+              "alt": "Vicent Flor amb Noves glòries a Espanya"
             }
           }
         ],
@@ -2337,7 +2385,8 @@
             "photo": {
               "src": "assets/img/actes/valencia-2025.webp",
               "alt": "Cartell de la presentació de Contra la llengua dels valencians a la Llibreria Fan Set",
-              "fit": "contain"
+              "fit": "contain",
+              "size": "large"
             }
           },
           {
@@ -3177,6 +3226,18 @@
             "photo": {
               "src": "assets/img/en-parlen/eltemps-2011.webp",
               "alt": "Vicent Flor"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "09/10/2011",
+            "tag": "valencianisme.com",
+            "title": "Vicent Flor: «És trist però la violència blavera i espanyolista és eficaç. I ho és, sobretot, perquè no hi ha hagut cap consens social i polític per deslegitimar-la»",
+            "url": "https://editorialafers.blogspot.com/2011/10/entrevista-vicent-flor-i-moreno.html",
+            "summary": "Flor és sociòleg, professor universitari i recentment ha escrit el llibre *Noves glòries a Espanya. Anticatalanisme i identitat valenciana* (Editorial Afers), un treball que representa la primera aproximació al blaverisme des del camp de la sociologia. Un treball realitzat amb rigor científic i sense apriorismes, per tal d'aportar una anàlisi acurada del moviment populista.",
+            "photo": {
+              "src": "assets/img/en-parlen/valencianisme-2011.webp",
+              "alt": "Vicent Flor amb Noves glòries a Espanya"
             }
           },
           {

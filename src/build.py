@@ -481,7 +481,7 @@ def entry_card(a, topics=None):
     photo = ""
     if a.get("photo"):
         ph = a["photo"]
-        fit = " is-contain" if ph.get("fit") == "contain" else ""
+        fit = (" is-contain" if ph.get("fit") == "contain" else "") + (" is-large" if ph.get("size") == "large" else "")
         src_url = ph["src"] if ph["src"].startswith("http") else "/" + ph["src"]
         link = ext(a["url"]) if a.get("url") else f'href="{e(src_url)}"'
         photo = (f'\n  <a {link} class="entry-photo{fit}" tabindex="-1" aria-hidden="true">'
