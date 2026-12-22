@@ -1631,7 +1631,7 @@
             "url": "https://editorialafers.blogspot.com/2012/04/noves-glories-espanya.html",
             "summary": "«El llibre resulta valuós per diversos motius: desfà visions simplistes o esbiaixades, sistematitza el fenomen blaver, posa a l'abast de les joves generacions els antecedents de la nostra història recent i fa reviure la memòria dels qui ja tenim certa edat.»",
             "photo": {
-              "src": "assets/img/en-parlen/corts.webp",
+              "src": "assets/img/en-parlen/franch.webp",
               "alt": "Ressenya de Ximo Corts"
             }
           },
@@ -1643,8 +1643,20 @@
             "url": "https://editorialafers.blogspot.com/2012/03/noves-glories-espanya-el-retrat-del.html",
             "summary": "«El treball sembla cridat a ser un punt de pas ineludible per a futurs investigadors i per a qualsevol lector interessat en la matèria.»",
             "photo": {
-              "src": "assets/img/en-parlen/franch.webp",
+              "src": "assets/img/en-parlen/corts.webp",
               "alt": "Ressenya d'Ignasi Franch"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "11/01/2012",
+            "tag": "Levante-EMV",
+            "title": "«Extremismos consentidos», per Anna I. López",
+            "url": "https://editorialafers.blogspot.com/2012/01/extremismos-consentidos.html",
+            "summary": "«Este extremismo político junto con la intolerancia social y el racismo cultural están creciendo a pasos agigantados en todos los países de la Unión Europea.»",
+            "photo": {
+              "src": "assets/img/en-parlen/lopez-levante-2012.webp",
+              "alt": "Ressenya d'Anna I. López a Levante-EMV"
             }
           },
           {
@@ -3154,6 +3166,18 @@
               "alt": "Vicent Flor"
             },
             "book": "Noves glòries a Espanya"
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "11/10/2011",
+            "tag": "El Temps",
+            "title": "Vicent Flor: «Rere el blaverisme no hi ha un valencianisme sincer»",
+            "url": "https://www.eltemps.cat/documents/el-temps_2011_10_1426_0035_0037.pdf",
+            "summary": "Entrevista de Víctor Maceda. Vicent Flor, doctor en sociologia, ha publicat a l'editorial Afers *Noves glòries a Espanya. Anticatalanisme i identitat valenciana*, un assaig que repassa l'evolució del blaverisme al País Valencià. En saluda la decadència, però avisa que «si el valencianisme assoleix noves cotes de poder, creixerà l'anticatalanisme».",
+            "photo": {
+              "src": "assets/img/en-parlen/eltemps-2011.webp",
+              "alt": "Vicent Flor"
+            }
           },
           {
             "date": "19/07/2011",
