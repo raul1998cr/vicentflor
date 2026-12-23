@@ -242,6 +242,10 @@ def enrich(sections):
             if need_series:
                 low = page.lower()
                 found = [k for k in by_series if k in low]
+                if len(found) != 1 and "colpcultural" in by_series:
+                    # Sense marca a la pàgina: les de cultura van a #colpcultural.
+                    found = ["colpcultural" if re.search(r"/cultura/|eldiario-de-la-cultura", it["url"]) else "capaltard"]
+                    found = [f for f in found if f in by_series]
                 if len(found) == 1:
                     it["series"] = found[0]
                     dest = by_series[found[0]]
@@ -272,6 +276,8 @@ def main():
         data = json.load(f)
     sections = data["articles"]["sections"]
     known = {}
+    for u in data["articles"].get("exclude", []):  # articles que Vicent ha demanat llevar
+        known[norm(u)] = {"url": u}
     for sec in sections:
         for it in sec["items"]:
             known[norm(it["url"])] = it

@@ -571,18 +571,18 @@ def articles_page():
         tops = topics_for(it)
         tags = "".join(f'<span class="feat-topic">#{e(labels[t])}</span>' for t in tops[:2])
         feats.append(f"""
-<a {ext(it["url"])} class="feat-card outlet-{sec["id"]}" data-reveal>
-  <div class="feat-head">
+<div class="feat-card outlet-{sec["id"]}" data-reveal>
+  <a href="/articles/?mitja={sec["id"]}#tots" class="feat-head" title="Tots els articles de {e(sec.get("note") or sec["title"])}">
     <span class="feat-outlet">{e(sec.get("note") or sec["title"])}</span>
     <span class="feat-kind">{e(sec["title"])}</span>
-  </div>
-  <div class="feat-body">
-    <time class="feat-date">{e(nice_date(it["date"]))}</time>
+  </a>
+  <a {ext(it["url"])} class="feat-body">
+    <span class="feat-date"><span class="feat-last">Darrer article</span> · <time>{e(nice_date(it["date"]))}</time></span>
     <h3 class="feat-title">{e(it["title"])}</h3>
     <p class="feat-summary">{e(it["summary"])}</p>
-    <div class="feat-foot"><div class="feat-topics">{tags}</div><span class="feat-read">Llegir {icon("arrow-right", 18)}</span></div>
-  </div>
-</a>""")
+    <div class="feat-foot"><div class="feat-topics">{tags}</div></div>
+  </a>
+</div>""")
 
     # 2) Llista completa, agrupada per anys
     outlet_chips = '<button type="button" class="filter-chip is-active" data-outlet="">Tots els mitjans</button>' + "".join(
@@ -684,27 +684,32 @@ def research():
     P = C["investigacio"]
     items = []
     for p in P["items"]:
+        ph = p.get("photo")
+        if ph:
+            pic = f'<img src="/{e(ph)}" alt="" loading="lazy" decoding="async">'
+            pcls = "r-photo"
+        else:
+            pic = f'<span class="r-ph-type">{e(p["type"])}</span><span class="r-ph-year">{e(p["year"])}</span>'
+            pcls = f"r-photo r-ph r-ph-{p['color']}"
+        extra = f'<p class="r-editors">{e(p["editors"])}</p>' if p.get("editors") else ""
         items.append(f'''
-<div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group" data-reveal>
-  <div class="p-6 md:p-8">
-    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
-      <div class="flex-grow">
-        <div class="flex flex-wrap items-center gap-3 mb-3">
-          <span class="px-3 py-1 rounded-full text-sm font-medium bg-{p["color"]}-100 text-{p["color"]}-700">{e(p["type"])}</span>
-          <div class="flex items-center text-neutral-500 text-sm">{icon("calendar", 16, "mr-1")}{e(p["year"])}</div>
-        </div>
-        <h2 class="text-xl font-bold text-neutral-900 mb-2 group-hover:text-amber-700 transition-colors">{e(p["title"])}</h2>
-        <div class="flex items-center text-sm text-neutral-500">{icon("file-text", 16, "mr-2")}<span class="italic">{e(p["venue"])}</span></div>
-      </div>
-      <a {ext(p["url"])} class="inline-flex items-center px-6 py-3 bg-amber-700 hover:bg-amber-800 text-white font-medium rounded-lg transition-all duration-300 transform hover:scale-105 shadow-md hover:shadow-lg whitespace-nowrap">Vore més {icon("external-link", 18, "ml-2")}</a>
+<article class="r-card" data-reveal>
+  <a {ext(p["url"])} class="{pcls}" tabindex="-1" aria-hidden="true">{pic}</a>
+  <div class="r-body">
+    <div class="flex flex-wrap items-center gap-3 mb-3">
+      <span class="px-3 py-1 rounded-full text-sm font-medium bg-{p["color"]}-100 text-{p["color"]}-700">{e(p["type"])}</span>
+      <div class="flex items-center text-neutral-500 text-sm">{icon("calendar", 16, "mr-1")}{e(p["year"])}</div>
     </div>
+    <h2 class="r-title"><a {ext(p["url"])}>{e(p["title"])}</a></h2>
+    <div class="flex items-start text-sm text-neutral-500">{icon("file-text", 16, "mr-2 mt-0.5 shrink-0")}<span class="italic">{e(p["venue"])}</span></div>
+    {extra}
   </div>
-</div>''')
+</article>''')
     dn = P["dialnet"]
     body = f'''<div class="min-h-screen bg-neutral-50 pt-32 pb-16">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     {page_header(P["title"], P["intro"], mb="mb-12")}
-    <div class="space-y-6">{"".join(items)}
+    <div class="r-grid">{"".join(items)}
     </div>
     <p class="text-center text-lg text-neutral-600 mt-12">Llista completa de publicacions: <a {ext(dn["url"])} class="font-medium text-orange-600 hover:text-orange-500 underline underline-offset-4">{e(dn["text"])}</a></p>
     {connect_block()}

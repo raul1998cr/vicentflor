@@ -613,13 +613,6 @@
             "title": "L'extrema dreta: una anomalia del sistema democràtic?",
             "url": "https://www.diarilaveu.cat/opinio/lextrema-dreta-una-anomalia-del-sistema-democratic-580110/",
             "summary": "Article que analitza les causes de l'ascens de l'extrema dreta a Europa. L'autor debat si és una anomalia o una conseqüència del sistema."
-          },
-          {
-            "date": "19/03/2025",
-            "tag": "Diari La Veu",
-            "title": "Ninyoles, sociòleg del valencià i del país",
-            "url": "https://www.diarilaveu.cat/opinio/ninyoles-socioleg-del-valencia-i-del-pais-578998/",
-            "summary": "Homenatge al sociòleg Rafael Ninyoles i al seu paper en l'estudi de la llengua i la societat valenciana. L'autor destaca la seua influència intel·lectual."
           }
         ]
       },
@@ -636,7 +629,8 @@
             "title": "Alacant i València, d’esquena",
             "url": "https://www.eldiario.es/comunitat-valenciana/opinion/alacant-i-valencia-d-esquena_129_13713550.html",
             "summary": "A banda de la història comuna, entre les províncies d’Alacant i València s’agreugen diferències de renda, demogràfiques, sociolingüístiques i electorals que ajuden a entendre la distància actual",
-            "photo": "https://static.eldiario.es/clip/248b465e-cc2b-4d2e-a583-dc40abbc618e_facebook-aspect-ratio-1200-675_default_0.jpg"
+            "photo": "https://static.eldiario.es/clip/248b465e-cc2b-4d2e-a583-dc40abbc618e_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "capaltard"
           },
           {
             "date": "14/11/2026",
@@ -644,7 +638,8 @@
             "title": "La incertesa d’unes eleccions que la dreta ja veia guanyades",
             "url": "https://www.eldiario.es/comunitat-valenciana/politica/incertesa-d-unes-eleccions-dreta-ja-veia-guanyades_129_13662944.html",
             "summary": "La mobilització dels qui temen un govern de Feijóo i Abascal serà fonamental el 29N. Segons el CIS, PP i Vox no assoliran majoria absoluta al Congrés i el País Valencià iniciarà un canvi de cicle amb una victòria de l’esquerra",
-            "photo": "https://static.eldiario.es/clip/8cbf8c6e-c648-4aa8-be23-5e83ff643c77_facebook-aspect-ratio-1200-675_default_0_x1035y218.jpg"
+            "photo": "https://static.eldiario.es/clip/8cbf8c6e-c648-4aa8-be23-5e83ff643c77_facebook-aspect-ratio-1200-675_default_0_x1035y218.jpg",
+            "series": "capaltard"
           },
           {
             "date": "07/11/2026",
@@ -652,7 +647,8 @@
             "title": "L’erosió de la justícia i de l’estat del benestar",
             "url": "https://www.eldiario.es/comunitat-valenciana/opinion/l-erosio-justicia-i-l-estat-benestar_129_13644019.html",
             "summary": "Set de cada deu persones opinen que no s’apliquen les lleis per igual a tothom i només un de cada deu que l’accés a un habitatge digne està garantit. A més, la majoria creu que la societat, en conjunt, no es beneficia dels impostos",
-            "photo": "https://static.eldiario.es/clip/f05efc7d-42b5-406b-bbde-bd9a17bd963b_facebook-aspect-ratio-1200-675_default_0_x1025y437.jpg"
+            "photo": "https://static.eldiario.es/clip/f05efc7d-42b5-406b-bbde-bd9a17bd963b_facebook-aspect-ratio-1200-675_default_0_x1025y437.jpg",
+            "series": "capaltard"
           },
           {
             "date": "08/10/2026",
@@ -660,7 +656,8 @@
             "title": "Madrid guanya. Nosaltres, els valencians, perdem",
             "url": "https://www.eldiario.es/comunitat-valenciana/opinion/madrid-guanya-nosaltres-els-valencians-perdem_129_13568450.html",
             "summary": "La gran concentració d’inversió pública al centre polític, la desatenció a l’eix mediterrani i el model productiu, massa centrat en la construcció i el turisme, expliquen l’empobriment valencià",
-            "photo": "https://static.eldiario.es/clip/75576f81-00a2-4b4b-befd-faed6eef6557_facebook-aspect-ratio-1200-675_default_0_x1121y616.jpg"
+            "photo": "https://static.eldiario.es/clip/75576f81-00a2-4b4b-befd-faed6eef6557_facebook-aspect-ratio-1200-675_default_0_x1121y616.jpg",
+            "series": "capaltard"
           },
           {
             "date": "06/10/2026",
@@ -668,31 +665,8 @@
             "title": "Joves sense emancipació… ni insatisfacció",
             "url": "https://www.eldiario.es/comunitat-valenciana/opinion/joves-sense-emancipacio-insatisfaccio_129_13567070.html",
             "summary": "Segons el baròmetre municipal de València, quasi nou de cada deu joves afirmen estar satisfets o molt satisfets malgrat que només una tercera part viu exclusivament dels seus recursos econòmics",
-            "photo": "https://static.eldiario.es/clip/e9b508ef-df0f-40fb-b1b2-91b331276d3d_facebook-aspect-ratio-1200-675_default_0_x818y444.jpg"
-          },
-          {
-            "date": "03/10/2026",
-            "tag": "elDiario.es",
-            "title": "La cultura i les garrofes",
-            "url": "https://www.eldiario.es/comunitat-valenciana/opinion/cultura-i-les-garrofes_129_13556879.html",
-            "summary": "Quasi 100.000 valencians treballen en la cultura, un sector en què el salari mitjà és de 27.559 € i el 68,3% de les empreses no tenen cap assalariat",
-            "photo": "https://static.eldiario.es/clip/4e12fcd4-f2f2-4af5-a7d2-a15ccea4fcbd_facebook-aspect-ratio-1200-675_default_0_x504y804.jpg"
-          },
-          {
-            "date": "01/09/2026",
-            "tag": "elDiario.es",
-            "title": "La fallida política cultural del PP i Vox",
-            "url": "https://www.eldiario.es/comunitat-valenciana/val/fallida-politica-cultural-pp-i-vox_1_13479938.html",
-            "summary": "Darrere de la propaganda buida de la ‘cultura blanca’, s’hi ha amagat incompetència, sectarisme i deixadesa",
-            "photo": "https://static.eldiario.es/clip/5f9bf896-c15b-4290-9fdf-130de23c2581_facebook-aspect-ratio-1200-675_default_0_x984y294.jpg"
-          },
-          {
-            "date": "07/08/2026",
-            "tag": "elDiario.es",
-            "title": "L’escriptor que s’enamorà de la Vall",
-            "url": "https://www.eldiario.es/comunitat-valenciana/opinion/l-escriptor-s-enamora-vall_129_13432990.html",
-            "summary": "La narrativa d’Ignasi Mora, fragmentària, tendra, juganera, mereix més reconeixement del que ha tingut fins ara",
-            "photo": "https://static.eldiario.es/clip/e65a2ae3-45d6-4b02-8187-9e98f3fa7a2d_facebook-aspect-ratio-1200-675_default_0_x339y100.jpg"
+            "photo": "https://static.eldiario.es/clip/e9b508ef-df0f-40fb-b1b2-91b331276d3d_facebook-aspect-ratio-1200-675_default_0_x818y444.jpg",
+            "series": "capaltard"
           },
           {
             "date": "30/07/2026",
@@ -700,15 +674,8 @@
             "title": "La secularització avança a Espanya tot i el privilegi de les elits catòliques",
             "url": "https://www.eldiario.es/comunitat-valenciana/val/secularitzacio-avanca-espanya-tot-i-privilegi-les-elits-catoliques_129_13417666.html",
             "summary": "La majoria de la població entre 18 i 44 anys es defineix atea, agnòstica o indiferent. Però entre les classes altes i mitjanes altes, el catolicisme encara és majoritari",
-            "photo": "https://static.eldiario.es/clip/0cbfd5f1-a9b4-4598-8d4a-8dd81d75ad20_facebook-aspect-ratio-1200-675_default_0_x1018y204.jpg"
-          },
-          {
-            "date": "30/06/2026",
-            "tag": "elDiario.es",
-            "title": "La crisi de l’assaig social valencià",
-            "url": "https://www.eldiario.es/comunitat-valenciana/opinion/crisi-l-assaig-social-valencia_129_13345948.html",
-            "summary": "D’omplir prestatges, els darrers anys ha disminuït notòriament. A casa nostra, ha sigut bandejat de la literatura",
-            "photo": "https://static.eldiario.es/clip/39aa7c09-c941-4c4a-a78c-1ccf517c571e_facebook-aspect-ratio-1200-675_default_0.jpg"
+            "photo": "https://static.eldiario.es/clip/0cbfd5f1-a9b4-4598-8d4a-8dd81d75ad20_facebook-aspect-ratio-1200-675_default_0_x1018y204.jpg",
+            "series": "capaltard"
           },
           {
             "date": "07/06/2026",
@@ -716,7 +683,8 @@
             "title": "Les dones, més mal parades, encara",
             "url": "https://www.eldiario.es/comunitat-valenciana/les-dones-mes-mal-parades-encara_1_13282801.html",
             "summary": "Diferències de renda, de salut i de dedicació a la família i a la llar entre homes i dones mostren que encara queda molt de camí per a abastar la igualtat",
-            "photo": "https://static.eldiario.es/clip/c19f4148-ce79-41b9-9b8f-4354842edcf3_facebook-aspect-ratio-1200-675_default_0.jpg"
+            "photo": "https://static.eldiario.es/clip/c19f4148-ce79-41b9-9b8f-4354842edcf3_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "capaltard"
           },
           {
             "date": "03/05/2026",
@@ -724,23 +692,8 @@
             "title": "La salut valenciana en la cruïlla",
             "url": "https://www.eldiario.es/comunitat-valenciana/salut-valenciana-cruilla_129_13186368.html",
             "summary": "Importants diferències de classe i de gènere, dos anys menys d’esperança de vida que els madrilenys, pitjor salut mental i una gran incògnita de futur per l’envelliment.",
-            "photo": "https://static.eldiario.es/clip/283926c5-3e18-4e26-b289-9b6cbccf9f41_facebook-aspect-ratio-1200-675_default_0.jpg"
-          },
-          {
-            "date": "13/04/2026",
-            "tag": "elDiario.es",
-            "title": "Llegir llibres en temps d’IA",
-            "url": "https://www.eldiario.es/comunitat-valenciana/val/llegir-llibres-temps-d-ia_1_13137276.html",
-            "summary": "Els “apocalíptics” no han encertat els pronòstics, però assistim a un període de lectura “fragmentària” i a noves “amenaces”",
-            "photo": "https://static.eldiario.es/clip/850352df-8cca-4b12-86b9-f4ddb2ca4a58_facebook-aspect-ratio-1200-675_default_0.jpg"
-          },
-          {
-            "date": "10/04/2026",
-            "tag": "elDiario.es",
-            "title": "L’escàs pes valencià en la literatura catalana",
-            "url": "https://www.eldiario.es/comunitat-valenciana/l-escas-pes-valencia-literatura-catalana_129_13126706.html",
-            "summary": "Centralisme de Barcelona, poc interés a València i “llunyania” entre ambdues ciutats en són algunes causes",
-            "photo": "https://static.eldiario.es/clip/ba0adea5-d19a-4454-a15d-ac5a6e9c6ccc_facebook-aspect-ratio-1200-675_default_0.jpg"
+            "photo": "https://static.eldiario.es/clip/283926c5-3e18-4e26-b289-9b6cbccf9f41_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "capaltard"
           },
           {
             "date": "23/03/2026",
@@ -748,15 +701,8 @@
             "title": "Nosaltres, els migrants",
             "url": "https://www.eldiario.es/comunitat-valenciana/nosaltres-els-migrants_129_13090359.html",
             "summary": "La societat valenciana ha duplicat la població en dues generacions Més d’un milió tres-cents mils persones han nascut a l’estranger",
-            "photo": "https://static.eldiario.es/clip/d8c04823-ba8a-49e3-a760-26235ecd3fe4_facebook-aspect-ratio-1200-675_default_0.jpg"
-          },
-          {
-            "date": "28/02/2026",
-            "tag": "elDiario.es",
-            "title": "Solsida. Marges comunitaris per refer",
-            "url": "https://www.eldiario.es/comunitat-valenciana/solsida-marges-comunitaris-per-refer_129_12987180.html",
-            "summary": "L’ETNO fa pensar sobre el despoblament",
-            "photo": "https://static.eldiario.es/clip/58883219-524d-4ac4-9217-33004e591c64_facebook-aspect-ratio-1200-675_default_0.jpg"
+            "photo": "https://static.eldiario.es/clip/d8c04823-ba8a-49e3-a760-26235ecd3fe4_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "capaltard"
           },
           {
             "date": "14/02/2026",
@@ -764,7 +710,17 @@
             "title": "Més i més pobres",
             "url": "https://www.eldiario.es/comunitat-valenciana/mes-i-mes-pobres_129_12987153.html",
             "summary": "L’economia creix, però la desigualtat roman. Més d’un milió sis-cents valencians estan en risc de pobresa i d’exclusió social",
-            "photo": "https://static.eldiario.es/clip/67e2836b-b60d-400d-b645-eeaab544586b_facebook-aspect-ratio-1200-675_default_0.jpg"
+            "photo": "https://static.eldiario.es/clip/67e2836b-b60d-400d-b645-eeaab544586b_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "capaltard"
+          },
+          {
+            "date": "09/01/2026",
+            "tag": "elDiario.es",
+            "title": "Joves, malestar i ultradreta",
+            "url": "https://www.eldiario.es/comunitat-valenciana/joves-malestar-i-ultradreta_129_12895114.html",
+            "summary": "Cal preguntar-se, amb humilitat, què està passant",
+            "photo": "https://static.eldiario.es/clip/f4d7f582-663b-495b-bef7-31db39238a5e_facebook-aspect-ratio-1200-675_default_0_x811y254.jpg",
+            "series": "capaltard"
           }
         ],
         "series": "capaltard"
@@ -783,7 +739,44 @@
             "title": "L’univers narratiu de Joan Benesiu",
             "url": "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/l-univers-narratiu-joan-benesiu_132_13698673.html",
             "summary": "L’escriptor valencià ofereix històries ben escrites sobre memòria, amb trames i excursos densos, sovint amb el passat i el present d’Europa de rerefons",
-            "photo": "https://static.eldiario.es/clip/81f1f7c7-680d-442c-aade-f0e38d00b7e6_facebook-aspect-ratio-1200-675_default_0.jpg"
+            "photo": "https://static.eldiario.es/clip/81f1f7c7-680d-442c-aade-f0e38d00b7e6_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "colpcultural"
+          },
+          {
+            "date": "03/10/2026",
+            "tag": "elDiario.es",
+            "title": "La cultura i les garrofes",
+            "url": "https://www.eldiario.es/comunitat-valenciana/opinion/cultura-i-les-garrofes_129_13556879.html",
+            "summary": "Quasi 100.000 valencians treballen en la cultura, un sector en què el salari mitjà és de 27.559 € i el 68,3% de les empreses no tenen cap assalariat",
+            "photo": "https://static.eldiario.es/clip/4e12fcd4-f2f2-4af5-a7d2-a15ccea4fcbd_facebook-aspect-ratio-1200-675_default_0_x504y804.jpg",
+            "series": "colpcultural"
+          },
+          {
+            "date": "01/09/2026",
+            "tag": "elDiario.es",
+            "title": "La fallida política cultural del PP i Vox",
+            "url": "https://www.eldiario.es/comunitat-valenciana/val/fallida-politica-cultural-pp-i-vox_1_13479938.html",
+            "summary": "Darrere de la propaganda buida de la ‘cultura blanca’, s’hi ha amagat incompetència, sectarisme i deixadesa",
+            "photo": "https://static.eldiario.es/clip/5f9bf896-c15b-4290-9fdf-130de23c2581_facebook-aspect-ratio-1200-675_default_0_x984y294.jpg",
+            "series": "colpcultural"
+          },
+          {
+            "date": "07/08/2026",
+            "tag": "elDiario.es",
+            "title": "L’escriptor que s’enamorà de la Vall",
+            "url": "https://www.eldiario.es/comunitat-valenciana/opinion/l-escriptor-s-enamora-vall_129_13432990.html",
+            "summary": "La narrativa d’Ignasi Mora, fragmentària, tendra, juganera, mereix més reconeixement del que ha tingut fins ara",
+            "photo": "https://static.eldiario.es/clip/e65a2ae3-45d6-4b02-8187-9e98f3fa7a2d_facebook-aspect-ratio-1200-675_default_0_x339y100.jpg",
+            "series": "colpcultural"
+          },
+          {
+            "date": "30/06/2026",
+            "tag": "elDiario.es",
+            "title": "La crisi de l’assaig social valencià",
+            "url": "https://www.eldiario.es/comunitat-valenciana/opinion/crisi-l-assaig-social-valencia_129_13345948.html",
+            "summary": "D’omplir prestatges, els darrers anys ha disminuït notòriament. A casa nostra, ha sigut bandejat de la literatura",
+            "photo": "https://static.eldiario.es/clip/39aa7c09-c941-4c4a-a78c-1ccf517c571e_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "colpcultural"
           },
           {
             "date": "16/05/2026",
@@ -791,7 +784,44 @@
             "title": "Narrativa valenciana punyent",
             "url": "https://www.eldiario.es/comunitat-valenciana/val/cultura/narrativa-valenciana-punyent_1_13223361.html",
             "summary": "Per a Francesc Viadel els de dalt són, per dir-ho ras i curt, uns inútils. Els qui manen en les empreses, pilar bàsic sobre el qual se sustenta el capitalisme, sovint “no saben fer gaire cosa”... tret d’explotar a la resta, per descomptat",
-            "photo": "https://static.eldiario.es/clip/4a64f043-812a-4e87-a396-3e439c92febf_facebook-aspect-ratio-1200-675_default_0.jpg"
+            "photo": "https://static.eldiario.es/clip/4a64f043-812a-4e87-a396-3e439c92febf_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "colpcultural"
+          },
+          {
+            "date": "13/04/2026",
+            "tag": "elDiario.es",
+            "title": "Llegir llibres en temps d’IA",
+            "url": "https://www.eldiario.es/comunitat-valenciana/val/llegir-llibres-temps-d-ia_1_13137276.html",
+            "summary": "Els “apocalíptics” no han encertat els pronòstics, però assistim a un període de lectura “fragmentària” i a noves “amenaces”",
+            "photo": "https://static.eldiario.es/clip/850352df-8cca-4b12-86b9-f4ddb2ca4a58_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "colpcultural"
+          },
+          {
+            "date": "10/04/2026",
+            "tag": "elDiario.es",
+            "title": "L’escàs pes valencià en la literatura catalana",
+            "url": "https://www.eldiario.es/comunitat-valenciana/l-escas-pes-valencia-literatura-catalana_129_13126706.html",
+            "summary": "Centralisme de Barcelona, poc interés a València i “llunyania” entre ambdues ciutats en són algunes causes",
+            "photo": "https://static.eldiario.es/clip/ba0adea5-d19a-4454-a15d-ac5a6e9c6ccc_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "colpcultural"
+          },
+          {
+            "date": "28/02/2026",
+            "tag": "elDiario.es",
+            "title": "Solsida. Marges comunitaris per refer",
+            "url": "https://www.eldiario.es/comunitat-valenciana/solsida-marges-comunitaris-per-refer_129_12987180.html",
+            "summary": "L’ETNO fa pensar sobre el despoblament",
+            "photo": "https://static.eldiario.es/clip/58883219-524d-4ac4-9217-33004e591c64_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "colpcultural"
+          },
+          {
+            "date": "30/01/2026",
+            "tag": "elDiario.es",
+            "title": "Montaigne a l'Horta de València",
+            "url": "https://www.eldiario.es/comunitat-valenciana/val/cultura/montaigne-l-horta-valencia_129_12949061.html",
+            "summary": "Ramon i Archilés, a l'espill",
+            "photo": "https://static.eldiario.es/clip/ab651865-21fa-4bcb-ab25-85e1bd08b3f9_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "colpcultural"
           }
         ]
       },
@@ -1229,6 +1259,9 @@
           "contradiccions"
         ]
       }
+    ],
+    "exclude": [
+      "https://www.diarilaveu.cat/opinio/ninyoles-socioleg-del-valencia-i-del-pais-578998/"
     ]
   },
   "en_parlen": {
@@ -2616,24 +2649,26 @@
         "title": "Dominació i resistència cultural en el camp de la creació literària al País Valencià",
         "venue": "Cultura literària i resiliència al País Valencià",
         "year": "2024",
-        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=10389791",
-        "color": "green"
+        "url": "https://www.pamsa.cat/cultura-literaria-i-resiliencia-al-pais-valencia-9788491913399/",
+        "color": "green",
+        "editors": "Dari Escandell (ed.). Publicacions de l'Abadia de Montserrat"
       },
       {
         "type": "Article de revista",
         "title": "L'anticatalanisme al País Valencià, de nou",
         "venue": "Política & prosa, núm. 62",
         "year": "2023",
-        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9232966",
+        "url": "https://politicaprosa.com/lanticatalanisme-al-pais-valencia-de-nou/",
         "color": "blue"
       },
       {
         "type": "Capítol de llibre",
         "title": "Una sociología con un ojo en el mundo y otro en su propio entorno: la sociedad valenciana en la obra de Antonio Ariño",
-        "venue": "La omnivoridad sociológica",
+        "venue": "La omnivoridad sociológica. Contribuciones en torno a la obra de Antonio Ariño",
         "year": "2023",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9229158",
-        "color": "green"
+        "color": "green",
+        "editors": "Capitolina Díaz, Juan Pecourt (eds.). CIS"
       },
       {
         "type": "Article de revista",
