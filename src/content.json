@@ -304,7 +304,7 @@
   },
   "articles": {
     "title": "Articles",
-    "intro": "Articles d'opinió, anàlisi i ressenyes literàries en els mitjans on escriu Vicent Flor",
+    "intro": "Opinió, anàlisi social, anàlisi cultural i ressenyes de llibres",
     "sections": [
       {
         "id": "la-veu",
@@ -628,7 +628,7 @@
         "title": "elDiario.es",
         "tag": "elDiario.es",
         "source": "eldiario",
-        "note": "Anàlisi social a l'edició valenciana (#capaltard)",
+        "note": "Anàlisi social (#capaltard)",
         "items": [
           {
             "date": "03/12/2026",
@@ -636,13 +636,6 @@
             "title": "Alacant i València, d’esquena",
             "url": "https://www.eldiario.es/comunitat-valenciana/opinion/alacant-i-valencia-d-esquena_129_13713550.html",
             "summary": "A banda de la història comuna, entre les províncies d’Alacant i València s’agreugen diferències de renda, demogràfiques, sociolingüístiques i electorals que ajuden a entendre la distància actual"
-          },
-          {
-            "date": "27/11/2026",
-            "tag": "elDiario.es",
-            "title": "L’univers narratiu de Joan Benesiu",
-            "url": "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/l-univers-narratiu-joan-benesiu_132_13698673.html",
-            "summary": "L’escriptor valencià ofereix històries ben escrites sobre memòria, amb trames i excursos densos, sovint amb el passat i el present d’Europa de rerefons"
           },
           {
             "date": "14/11/2026",
@@ -715,13 +708,6 @@
             "summary": "Diferències de renda, de salut i de dedicació a la família i a la llar entre homes i dones mostren que encara queda molt de camí per a abastar la igualtat"
           },
           {
-            "date": "16/05/2026",
-            "tag": "elDiario.es",
-            "title": "Narrativa valenciana punyent",
-            "url": "https://www.eldiario.es/comunitat-valenciana/val/cultura/narrativa-valenciana-punyent_1_13223361.html",
-            "summary": "Per a Francesc Viadel els de dalt són, per dir-ho ras i curt, uns inútils. Els qui manen en les empreses, pilar bàsic sobre el qual se sustenta el capitalisme, sovint “no saben fer gaire cosa”... tret d’explotar a la resta, per descomptat"
-          },
-          {
             "date": "03/05/2026",
             "tag": "elDiario.es",
             "title": "La salut valenciana en la cruïlla",
@@ -762,6 +748,31 @@
             "title": "Més i més pobres",
             "url": "https://www.eldiario.es/comunitat-valenciana/mes-i-mes-pobres_129_12987153.html",
             "summary": "L’economia creix, però la desigualtat roman. Més d’un milió sis-cents valencians estan en risc de pobresa i d’exclusió social"
+          }
+        ],
+        "series": "capaltard"
+      },
+      {
+        "id": "eldiario-cultura",
+        "title": "elDiario.es",
+        "tag": "elDiario.es",
+        "source": "eldiario",
+        "series": "colpcultural",
+        "note": "Anàlisi cultural (#colpcultural)",
+        "items": [
+          {
+            "date": "27/11/2026",
+            "tag": "elDiario.es",
+            "title": "L’univers narratiu de Joan Benesiu",
+            "url": "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/l-univers-narratiu-joan-benesiu_132_13698673.html",
+            "summary": "L’escriptor valencià ofereix històries ben escrites sobre memòria, amb trames i excursos densos, sovint amb el passat i el present d’Europa de rerefons"
+          },
+          {
+            "date": "16/05/2026",
+            "tag": "elDiario.es",
+            "title": "Narrativa valenciana punyent",
+            "url": "https://www.eldiario.es/comunitat-valenciana/val/cultura/narrativa-valenciana-punyent_1_13223361.html",
+            "summary": "Per a Francesc Viadel els de dalt són, per dir-ho ras i curt, uns inútils. Els qui manen en les empreses, pilar bàsic sobre el qual se sustenta el capitalisme, sovint “no saben fer gaire cosa”... tret d’explotar a la resta, per descomptat"
           }
         ]
       },

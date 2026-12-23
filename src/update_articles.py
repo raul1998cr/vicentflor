@@ -212,6 +212,48 @@ def source_eldiario(since):
 SOURCES = {"diarilaveu": source_diarilaveu, "laveudelsllibres": source_laveudelsllibres, "eldiario": source_eldiario}
 
 
+# ------------------------------------------------------------------ fotos i sèries
+
+PHOTO_SOURCES = {"eldiario", "laveudelsllibres"}
+
+
+def enrich(sections):
+    """Afegeix la foto (og:image) als articles d'elDiario.es i La Veu dels Llibres
+    que no en tenen i, a elDiario.es, mou cada article a la secció de la seua sèrie
+    (#capaltard o #colpcultural) segons el que diu la pàgina de l'article."""
+    by_series = {s["series"]: s for s in sections if s.get("series")}
+    for sec in sections:
+        if sec.get("source") not in PHOTO_SOURCES:
+            continue
+        for it in list(sec["items"]):
+            need_photo = not it.get("photo")
+            need_series = bool(by_series) and sec.get("series") and not it.get("series")
+            if not (need_photo or need_series):
+                continue
+            try:
+                _, page = fetch(it["url"])
+            except Exception as ex:  # noqa: BLE001
+                print("  ERROR foto", it["url"], ex)
+                continue
+            if need_photo:
+                img = meta(page, "og:image", "twitter:image")
+                if img:
+                    it["photo"] = html.unescape(img)
+            if need_series:
+                low = page.lower()
+                found = [k for k in by_series if k in low]
+                if len(found) == 1:
+                    it["series"] = found[0]
+                    dest = by_series[found[0]]
+                    if dest is not sec:
+                        sec["items"].remove(it)
+                        dest["items"].append(it)
+                        print("  ~ ", it["title"], "->", dest["id"])
+            time.sleep(1)
+    for sec in sections:
+        sec["items"].sort(key=sort_key, reverse=True)
+
+
 # ------------------------------------------------------------------ principal
 
 def to_ddmmyyyy(d):
@@ -283,6 +325,8 @@ def main():
             print("  + ", item["date"], item["title"])
             time.sleep(1)
         sec["items"].sort(key=sort_key, reverse=True)
+
+    enrich(sections)
 
     with open(CONTENT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)

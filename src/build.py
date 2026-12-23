@@ -573,8 +573,8 @@ def articles_page():
         feats.append(f"""
 <a {ext(it["url"])} class="feat-card outlet-{sec["id"]}" data-reveal>
   <div class="feat-head">
-    <span class="feat-outlet">{e(sec["title"])}</span>
-    <span class="feat-kind">{e(sec.get("note", ""))}</span>
+    <span class="feat-outlet">{e(sec.get("note") or sec["title"])}</span>
+    <span class="feat-kind">{e(sec["title"])}</span>
   </div>
   <div class="feat-body">
     <time class="feat-date">{e(nice_date(it["date"]))}</time>
@@ -586,7 +586,7 @@ def articles_page():
 
     # 2) Llista completa, agrupada per anys
     outlet_chips = '<button type="button" class="filter-chip is-active" data-outlet="">Tots els mitjans</button>' + "".join(
-        f'<button type="button" class="filter-chip outlet-chip outlet-{sec["id"]}" data-outlet="{sec["id"]}">{e(sec["title"])} <span>{len(sec["items"])}</span></button>'
+        f'<button type="button" class="filter-chip outlet-chip outlet-{sec["id"]}" data-outlet="{sec["id"]}">{e(sec.get("note") or sec["title"])} <span>{len(sec["items"])}</span></button>'
         for sec in A["sections"] if sec["items"])
     counts = {t["id"]: 0 for t in A["topics"]}
     for _, it in all_items:
@@ -612,9 +612,11 @@ def articles_page():
         tops = topics_for(it)
         search = fold(" ".join([it["title"], it["summary"], sec["title"]] + [labels[t] for t in tops]))
         chips = "".join(f'<button type="button" class="topic-chip" data-topic="{t}">#{e(labels[t])}</button>' for t in tops)
+        photo_html = (f'<a {ext(it["url"])} class="a-photo" tabindex="-1" aria-hidden="true"><img src="{e(it["photo"])}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>'
+                      if it.get("photo") else "")
         cards.append(f"""
 <article class="a-card outlet-{sec["id"]}" data-article data-outlet="{sec["id"]}" data-topics="{" ".join(tops)}" data-search="{e(search)}">
-  <div class="a-meta"><span class="a-outlet">{e(sec["title"])}</span><time>{e(nice_date(it["date"]))}</time></div>
+  {photo_html}<div class="a-meta"><span class="a-outlet">{e(sec.get("note") or sec["title"])}</span><span class="a-medium">{e(sec["title"])}</span><time>{e(nice_date(it["date"]))}</time></div>
   <h4 class="a-title"><a {ext(it["url"])}>{e(it["title"])}</a></h4>
   <p class="a-summary">{e(it["summary"])}</p>
   {'<div class="topic-chips">' + chips + '</div>' if chips else ''}
