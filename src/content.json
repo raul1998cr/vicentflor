@@ -1044,7 +1044,7 @@
             "date": "15/07/2025",
             "tag": "La Veu dels Llibres",
             "title": "\"Senior Service. Biografia d'un editor\", de Carlo Feltrinelli",
-            "url": "https://www.laveudelsllibres.cat/noticia/101550/senior-service-biografia-dun-editor-de-carlo-feltrinelli",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/senior-service-biografia-dun-editor-de-carlo-feltrinelli-11596/",
             "summary": "Ressenya de la biografia de l'editor Carlo Feltrinelli i del context polític que marcà la seua vida. Destaca el paper de l'edició en la cultura europea."
           },
           {
@@ -2651,7 +2651,12 @@
         "year": "2024",
         "url": "https://www.pamsa.cat/cultura-literaria-i-resiliencia-al-pais-valencia-9788491913399/",
         "color": "green",
-        "editors": "Dari Escandell (ed.). Publicacions de l'Abadia de Montserrat"
+        "editors": "Dari Escandell (ed.). Publicacions de l'Abadia de Montserrat",
+        "photo": {
+          "src": "assets/img/investigacio/cultura-literaria-resiliencia.webp",
+          "alt": "Coberta de Cultura literària i resiliència al País Valencià",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
@@ -2659,7 +2664,11 @@
         "venue": "Política & prosa, núm. 62",
         "year": "2023",
         "url": "https://politicaprosa.com/lanticatalanisme-al-pais-valencia-de-nou/",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/anticatalanisme-politica-prosa.webp",
+          "alt": "Presa de possessió al Palau de la Generalitat"
+        }
       },
       {
         "type": "Capítol de llibre",
@@ -2668,7 +2677,12 @@
         "year": "2023",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9229158",
         "color": "green",
-        "editors": "Capitolina Díaz, Juan Pecourt (eds.). CIS"
+        "editors": "Capitolina Díaz, Juan Pecourt (eds.). CIS",
+        "photo": {
+          "src": "assets/img/investigacio/omnivoridad-sociologica.webp",
+          "alt": "Coberta de La omnivoridad sociológica",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",

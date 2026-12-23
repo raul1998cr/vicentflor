@@ -686,8 +686,10 @@ def research():
     for p in P["items"]:
         ph = p.get("photo")
         if ph:
-            pic = f'<img src="/{e(ph)}" alt="" loading="lazy" decoding="async">'
-            pcls = "r-photo"
+            if isinstance(ph, str):
+                ph = {"src": ph}
+            pic = f'<img src="/{e(ph["src"])}" alt="{e(ph.get("alt", ""))}" loading="lazy" decoding="async">'
+            pcls = "r-photo is-contain" if ph.get("fit") == "contain" else "r-photo"
         else:
             pic = f'<span class="r-ph-type">{e(p["type"])}</span><span class="r-ph-year">{e(p["year"])}</span>'
             pcls = f"r-photo r-ph r-ph-{p['color']}"
