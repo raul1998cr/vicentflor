@@ -318,21 +318,24 @@
             "tag": "Diari La Veu",
             "title": "Arriben els Cayetanos revengistes",
             "url": "https://www.diarilaveu.cat/opinio/arriben-els-cayetanos-revengistes-663263/",
-            "summary": "El Congrés espanyol té una nova dona de presidenta la legislatura que s’enceta. Però no una dona qualsevol. És la marquesa de Casa Fuerte, Cayetana Álvarez de Toledo Peralta-Ramos. Als aristòcrates els agraden els cognoms compostos per a mostrar uns orígens…"
+            "summary": "El Congrés espanyol té una nova dona de presidenta la legislatura que s’enceta. Però no una dona qualsevol. És la marquesa de Casa Fuerte, Cayetana Álvarez de Toledo Peralta-Ramos. Als aristòcrates els agraden els cognoms compostos per a mostrar uns orígens…",
+            "photo": "assets/img/articles/laveu-arriben-els-cayetanos.webp"
           },
           {
             "date": "09/12/2026",
             "tag": "Diari La Veu",
             "title": "Dies foscos. El triple atac que ve",
             "url": "https://www.diarilaveu.cat/opinio/dies-foscos-el-triple-atac-que-ve-661257/",
-            "summary": "La nit del 29N abandonàrem la incògnita dels sondejos i ens topàrem amb el resultat real. Tot i que ho ensumàvem, alguns ens resistíem a creure-ho. I si la gent reacciona finalment contra l’amenaça ultradretana? Les il·lusions són il·lusions, però. Agrade o…"
+            "summary": "La nit del 29N abandonàrem la incògnita dels sondejos i ens topàrem amb el resultat real. Tot i que ho ensumàvem, alguns ens resistíem a creure-ho. I si la gent reacciona finalment contra l’amenaça ultradretana? Les il·lusions són il·lusions, però. Agrade o…",
+            "photo": "assets/img/articles/laveu-dies-foscos.webp"
           },
           {
             "date": "25/11/2026",
             "tag": "Diari La Veu",
             "title": "Als ultres, també se’ls combat votant",
             "url": "https://www.diarilaveu.cat/opinio/als-ultres-tambe-sels-combat-votant-659285/",
-            "summary": "Als ultradretans, d’una banda, i als ultrarics, d’una altra, els irriten les dificultats per a dur endavant el seu programa de destrucció mediambiental i d’eliminació de conquestes polítiques i socials en les democràcies liberals. A ells, que es creuen…"
+            "summary": "Als ultradretans, d’una banda, i als ultrarics, d’una altra, els irriten les dificultats per a dur endavant el seu programa de destrucció mediambiental i d’eliminació de conquestes polítiques i socials en les democràcies liberals. A ells, que es creuen…",
+            "photo": "assets/img/articles/laveu-als-ultres-votant.webp"
           },
           {
             "date": "11/11/2026",
@@ -692,6 +695,15 @@
             "series": "capaltard"
           },
           {
+            "date": "22/06/2026",
+            "tag": "elDiario.es",
+            "title": "La desinformació soscava la democràcia i els drets i llibertats",
+            "url": "https://www.eldiario.es/opinion/desinformacio-soscava-democracia-i-els-drets-i-llibertats_129_13317443.html",
+            "summary": "Més d’un 80% de la població reconeix que a Espanya circula molta informació falsa i que és una amenaça per a la convivència.",
+            "photo": "https://static.eldiario.es/clip/2732f816-1909-4f26-a6dd-2fca054a1a33_facebook-aspect-ratio-1200-675_default_0.jpg",
+            "series": "capaltard"
+          },
+          {
             "date": "07/06/2026",
             "tag": "elDiario.es",
             "title": "Les dones, més mal parades, encara",
@@ -943,6 +955,15 @@
             "photo": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2026/07/nova-portada-lvl-6.jpg"
           },
           {
+            "date": "16/07/2026",
+            "tag": "Núvol",
+            "medium": "Núvol",
+            "title": "Viure per la venjança",
+            "url": "https://www.nuvol.com/llibres/viure-per-la-venjanca-493242",
+            "summary": "Les pues de garota, que uns altres coneixen per eriçó de mar, bogamarí, bogo, castanya de mar, garoina, capellà, olleta o paparinell, entre altres, traspassen la pell i fan mal.",
+            "photo": "assets/img/articles/nuvol-viure-per-la-venjanca.webp"
+          },
+          {
             "date": "03/07/2026",
             "tag": "La Veu dels Llibres",
             "title": "\"Entre amics\", de Hal Ebbott",
@@ -1005,6 +1026,15 @@
             "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/per-que-escric-de-george-orwell-12556/",
             "summary": "Orwell és molt més que les seues novel·les més conegudes. Per què escric acull vint-i-tres textos assagístics, de vegades fragments, a cura de Pau Dito Tubau.",
             "photo": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2026/02/18998.jpeg"
+          },
+          {
+            "date": "10/02/2026",
+            "tag": "Núvol",
+            "medium": "Núvol",
+            "title": "Afusellar la ciència",
+            "url": "https://www.nuvol.com/llibres/afusellar-la-ciencia-470852",
+            "summary": "Martí Domínguez teixeix en *Ingrata pàtria* un relat corprenedor de les hores prèvies a l’execució del rector de la Universitat de València Joan Baptista Peset.",
+            "photo": "assets/img/articles/nuvol-afusellar-la-ciencia.webp"
           },
           {
             "date": "06/02/2026",
