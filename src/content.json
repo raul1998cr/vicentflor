@@ -314,6 +314,13 @@
         "note": "Opinió (#dicelquepense)",
         "items": [
           {
+            "date": "24/12/2026",
+            "tag": "Diari La Veu",
+            "title": "Arriben els Cayetanos revengistes",
+            "url": "https://www.diarilaveu.cat/opinio/arriben-els-cayetanos-revengistes-663263/",
+            "summary": "El Congrés espanyol té una nova dona de presidenta la legislatura que s’enceta. Però no una dona qualsevol. És la marquesa de Casa Fuerte, Cayetana Álvarez de Toledo Peralta-Ramos. Als aristòcrates els agraden els cognoms compostos per a mostrar uns orígens…"
+          },
+          {
             "date": "09/12/2026",
             "tag": "Diari La Veu",
             "title": "Dies foscos. El triple atac que ve",
@@ -613,6 +620,13 @@
             "title": "L'extrema dreta: una anomalia del sistema democràtic?",
             "url": "https://www.diarilaveu.cat/opinio/lextrema-dreta-una-anomalia-del-sistema-democratic-580110/",
             "summary": "Article que analitza les causes de l'ascens de l'extrema dreta a Europa. L'autor debat si és una anomalia o una conseqüència del sistema."
+          },
+          {
+            "date": "31/10/2019",
+            "tag": "Diari La Veu",
+            "title": "Ninyoles, sociòleg del valencià i del país",
+            "url": "https://www.diarilaveu.cat/veus/ninyoles-socioleg-del-valencia-i-del-pais-503182/",
+            "summary": "Divendres 25 d’octubre de 2019 ens arribà la notícia del falliment de Rafael Lluís Ninyoles i ens tenyí de tristesa. Era un referent per a tota una generació de sociòlegs valencians. I hem d’agrair i posar en valor la seua contribució al coneixement científic…"
           }
         ]
       },
@@ -1045,7 +1059,8 @@
             "tag": "La Veu dels Llibres",
             "title": "\"Senior Service. Biografia d'un editor\", de Carlo Feltrinelli",
             "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/senior-service-biografia-dun-editor-de-carlo-feltrinelli-11596/",
-            "summary": "Ressenya de la biografia de l'editor Carlo Feltrinelli i del context polític que marcà la seua vida. Destaca el paper de l'edició en la cultura europea."
+            "summary": "Ressenya de la biografia de l'editor Carlo Feltrinelli i del context polític que marcà la seua vida. Destaca el paper de l'edició en la cultura europea.",
+            "photo": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2025/07/portada-lvl-88.jpg"
           },
           {
             "date": "13/07/2025",
