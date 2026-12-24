@@ -2747,10 +2747,16 @@
       {
         "type": "Capítol de llibre",
         "title": "¿Hay anticatalanismo en España?",
-        "venue": "Contra los lugares comunes",
+        "venue": "Contra los lugares comunes. Historia, memoria y nación en la España democrática",
         "year": "2022",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=8928426",
-        "color": "green"
+        "color": "green",
+        "editors": "Ferran Archilés, Julián Sanz i Xavier Andreu (eds.). Los Libros de la Catarata",
+        "photo": {
+          "src": "assets/img/investigacio/contra-los-lugares-comunes.webp",
+          "alt": "Coberta de Contra los lugares comunes",
+          "fit": "contain"
+        }
       },
       {
         "type": "Capítol de llibre",
