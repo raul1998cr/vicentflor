@@ -2734,8 +2734,12 @@
         "title": "Un gran escriptor anomenat Joan Fuster",
         "venue": "Política & prosa, núm. 45-46",
         "year": "2022",
-        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=8526023",
-        "color": "blue"
+        "url": "https://politicaprosa.com/un-gran-escriptor-anomenat-joan-fuster/",
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/joan-fuster.webp",
+          "alt": "Joan Fuster"
+        }
       },
       {
         "type": "Capítol de llibre",
@@ -3424,7 +3428,7 @@
             "book": "Noves glòries a Espanya",
             "date": "09/10/2011",
             "tag": "valencianisme.com",
-            "title": "Vicent Flor: «És trist però la violència blavera i espanyolista és eficaç. I ho és, sobretot, perquè no hi ha hagut cap consens social i polític per deslegitimar-la»",
+            "title": "Vicent Flor: «La violència blavera i espanyolista és eficaç, sobretot, perquè no hi ha hagut cap consens per deslegitimar-la»",
             "url": "https://editorialafers.blogspot.com/2011/10/entrevista-vicent-flor-i-moreno.html",
             "summary": "Flor és sociòleg, professor universitari i recentment ha escrit el llibre *Noves glòries a Espanya. Anticatalanisme i identitat valenciana* (Editorial Afers), un treball que representa la primera aproximació al blaverisme des del camp de la sociologia. Un treball realitzat amb rigor científic i sense apriorismes, per tal d'aportar una anàlisi acurada del moviment populista.",
             "photo": {
