@@ -2761,10 +2761,16 @@
       {
         "type": "Capítol de llibre",
         "title": "Cultural White Elephants in the Creative City (amb Joaquim Rius Ulldemolins)",
-        "venue": "The Hidden Side of the Creative City",
+        "venue": "The Hidden Side of the Creative City: Culture Instrumentalization, Political Control and Social Reproduction in Valencia",
         "year": "2022",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9202868",
-        "color": "green"
+        "color": "green",
+        "editors": "Verònica Gisbert, Juan Arturo Rubio i Joaquim Rius-Ulldemolins (eds.). Palgrave Macmillan / Springer",
+        "photo": {
+          "src": "assets/img/investigacio/hidden-side-creative-city.webp",
+          "alt": "Coberta de The Hidden Side of the Creative City",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
@@ -2772,23 +2778,38 @@
         "venue": "Sociología Histórica, vol. 11, núm. 1",
         "year": "2021",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=8092378",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/sociologia-historica-11.webp",
+          "alt": "Coberta de Sociología Histórica, núm. 11",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
         "title": "La cultura com a pont entre Catalunya i el País Valencià",
         "venue": "Política & prosa, núm. 26",
         "year": "2020",
-        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7692937",
-        "color": "blue"
+        "url": "https://politicaprosa.com/la-cultura-com-a-pont-entre-catalunya-i-el-pais-valencia/",
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/cultura-pont-catalunya-pv.webp",
+          "alt": "Escultures de Jaume Plensa a la Ciutat de les Arts i les Ciències de València"
+        }
       },
       {
         "type": "Capítol de llibre",
         "title": "Les complexes relacions entre Catalunya i el País Valencià: una perspectiva sociològica (amb Joaquim Rius Ulldemolins)",
         "venue": "Societat catalana, 2016-2017",
         "year": "2020",
-        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9169411",
-        "color": "green"
+        "url": "https://publicacions.iec.cat/repository/pdf/00000289/00000055.pdf",
+        "color": "green",
+        "editors": "Fausto Miguélez (ed.). Institut d'Estudis Catalans / Associació Catalana de Sociologia",
+        "photo": {
+          "src": "assets/img/investigacio/societat-catalana-2016-2017.webp",
+          "alt": "Coberta de Societat catalana 2016-2017",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
