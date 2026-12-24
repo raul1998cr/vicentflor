@@ -342,7 +342,8 @@
             "tag": "Diari La Veu",
             "title": "La mòmia de Franco, i de la regió valenciana, encara",
             "url": "https://www.diarilaveu.cat/opinio/la-momia-de-franco-i-de-la-regio-valenciana-encara-657308/",
-            "summary": "L’Espanya actual, agrade o no, està condicionada pel pes del franquisme. Quatre dècades d’autoritarisme nacionalcatòlic han deixat empremta en l’àmbit econòmic, cultural i polític. No ho dic jo. Entre altres, el sociòleg Salvador Giner afirmà que «la…"
+            "summary": "L’Espanya actual, agrade o no, està condicionada pel pes del franquisme. Quatre dècades d’autoritarisme nacionalcatòlic han deixat empremta en l’àmbit econòmic, cultural i polític. No ho dic jo. Entre altres, el sociòleg Salvador Giner afirmà que «la…",
+            "photo": "assets/img/articles/laveu-momia-de-franco.webp"
           },
           {
             "date": "28/10/2026",
@@ -3609,6 +3610,19 @@
         "id": "tv",
         "title": "TV/Vídeos",
         "items": [
+          {
+            "book": "Terres bàrbares",
+            "date": "24/12/2026",
+            "tag": "Vídeo",
+            "title": "Vicent Flor parla de Terres bàrbares",
+            "url": "/assets/video/terres-barbares-vicent-flor.mp4",
+            "summary": "Vicent Flor presenta la novel·la *Terres bàrbares* en un vídeo breu.",
+            "photo": {
+              "src": "assets/img/en-parlen/video-terres-barbares.webp",
+              "alt": "Vicent Flor amb un exemplar de Terres bàrbares",
+              "fit": "contain"
+            }
+          },
           {
             "book": "Terres bàrbares",
             "date": "09/12/2026",
