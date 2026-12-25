@@ -346,7 +346,7 @@
             "photo": "assets/img/articles/laveu-momia-de-franco.webp"
           },
           {
-            "date": "28/10/2026",
+            "date": "18/10/2026",
             "tag": "Diari La Veu",
             "title": "Votar entre la ingenuïtat i el cinisme",
             "url": "https://www.diarilaveu.cat/opinio/votar-entre-la-ingenuitat-i-el-cinisme-655207/",
@@ -560,7 +560,7 @@
             "photo": "assets/img/articles/laveu-els-antivacunes-del-valencia.webp"
           },
           {
-            "date": "17/09/2025",
+            "date": "27/09/2025",
             "tag": "Diari La Veu",
             "title": "A Maria no li agrada llegir… ni entendre el món",
             "url": "https://www.diarilaveu.cat/opinio/a-maria-no-li-agrada-llegir-ni-entendre-el-mon-605087/",
@@ -576,7 +576,7 @@
             "photo": "assets/img/articles/laveu-la-infelicitat-dels-joves.webp"
           },
           {
-            "date": "20/08/2025",
+            "date": "23/07/2025",
             "tag": "Diari La Veu",
             "title": "Desprestigiar les institucions culturals",
             "url": "https://www.diarilaveu.cat/opinio/desprestigiar-les-institucions-culturals-598169/",
@@ -584,7 +584,7 @@
             "photo": "assets/img/articles/laveu-desprestigiar-les-institucions-culturals.webp"
           },
           {
-            "date": "06/08/2025",
+            "date": "09/07/2025",
             "tag": "Diari La Veu",
             "title": "La presidenta cateta",
             "url": "https://www.diarilaveu.cat/opinio/la-presidenta-cateta-596101/",
@@ -592,7 +592,7 @@
             "photo": "assets/img/articles/laveu-la-presidenta-cateta.webp"
           },
           {
-            "date": "23/07/2025",
+            "date": "25/06/2025",
             "tag": "Diari La Veu",
             "title": "El metge de València cremat per la Inquisició",
             "url": "https://www.diarilaveu.cat/opinio/el-metge-de-valencia-cremat-per-la-inquisicio-597665/",
@@ -600,7 +600,7 @@
             "photo": "assets/img/articles/laveu-el-metge-de-valencia-cremat.webp"
           },
           {
-            "date": "09/07/2025",
+            "date": "11/06/2025",
             "tag": "Diari La Veu",
             "title": "Espanya és una democràcia d'alta qualitat?",
             "url": "https://www.diarilaveu.cat/opinio/espanya-es-una-democracia-dalta-qualitat-595443/",
@@ -608,20 +608,12 @@
             "photo": "assets/img/articles/laveu-espanya-es-una-democracia-d.webp"
           },
           {
-            "date": "25/06/2025",
+            "date": "29/05/2025",
             "tag": "Diari La Veu",
             "title": "Feixisme i populisme",
             "url": "https://www.diarilaveu.cat/opinio/feixisme-i-populisme-593221/",
             "summary": "Reflexió sobre les relacions entre populisme contemporani i tradicions feixistes. L'article examina els seus mecanismes discursius.",
             "photo": "assets/img/articles/laveu-feixisme-i-populisme.webp"
-          },
-          {
-            "date": "11/06/2025",
-            "tag": "Diari La Veu",
-            "title": "Un centaure greco-suec a València",
-            "url": "https://www.diarilaveu.cat/opinio/un-centaure-greco-suec-a-valencia-591009/",
-            "summary": "Retrat cultural i literari d'un escriptor europeu vinculat a València. L'article explora la seua trajectòria i influències.",
-            "photo": "assets/img/articles/laveu-un-centaure-greco-suec-a.webp"
           },
           {
             "date": "28/05/2025",
@@ -631,10 +623,18 @@
             "summary": "Reflexió sobre la pobresa infantil al País Valencià a partir de casos concrets. L'article critica la insuficiència de les polítiques socials."
           },
           {
+            "date": "15/05/2025",
+            "tag": "Diari La Veu",
+            "title": "Un centaure greco-suec a València",
+            "url": "https://www.diarilaveu.cat/opinio/un-centaure-greco-suec-a-valencia-591009/",
+            "summary": "Retrat cultural i literari d'un escriptor europeu vinculat a València. L'article explora la seua trajectòria i influències.",
+            "photo": "assets/img/articles/laveu-un-centaure-greco-suec-a.webp"
+          },
+          {
             "date": "14/05/2025",
             "tag": "Diari La Veu",
             "title": "Passar a l'ofensiva pel valencià",
-            "url": "https://www.diarilaveu.cat/opinio/passar-a-lofensiva-pel-valencia-586776/",
+            "url": "https://www.diarilaveu.cat/opinio/passar-a-lofensiva-pel-valencia-583863/",
             "summary": "Defensa d'una política lingüística més decidida a favor del valencià. L'autor reclama abandonar l'actitud defensiva."
           },
           {
@@ -645,19 +645,12 @@
             "summary": "Reflexió sobre el lideratge autoritari de Vladímir Putin i la política internacional. L'article compara aquest model amb altres autocràcies."
           },
           {
-            "date": "16/04/2025",
+            "date": "21/03/2025",
             "tag": "Diari La Veu",
             "title": "El prestigi del valencià és transversal",
             "url": "https://www.diarilaveu.cat/opinio/el-prestigi-del-valencia-es-transversal-582332/",
             "summary": "L'autor defensa que el prestigi de la llengua valenciana travessa ideologies i sectors socials. Critica els intents de polititzar-la.",
             "photo": "assets/img/articles/laveu-el-prestigi-del-valencia-es.webp"
-          },
-          {
-            "date": "02/04/2025",
-            "tag": "Diari La Veu",
-            "title": "L'extrema dreta: una anomalia del sistema democràtic?",
-            "url": "https://www.diarilaveu.cat/opinio/lextrema-dreta-una-anomalia-del-sistema-democratic-580110/",
-            "summary": "Article que analitza les causes de l'ascens de l'extrema dreta a Europa. L'autor debat si és una anomalia o una conseqüència del sistema."
           },
           {
             "date": "31/10/2019",
@@ -1341,7 +1334,8 @@
       }
     ],
     "exclude": [
-      "https://www.diarilaveu.cat/opinio/ninyoles-socioleg-del-valencia-i-del-pais-578998/"
+      "https://www.diarilaveu.cat/opinio/ninyoles-socioleg-del-valencia-i-del-pais-578998/",
+      "https://www.diarilaveu.cat/opinio/lextrema-dreta-una-anomalia-del-sistema-democratic-580110/"
     ]
   },
   "en_parlen": {
@@ -3637,18 +3631,6 @@
             }
           },
           {
-            "date": "2020",
-            "tag": "Cròniques de l'Aïllament",
-            "title": "Vicent Flor a l'aïllament",
-            "url": "https://www.youtube.com/watch?v=6LAbNxBTnjE",
-            "summary": "El llavors director de la Institució Alfons el Magnànim conta les noves rutines de la quarantena i com continua la feina des del teletreball.",
-            "photo": {
-              "src": "https://i.ytimg.com/vi/6LAbNxBTnjE/hqdefault.jpg",
-              "alt": "Miniatura del vídeo"
-            },
-            "book": "Institució Alfons el Magnànim"
-          },
-          {
             "date": "13/02/2019",
             "tag": "À Punt Ràdio",
             "title": "Plaerdemavida: segona edició de #PlaerDePoesia",
@@ -3661,6 +3643,18 @@
             "book": "Institució Alfons el Magnànim"
           },
           {
+            "book": "Noves glòries a Espanya",
+            "date": "11/05/2017",
+            "tag": "TFG",
+            "title": "El blaverisme",
+            "url": "https://www.youtube.com/watch?v=RCL18k2MwSA",
+            "summary": "Vicent Flor analiza el fenómeno del blaverismo y del valencianismo político para el TFG del alumno de periodismo Arturo Cervellera.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/RCL18k2MwSA/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
             "date": "31/12/2015",
             "tag": "Cadena SER",
             "title": "Entrevista a Vicent Flor a Radio Valencia (Cadena SER)",
@@ -3669,6 +3663,18 @@
             "photo": {
               "src": "assets/img/en-parlen/cadenaser-2015.webp",
               "alt": "Vicent Flor a la Cadena SER"
+            },
+            "book": "Institució Alfons el Magnànim"
+          },
+          {
+            "date": "2020",
+            "tag": "Cròniques de l'Aïllament",
+            "title": "Vicent Flor a l'aïllament",
+            "url": "https://www.youtube.com/watch?v=6LAbNxBTnjE",
+            "summary": "El llavors director de la Institució Alfons el Magnànim conta les noves rutines de la quarantena i com continua la feina des del teletreball.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/6LAbNxBTnjE/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
             },
             "book": "Institució Alfons el Magnànim"
           }
@@ -3797,6 +3803,30 @@
             "book": "Noves glòries a Espanya"
           },
           {
+            "book": "Noves glòries a Espanya",
+            "date": "16/04/2020",
+            "tag": "Universitat de València (Aula Codi)",
+            "title": "Extrema dreta: un fenomen en auge",
+            "url": "https://www.youtube.com/watch?v=PnkSMl-j9Ts",
+            "summary": "Vicent Flor analitza el creixement actual de la ultradreta.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/PnkSMl-j9Ts/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
+            "book": "Nosaltres som el València",
+            "date": "30/01/2020",
+            "tag": "Universitat de València (Aula Codi)",
+            "title": "El futbol: més enllà de l'esport",
+            "url": "https://www.youtube.com/watch?v=srxhICI2Yhc",
+            "summary": "Vicent Flor analitza el futbol com a fenomen social i, en concret, com a mecanisme d'identitats col·lectives i, en alguns casos, d'ascens de la ultradreta.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/srxhICI2Yhc/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
             "date": "29/05/2019",
             "tag": "Desafíos",
             "title": "Entrevista a Vicent Flor",
@@ -3821,6 +3851,30 @@
             "book": "Noves glòries a Espanya"
           },
           {
+            "book": "Noves glòries a Espanya",
+            "date": "07/05/2017",
+            "tag": "TFG",
+            "title": "El blaverisme",
+            "url": "https://www.youtube.com/watch?v=pxJqtxOcI34",
+            "summary": "Vicent Flor analiza el fenómeno del blaverismo y del valencianismo político para el TFG del alumno de periodismo Arturo Cervellera.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/pxJqtxOcI34/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
+            "book": "Societat Anònima",
+            "date": "23/06/2016",
+            "tag": "Revista Saó",
+            "title": "40 anys de la revista Saó: Vicent Flor",
+            "url": "https://www.youtube.com/watch?v=Nky9jhrNhvc",
+            "summary": "El sociòleg Vicent Flor felicita Saó pels seus 40 anys de vida!",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/Nky9jhrNhvc/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
             "book": "Societat Anònima",
             "date": "29/07/2015",
             "tag": "Levante-TV",
@@ -3830,6 +3884,30 @@
             "photo": {
               "src": "assets/img/en-parlen/levante-tv-2015.webp",
               "alt": "Vicent Flor a Levante TV"
+            }
+          },
+          {
+            "book": "Societat Anònima",
+            "date": "19/11/2012",
+            "tag": "Valencianisme.com",
+            "title": "Vicent Flor llig Joan Fuster per al #TirantDeLlibres",
+            "url": "https://www.youtube.com/watch?v=ga-zYuB-Lts",
+            "summary": "El sociòleg Vicent Flor llig un fragment del llibre *Diccionari per a ociosos* de Joan Fuster amb motiu de la campanya #TirantDeLlibres de l'ACV Tirant Lo Blanc.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/ga-zYuB-Lts/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "22/09/2012",
+            "tag": "Valencianisme.com",
+            "title": "El 9 d'octubre",
+            "url": "https://www.youtube.com/watch?v=ctDD5LOWSxo",
+            "summary": "El sociòleg Vicent Flor analitza la importància del 9 d'octubre en la identitat nacional valenciana.",
+            "photo": {
+              "src": "https://i.ytimg.com/vi/ctDD5LOWSxo/hqdefault.jpg",
+              "alt": "Miniatura del vídeo"
             }
           },
           {
