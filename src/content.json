@@ -3566,7 +3566,7 @@
             "book": "Societat Anònima",
             "date": "26/02/2026",
             "tag": "La Comoditat Valenciana (pòdcast)",
-            "title": "El blaverisme",
+            "title": "5x24 En directe a l'Aplec de Betxí amb Zahia Guidoum, Anna Oliver i Vicent Flor",
             "url": "https://open.spotify.com/episode/1ystMBIawj3yLasad6f20b",
             "summary": "Pòdcast en directe a l'Aplec de Betxí amb la participació de Zahia Guidoum, presidenta de Decidim, Anna Oliver, presidenta d'ACPV i l'escriptor Vicent Flor. Durant el programa parlem dels principals problemes que tenim els valencians i valencianes i fem una mena de desitjos sobre el futur del País Valencià.",
             "photo": {
@@ -3583,7 +3583,8 @@
             "photo": {
               "src": "https://i.scdn.co/image/ab6765630000ba8a6b16a22c187096d385fc81c4",
               "alt": "La Comoditat Valenciana"
-            }
+            },
+            "book": "Noves glòries a Espanya"
           },
           {
             "date": "08/10/2023",
