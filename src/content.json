@@ -2883,18 +2883,30 @@
       {
         "type": "Capítol de llibre",
         "title": "El Madrid autonòmic. La construcció de la «capital total» de la nació espanyola",
-        "venue": "Inventar la nació",
+        "venue": "Inventar la nació. Cultura i discursos nacionals a l'Espanya contemporània",
         "year": "2017",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6272636",
-        "color": "green"
+        "color": "green",
+        "editors": "Ferran Archilés (ed.). Afers",
+        "photo": {
+          "src": "assets/img/investigacio/inventar-la-nacio.webp",
+          "alt": "Coberta de Inventar la nació",
+          "fit": "contain"
+        }
       },
       {
         "type": "Capítol de llibre",
         "title": "La dominación simbólica en el País Valenciano: un himno para una región de España",
-        "venue": "Himnos y canciones",
+        "venue": "Himnos y canciones. Imaginarios colectivos, símbolos e identidades fragmentadas en la España del siglo XX",
         "year": "2016",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5756031",
-        "color": "green"
+        "color": "green",
+        "editors": "Carlos Collado (ed.). Comares",
+        "photo": {
+          "src": "assets/img/investigacio/himnos-y-canciones.webp",
+          "alt": "Coberta de Himnos y canciones",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
@@ -2902,7 +2914,11 @@
         "venue": "Arxius de Ciències Socials, núm. 33",
         "year": "2015",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5565251",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/muvim-elefant-gris.webp",
+          "alt": "Edifici del MuVIM"
+        }
       },
       {
         "type": "Capítol de llibre",
@@ -2910,23 +2926,41 @@
         "venue": "Los retos del gobierno local tras la reforma de 2013",
         "year": "2015",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5355282",
-        "color": "green"
+        "color": "green",
+        "editors": "Andrés Boix i Ana María de la Encarnación Valcárcel (eds.). Thomson Reuters Aranzadi",
+        "photo": {
+          "src": "assets/img/investigacio/retos-gobierno-local.webp",
+          "alt": "Coberta de Los retos del gobierno local tras la reforma de 2013",
+          "fit": "contain"
+        }
       },
       {
         "type": "Capítol de llibre",
         "title": "De espectadores a ciudadanos: los públicos de los museos en el País Valenciano",
-        "venue": "Navegando entre dos siglos (1978-2008)",
+        "venue": "Navegando entre dos siglos (1978-2008). Nuevas aportaciones en torno a los últimos 30 años del arte valenciano contemporáneo",
         "year": "2015",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5479307",
-        "color": "green"
+        "color": "green",
+        "editors": "Román de la Calle (ed.). Real Academia de Bellas Artes de San Carlos. Generalitat Valenciana",
+        "photo": {
+          "src": "assets/img/investigacio/navegando-entre-dos-siglos.webp",
+          "alt": "Coberta de Navegando entre dos siglos (1978-2008)",
+          "fit": "contain"
+        }
       },
       {
         "type": "Capítol de llibre",
         "title": "El regionalismo banal y la construcción de la identidad valenciana autonómica",
-        "venue": "Pensar con la historia desde el siglo XXI",
+        "venue": "Pensar con la historia desde el siglo XXI. Actas del XII Congreso de la Asociación de Historia Contemporánea",
         "year": "2015",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5111894",
-        "color": "green"
+        "color": "green",
+        "editors": "DDAA. Universidad Autónoma de Madrid",
+        "photo": {
+          "src": "assets/img/investigacio/pensar-con-la-historia.webp",
+          "alt": "Coberta de Pensar con la historia desde el siglo XXI",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
@@ -3666,8 +3700,8 @@
             "url": "https://www.youtube.com/watch?v=RCL18k2MwSA",
             "summary": "Vicent Flor analiza el fenómeno del blaverismo y del valencianismo político para el TFG del alumno de periodismo Arturo Cervellera.",
             "photo": {
-              "src": "https://i.ytimg.com/vi/RCL18k2MwSA/hqdefault.jpg",
-              "alt": "Miniatura del vídeo"
+              "src": "assets/img/en-parlen/tfg-blaverisme.webp",
+              "alt": "Manifestació valencianista"
             }
           },
           {
@@ -3874,8 +3908,8 @@
             "url": "https://www.youtube.com/watch?v=pxJqtxOcI34",
             "summary": "Vicent Flor analiza el fenómeno del blaverismo y del valencianismo político para el TFG del alumno de periodismo Arturo Cervellera.",
             "photo": {
-              "src": "https://i.ytimg.com/vi/pxJqtxOcI34/hqdefault.jpg",
-              "alt": "Miniatura del vídeo"
+              "src": "assets/img/en-parlen/tfg-blaverisme.webp",
+              "alt": "Manifestació valencianista"
             }
           },
           {
