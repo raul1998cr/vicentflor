@@ -278,6 +278,8 @@ def main():
     known = {}
     for u in data["articles"].get("exclude", []):  # articles que Vicent ha demanat llevar
         known[norm(u)] = {"url": u}
+    for t in data["articles"].get("exclude_titles", []):  # també per títol (pot tornar amb una altra URL)
+        known[tkey(t)] = {"title": t}
     for sec in sections:
         for it in sec["items"]:
             known[norm(it["url"])] = it
