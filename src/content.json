@@ -2816,24 +2816,40 @@
         "title": "Els reptes de la cultura com a professió",
         "venue": "Futura, núm. 36",
         "year": "2019",
-        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6990711",
-        "color": "blue"
+        "url": "https://revistafutura.blogs.uv.es/2019/06/20/els-reptes-de-la-cultura-com-a-professio/",
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/futura-reptes-cultura.webp",
+          "alt": "Il·lustració de la revista Futura"
+        }
       },
       {
         "type": "Capítol de llibre",
         "title": "«Malos tiempos para la autonomía»: autogoverns i neocentralisme al Regne d'Espanya",
-        "venue": "Els valencians, poble d'Europa",
+        "venue": "Els valencians, poble d'Europa. L'horitzó federal",
         "year": "2019",
-        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7112149",
-        "color": "green"
+        "url": "https://puv.uv.es/els-valencians-poble-d-europa.html?___store=espanyol&___from_store=valencia",
+        "color": "green",
+        "editors": "Joan Alfred Martínez, August Monzon i Francisco Javier Palao (eds.). PUV",
+        "photo": {
+          "src": "assets/img/investigacio/valencians-poble-europa.webp",
+          "alt": "Coberta d'Els valencians, poble d'Europa",
+          "fit": "contain"
+        }
       },
       {
         "type": "Capítol de llibre",
         "title": "La única «lengua común» y «de encuentro»: el nacionalismo español y el castellano (1978-2018)",
-        "venue": "No sólo cívica",
+        "venue": "No sólo cívica: nación y nacionalismo cultural español",
         "year": "2018",
-        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6665698",
-        "color": "green"
+        "url": "https://editorial.tirant.com/es/ebook/no-solo-civica-nacion-y-nacionalismo-cultural-espanol-ferran-archiles-cardona-9788417203115",
+        "color": "green",
+        "editors": "Ferran Archilés (ed.). Tirant",
+        "photo": {
+          "src": "assets/img/investigacio/no-solo-civica.webp",
+          "alt": "Coberta de No sólo cívica",
+          "fit": "contain"
+        }
       },
       {
         "type": "Capítol de llibre",
