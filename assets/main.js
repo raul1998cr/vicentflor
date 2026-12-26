@@ -129,17 +129,17 @@
 
 // Galeries de fotos (Actes): visor amb fletxes sense eixir de la pàgina.
 (function () {
-  var box, img, cap, list = [], idx = 0;
+  var box, img, vid, cap, list = [], idx = 0;
   function build() {
     box = document.createElement('div');
     box.className = 'lightbox'; box.hidden = true;
     box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
     box.innerHTML = '<button type="button" class="lb-close" aria-label="Tanca">&times;</button>' +
       '<button type="button" class="lb-prev" aria-label="Foto anterior">&#8249;</button>' +
-      '<figure><img alt=""><figcaption></figcaption></figure>' +
+      '<figure><img alt=""><video controls playsinline hidden></video><figcaption></figcaption></figure>' +
       '<button type="button" class="lb-next" aria-label="Foto següent">&#8250;</button>';
     document.body.appendChild(box);
-    img = box.querySelector('img'); cap = box.querySelector('figcaption');
+    img = box.querySelector('img'); vid = box.querySelector('video'); cap = box.querySelector('figcaption');
     box.querySelector('.lb-close').addEventListener('click', close);
     box.querySelector('.lb-prev').addEventListener('click', function (ev) { ev.stopPropagation(); show(idx - 1); });
     box.querySelector('.lb-next').addEventListener('click', function (ev) { ev.stopPropagation(); show(idx + 1); });
@@ -159,17 +159,20 @@
   }
   function show(i) {
     idx = (i + list.length) % list.length;
-    img.src = list[idx].href; img.alt = list[idx].alt;
+    var it = list[idx];
+    vid.pause();
+    if (it.video) { img.hidden = true; img.src = ''; vid.hidden = false; vid.src = it.href; vid.play().catch(function () {}); }
+    else { vid.hidden = true; vid.removeAttribute('src'); img.hidden = false; img.src = it.href; img.alt = it.alt; }
     cap.textContent = (idx + 1) + ' / ' + list.length;
     var multi = list.length > 1;
     box.querySelector('.lb-prev').hidden = !multi; box.querySelector('.lb-next').hidden = !multi;
   }
   function open(links, i) {
     if (!box) build();
-    list = links.map(function (a) { var im = a.querySelector('img'); return { href: a.getAttribute('href'), alt: im ? im.alt : '' }; });
+    list = links.map(function (a) { var im = a.querySelector('img'); return { href: a.getAttribute('href'), alt: im ? im.alt : '', video: a.hasAttribute('data-video') }; });
     box.hidden = false; document.body.style.overflow = 'hidden'; show(i);
   }
-  function close() { box.hidden = true; document.body.style.overflow = ''; img.src = ''; }
+  function close() { box.hidden = true; document.body.style.overflow = ''; img.src = ''; vid.pause(); vid.removeAttribute('src'); }
   [].forEach.call(document.querySelectorAll('.entry-gallery'), function (g) {
     var links = [].slice.call(g.querySelectorAll('a'));
     links.forEach(function (a, i) {

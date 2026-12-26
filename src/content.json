@@ -2643,7 +2643,7 @@
             "tag": "Agost (l'Alacantí)",
             "title": "Dialogant sobre *El carrer de baix* a Agost",
             "url": "",
-            "summary": "Trobada amb el Grup de lectura Estellés al Museu de Cantereria d'Agost.",
+            "summary": "Trobada amb el grup de lectura Estellés al Museu de Cantereria d'Agost.",
             "photo": {
               "src": "assets/img/actes/agost-2026-1.webp",
               "alt": "Vicent Flor amb el Grup de lectura Estellés al Museu de Cantereria d'Agost"
@@ -2682,10 +2682,10 @@
           {
             "book": "El carrer de baix",
             "date": "14/05/2025",
-            "tag": "Quart de Poblet (l'Horta Oest)",
+            "tag": "Quart de Poblet (l'Horta Sud)",
             "title": "Dialogant sobre *El carrer de baix* a Quart de Poblet",
             "url": "",
-            "summary": "Trobada amb el Grup de lectura en valencià de Quart de Poblet.",
+            "summary": "Trobada amb el grup de lectura en valencià de Quart de Poblet.",
             "photo": {
               "src": "assets/img/actes/quart-2025-1.webp",
               "alt": "Vicent Flor amb el Grup de lectura en valencià de Quart de Poblet"
@@ -2698,6 +2698,11 @@
               {
                 "src": "assets/img/actes/quart-2025-2.webp",
                 "alt": "Vicent Flor conversant amb el grup de lectura de Quart de Poblet"
+              },
+              {
+                "src": "assets/img/actes/quart-2025-video.webp",
+                "video": "assets/img/actes/quart-2025-video.mp4",
+                "alt": "Vídeo de la trobada amb el grup de lectura de Quart de Poblet"
               }
             ]
           }
@@ -3406,6 +3411,19 @@
             "book": "Noves glòries a Espanya"
           },
           {
+            "date": "08/04/2022",
+            "tag": "Cartelera Turia",
+            "title": "Vicent Flor: «Somos animales simbólicos»",
+            "url": "https://www.carteleraturia.com/entrevista-amb-vicent-flor-autor-de-el-carrer-de-baix/",
+            "summary": "Entrevista de Abelardo Muñoz. El sociólogo Vicent Flor (València, 1971) ha dado un respiro a su extenso trabajo ensayístico y publica una intensa y realista novela que él mismo define como de “autoficción”.",
+            "book": "El carrer de baix",
+            "photo": {
+              "src": "assets/img/llibre-el-carrer-de-baix.webp",
+              "alt": "Portada de El carrer de baix",
+              "fit": "contain"
+            }
+          },
+          {
             "book": "El carrer de baix",
             "date": "28/02/2022",
             "tag": "elDiario.es",
@@ -3912,8 +3930,8 @@
             "url": "https://www.youtube.com/watch?v=lvg4_ltFxqI&t=327s",
             "summary": "Entrevista a Vicent Flor al magazin de TeleSafor.",
             "photo": {
-              "src": "https://i.ytimg.com/vi/lvg4_ltFxqI/hqdefault.jpg",
-              "alt": "Miniatura del vídeo"
+              "src": "assets/img/en-parlen/magazin-ts-tardor-literaria.webp",
+              "alt": "Vicent Flor entrevistat per TeleSafor a la Tardor Literària de Gandia"
             },
             "book": "El carrer de baix"
           },
@@ -4107,28 +4125,54 @@
         "items": [
           {
             "date": "2026",
-            "tag": "Premi Joaquim Amat-Piniella",
-            "title": "Terres bàrbares",
+            "title": "Finalista Premi Joaquim Amat-Piniella",
             "url": "https://www.eldiario.es/comunitat-valenciana/val/marti-dominguez-vicent-flor-i-montse-virgili-finalistes-xxviie-premi-joaquim-amat-piniella_1_13727212.html",
             "summary": "Finalista del XXVII Premi Joaquim Amat-Piniella (Manresa) amb Terres bàrbares, juntament amb Martí Domínguez i Montse Virgili. El guanyador es coneixerà el 24 de febrer de 2027.",
             "link_label": "Llegir la notícia a elDiario.es",
             "photo": {
               "src": "assets/img/en-parlen/amat-piniella-2026.webp",
               "alt": "Cartell dels finalistes del XXVII Premi Joaquim Amat-Piniella"
-            }
+            },
+            "book": "Terres bàrbares"
           },
           {
             "date": "2021",
-            "tag": "Premi Joanot Martorell",
-            "title": "El carrer de baix",
+            "title": "Premi Joanot Martorell",
             "url": "https://www.nuvol.com/llibres/vicent-flor-i-miquel-angel-llauger-premis-ciutat-de-gandia-2021-229699",
             "summary": "Premi Joanot Martorell de narrativa (Premis Ciutat de Gandia 2021) per la novel·la El carrer de baix (Edicions 62, 2022).",
             "photo": {
-              "src": "assets/img/llibre-el-carrer-de-baix.webp",
-              "alt": "Portada de El carrer de baix",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/gala-joanot-martorell-2021.webp",
+              "alt": "Vicent Flor recull el XLIII Premi Joanot Martorell a la gala de la Tardor Literària de Gandia 2021"
             },
-            "link_label": "Llegir la notícia a Núvol"
+            "link_label": "Llegir la notícia a Núvol",
+            "book": "El carrer de baix"
+          },
+          {
+            "date": "21/11/2021",
+            "book": "El carrer de baix",
+            "title": "Parlament en el lliurament del XLIII Premi Joanot Martorell",
+            "summary": "Paraules de Vicent Flor en rebre el premi a la gala de la Tardor Literària de Gandia.",
+            "body": [
+              "Bona nit.",
+              "Estic molt content que la novel·la *El carrer de baix* haja guanyat un premi tan prestigiós com el Joanot Martorell, molt content. Per a mi és un orgull estar en una nòmina de guanyadors amb grans escriptors, com ara Josep Maria Castellet, Isabel Clara-Simó, Víctor Labrado, Xavier Aliaga, Joan Garí o els saforencs Enric Sòria, Ignasi Mora i Josep Piera.",
+              "Permeteu-me que faça palés el meu agraïment a diverses persones i institucions.",
+              "Gràcies a l’Ajuntament de Gandia i a les biblioteques de Gandia per organitzar una tardor literària tan completa que converteix aquesta ciutat en la capital literària valenciana i per seguir apostant per la literatura en valencià. Moltes gràcies.",
+              "Gràcies al jurat per donar-li una oportunitat a *El carrer de baix*. A Xavier Aliaga, Víctor Labrado, Valèria Gaillard, Martí Domínguez i Pilar Beltran, moltes gràcies.",
+              "Gràcies a l’equip d’Edicions 62 pel gran treball que fan en la revisió i edició de la novel·la, que, si tot va bé, eixirà en gener de 2022. A Pilar Beltran, Adriana Plujà i a Jordi Ferré, moltes gràcies.",
+              "Gràcies a Josep González, a Vicent Berenguer i a Enric Estrela pel suport humà que m’han proporcionat en llegir el primer manuscrit. I a Adolfo Villalba del Campo, el meu professor de literatura al col·legi, per salvar-me de la desídia i guanyar-me per a la lectura.",
+              "Agraïsc també a tots els habitants de la Vall de Gallinera amb qui he parlat el que m’han contat, que m’ha servit per a enriquir i donar profunditat a aquesta història.",
+              "I, per últim, gràcies a Raül Cardó, el meu fill, i a Amparo Rius, que tant ha apostat per mi i que tant ha insistit, malgrat les meues resistències, per a que escriguera novel·les. A tots dos, moltes gràcies.",
+              "Enhorabona al guanyador del premi Ausiàs March de poesia, i al guanyador del premi Joan Roís de Corella a la trajectòria literària que es desvetllaran els pròxims minuts.",
+              "*El carrer de baix* és una història d’amor i d’amistat, de mort i de desamor que transcorre a la ciutat de València, a Gandia i a la Vall de Gallinera. La Gallinera, per a mi, és un lloc màgic però la bellesa que conté amaga problemes, com ara la despoblació o la soledat, que apareixen a la novel·la.",
+              "*El carrer de baix* mostra diverses històries per mitjà de quatre personatges principals: Joan i Sara, ambdós de Benialí, un professor d’institut i l’altra una psicòloga que continua conreant bancals; i Carles, un editor de llibres de València, que arriba a la vall i que pretén escapar del dolor que li provoca un fill d’acollida, Diogo, amb problemes de drogues i de delinqüència.",
+              "Els humans som animals que necessitem que ens conten històries. A mi m’agrada molt que me’n conten, també llegir-ne. Ara, amb cinquanta anys, he descobert que també m’agrada contar-ne, escriure’n. Espere que, si voleu llegir *El carrer de baix*, us emocione tant com a mi m’ha emocionat a mi escriure-la.",
+              "Moltes gràcies i bona nit."
+            ],
+            "body_label": "Llegir el parlament",
+            "photo": {
+              "src": "assets/img/en-parlen/parlament-joanot-martorell-2021.webp",
+              "alt": "Vicent Flor fent el parlament en el lliurament del XLIII Premi Joanot Martorell"
+            }
           }
         ]
       }

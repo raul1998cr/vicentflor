@@ -466,11 +466,21 @@ def entry_card(a, topics=None):
         title_html = f'<a {ext(a["url"])} class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">{rich(a["title"])}</a>'
     else:
         title_html = rich(a["title"])
+    tag = (f'<div class="flex items-center gap-1.5">{icon("tag", 16, "text-amber-600")}<span class="text-amber-700 font-medium px-2 py-0.5 bg-amber-50 rounded-full">{e(a["tag"])}</span></div>'
+           if a.get("tag") else "")
     gallery = ""
     if a.get("images"):
-        gallery = '\n    <div class="entry-gallery">' + "".join(
-            f'<a href="/{e(im["src"])}" target="_blank" rel="noopener"><img src="/{e(im["src"])}" alt="{e(im["alt"])}" loading="lazy"></a>'
-            for im in a["images"]) + "</div>"
+        def tile(im):
+            if im.get("video"):
+                return (f'<a href="/{e(im["video"])}" data-video target="_blank" rel="noopener" class="is-video">'
+                        f'<img src="/{e(im["src"])}" alt="{e(im["alt"])}" loading="lazy"><span class="play" aria-hidden="true"></span></a>')
+            return f'<a href="/{e(im["src"])}" target="_blank" rel="noopener"><img src="/{e(im["src"])}" alt="{e(im["alt"])}" loading="lazy"></a>'
+        gallery = '\n    <div class="entry-gallery">' + "".join(tile(im) for im in a["images"]) + "</div>"
+    body = ""
+    if a.get("body"):
+        paras = "".join(f"<p>{rich(t)}</p>" for t in a["body"])
+        body = (f'\n    <details class="entry-body"><summary>{e(a.get("body_label", "Llegir el text sencer"))}</summary>'
+                f'<div class="entry-body-text">{paras}</div></details>')
     book = ""
     if a.get("book"):
         book = f'<div class="flex items-center gap-1.5 font-semibold text-neutral-800">{icon("book-open", 16, "text-orange-500")}<span>{e(a["book"])}</span></div>\n      '
@@ -491,7 +501,7 @@ def entry_card(a, topics=None):
                  f'<img src="{e(src_url)}" alt="{e(ph["alt"])}" loading="lazy" decoding="async"></a>')
     if topics is not None:
         labels = {t["id"]: t["label"] for t in C["articles"]["topics"]}
-        search = fold(" ".join([a["title"], a["summary"], a["tag"]] + [labels[t] for t in topics]))
+        search = fold(" ".join([a["title"], a["summary"], a.get("tag", "")] + [labels[t] for t in topics]))
         attrs = f' data-article data-topics="{" ".join(topics)}" data-search="{e(search)}"'
         if topics:
             chips = '<div class="topic-chips">' + "".join(
@@ -501,12 +511,12 @@ def entry_card(a, topics=None):
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
       {book}{date}
-      <div class="flex items-center gap-1.5">{icon("tag", 16, "text-amber-600")}<span class="text-amber-700 font-medium px-2 py-0.5 bg-amber-50 rounded-full">{e(a["tag"])}</span></div>
+      {tag}
     </div>
     <h3 class="text-2xl font-bold text-neutral-900 mb-1 group-hover:text-amber-700 transition-colors">
       {title_html}
     </h3>
-    {summary}{more}{shot}{gallery}
+    {summary}{more}{body}{shot}{gallery}
     {chips}
   </div>
 </article>'''

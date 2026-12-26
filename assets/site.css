@@ -253,3 +253,15 @@ mark.hl { background: #fed7aa; color: inherit; border-radius: 2px; padding: 0 1p
 .lb-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
 .lb-next { right: 1rem; top: 50%; transform: translateY(-50%); }
 .entry-gallery a { cursor: zoom-in; }
+.lightbox video { max-width: 90vw; max-height: 84vh; border-radius: .25rem; background: #000; }
+.lightbox video[hidden], .lightbox img[hidden] { display: none; }
+.entry-gallery a.is-video { position: relative; }
+.entry-gallery .play { position: absolute; inset: 0; margin: auto; width: 3.25rem; height: 3.25rem; border-radius: 9999px; background: rgba(0,0,0,.55); }
+.entry-gallery .play::after { content: ""; position: absolute; left: 1.25rem; top: .95rem; border-style: solid; border-width: .7rem 0 .7rem 1.15rem; border-color: transparent transparent transparent #fff; }
+.entry-gallery a.is-video:hover .play { background: rgba(249,115,22,.9); }
+.entry-body { margin-top: 1rem; }
+.entry-body summary { cursor: pointer; color: #ea580c; font-weight: 500; font-size: .875rem; }
+.entry-body summary:hover { color: #c2410c; text-decoration: underline; }
+.entry-body-text { margin-top: .75rem; font-size: .9375rem; line-height: 1.65; color: #404040; }
+.entry-body-text p + p { margin-top: .75rem; }
+@media (min-width: 768px) { article:has(.entry-body) .entry-photo { align-self: flex-start; height: 15rem; min-height: 0; } }
