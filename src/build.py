@@ -419,7 +419,10 @@ def subnav(sections):
 
 def rich(t):
     """Escapa el text i converteix *així* en cursiva."""
-    return re.sub(r"\*(.+?)\*", r"<em>\1</em>", e(t))
+    t = re.sub(r"\*(.+?)\*", r"<em>\1</em>", e(t))
+    # [text](https://...) → enllaç extern
+    return re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
+                  r'<a href="\2" target="_blank" rel="noopener" class="text-orange-600 underline underline-offset-2 hover:text-orange-700">\1</a>', t)
 
 
 def section_title(sec, icon_name="book-open"):

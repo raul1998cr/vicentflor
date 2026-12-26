@@ -20,7 +20,7 @@
       {
         "icon": "briefcase",
         "title": "Què he fet i on treballe?",
-        "text": "Soc gestor cultural. He treballat al Museu Valencià de la Il·lustració i de la Modernitat de 1998 a 2015 i de 2024 a 2026. Funcionari de carrera amb plaça de conservador de museu des de 2024, l'abril de 2026 em traslladaren a la secció de \"logística i búsqueda de recursos culturals\" de la Diputació de València. Vaig exercir durant més de quinze anys de professor de sociologia a la Universitat de València i de director de la Institució Alfons el Magnànim de 2015 a 2024."
+        "text": "Soc gestor cultural. He treballat al Museu Valencià de la Il·lustració i de la Modernitat de 1998 a 2015 i de 2024 a 2026. Funcionari de carrera amb plaça de conservador de museu des de 2024, l'abril de 2026 [em traslladaren](https://www.eldiario.es/comunitat-valenciana/val/pp-expulsa-socioleg-vicent-flor-com-conservador-muvim-i-castiga-placa-logistica_1_13095136.html) a la secció de \"logística i búsqueda de recursos culturals\" de la Diputació de València. Vaig exercir durant més de quinze anys de professor de sociologia a la Universitat de València i de director de la Institució Alfons el Magnànim de 2015 a 2024."
       },
       {
         "icon": "heart",
@@ -2973,18 +2973,20 @@
       {
         "type": "Capítol de llibre",
         "title": "Autodeterminación en las sociedades modernas: los Estados-Nación y la democracia",
-        "venue": "Conceptos nómadas: Auto-determinación",
+        "venue": "Conceptos nómadas. Auto-determinación",
         "year": "2014",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4832726",
-        "color": "green"
+        "color": "green",
+        "editors": "Faustino Oncina, Nerea Miravet i Héctor Vizcaíno (eds.). PUV"
       },
       {
         "type": "Capítol de llibre",
         "title": "«Igual que Franco pero al revés»: una aproximación sociológica al anticatalanismo en la España autonómica",
-        "venue": "Naciones y estado: la cuestión española",
+        "venue": "Naciones y estado. La cuestión española",
         "year": "2014",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4889520",
-        "color": "green"
+        "color": "green",
+        "editors": "Ferran Archilés i Ismael Saz (eds.). PUV"
       },
       {
         "type": "Capítol de llibre",
@@ -2992,15 +2994,17 @@
         "venue": "El sistema político y administrativo valenciano",
         "year": "2013",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4236783",
-        "color": "green"
+        "color": "green",
+        "editors": "José Manuel Canales i Manuel Menéndez (eds.). Tirant lo Blanch"
       },
       {
         "type": "Capítol de llibre",
         "title": "Trencar per mantenir l'hegemonia del castellà. Secessionisme lingüístic i identitat valenciana",
-        "venue": "Nació i identitats: pensar el País Valencià",
+        "venue": "Nació i identitats. Pensar el País Valencià",
         "year": "2013",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7118790",
-        "color": "green"
+        "color": "green",
+        "editors": "Vicent Flor (ed.). Afers"
       },
       {
         "type": "Article de revista",
@@ -3085,10 +3089,11 @@
       {
         "type": "Capítol de llibre",
         "title": "El discurs diferenciacionista valencià: la Generalitat Valenciana i el regionalisme banal",
-        "venue": "Políticas y ciudadanía: miradas antropológicas",
+        "venue": "Políticas y ciudadanía. Miradas antropológicas",
         "year": "2010",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7009184",
-        "color": "green"
+        "color": "green",
+        "editors": "Josepa Cucó i Beatriz Santamarina (eds.). Germania"
       },
       {
         "type": "Tesi doctoral",
