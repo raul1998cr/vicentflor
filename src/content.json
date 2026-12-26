@@ -3114,8 +3114,12 @@
         "title": "El regionalisme anticatalanista i la construcció de la identitat valenciana autonòmica",
         "venue": "Quaderns de ciències socials, núm. 19",
         "year": "2011",
-        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4235541",
-        "color": "blue"
+        "url": "https://roderic.uv.es/items/7f040f1d-46fe-4ac2-a813-7f80971f7187",
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/quaderns-19-som-valencians.webp",
+          "alt": "Manifestació amb la pancarta «Som valencians. Ara toca ser valencians»"
+        }
       },
       {
         "type": "Article de revista",
@@ -3123,15 +3127,24 @@
         "venue": "Afers, vol. 25, núm. 67",
         "year": "2010",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3359615",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/afers-67.webp",
+          "alt": "Portada: Afers, vol. 25, núm. 67",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
         "title": "La instrumentalització mediàtica de la identitat valenciana: el discurs anticatalanista de Las Provincias (1978-1999)",
         "venue": "Arxius de Ciències Socials, núm. 23",
         "year": "2010",
-        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3679143",
-        "color": "blue"
+        "url": "https://roderic.uv.es/server/api/core/bitstreams/315cf9a1-f0e0-4659-b636-40d2f19f4052/content",
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/arxius-23-las-provincias.webp",
+          "alt": "Portada de Las Provincias: «El dia del País Valenciano»"
+        }
       },
       {
         "type": "Article de revista",
@@ -3139,7 +3152,12 @@
         "venue": "Revista valenciana d'etnologia, núm. 5",
         "year": "2010",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3415027",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/revista-valenciana-etnologia-5.webp",
+          "alt": "Portada: Revista valenciana d'etnologia, núm. 5",
+          "fit": "contain"
+        }
       },
       {
         "type": "Capítol de llibre",
@@ -3148,7 +3166,12 @@
         "year": "2010",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7009184",
         "color": "green",
-        "editors": "Josepa Cucó i Beatriz Santamarina (eds.). Germania"
+        "editors": "Josepa Cucó i Beatriz Santamarina (eds.). Germania",
+        "photo": {
+          "src": "assets/img/investigacio/politicas-y-ciudadania.webp",
+          "alt": "Portada: Políticas y ciudadanía. Miradas antropológicas",
+          "fit": "contain"
+        }
       },
       {
         "type": "Tesi doctoral",
@@ -3156,7 +3179,11 @@
         "venue": "Tesi doctoral, Universitat de València (dir. Antonio Ariño)",
         "year": "2009",
         "url": "https://dialnet.unirioja.es/servlet/tesis?codigo=126025",
-        "color": "purple"
+        "color": "purple",
+        "photo": {
+          "src": "assets/img/investigacio/tesi-manifestacio.webp",
+          "alt": "Manifestació amb la pancarta «Som valencians! Somos españoles! No a los Países Catalanes»"
+        }
       },
       {
         "type": "Article de revista",
@@ -3164,7 +3191,12 @@
         "venue": "Lars: cultura y ciudad, núm. 3",
         "year": "2006",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=2186845",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/lars-3.webp",
+          "alt": "Portada: Lars: cultura y ciudad, núm. 3",
+          "fit": "contain"
+        }
       }
     ],
     "dialnet": {
