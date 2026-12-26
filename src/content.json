@@ -2968,7 +2968,11 @@
         "venue": "Afers, vol. 29, núm. 79",
         "year": "2014",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5028667",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/afers-79-de-pais-a-comunitat.webp",
+          "alt": "Números d'Afers 79: De país a comunitat"
+        }
       },
       {
         "type": "Capítol de llibre",
@@ -2977,7 +2981,12 @@
         "year": "2014",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4832726",
         "color": "green",
-        "editors": "Faustino Oncina, Nerea Miravet i Héctor Vizcaíno (eds.). PUV"
+        "editors": "Faustino Oncina, Nerea Miravet i Héctor Vizcaíno (eds.). PUV",
+        "photo": {
+          "src": "assets/img/investigacio/conceptos-nomadas.webp",
+          "alt": "Portada: Conceptos nómadas. Auto-determinación",
+          "fit": "contain"
+        }
       },
       {
         "type": "Capítol de llibre",
@@ -2986,7 +2995,12 @@
         "year": "2014",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4889520",
         "color": "green",
-        "editors": "Ferran Archilés i Ismael Saz (eds.). PUV"
+        "editors": "Ferran Archilés i Ismael Saz (eds.). PUV",
+        "photo": {
+          "src": "assets/img/investigacio/naciones-y-estado.webp",
+          "alt": "Portada: Naciones y estado. La cuestión española",
+          "fit": "contain"
+        }
       },
       {
         "type": "Capítol de llibre",
@@ -2995,7 +3009,12 @@
         "year": "2013",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4236783",
         "color": "green",
-        "editors": "José Manuel Canales i Manuel Menéndez (eds.). Tirant lo Blanch"
+        "editors": "José Manuel Canales i Manuel Menéndez (eds.). Tirant lo Blanch",
+        "photo": {
+          "src": "assets/img/investigacio/sistema-politico-valenciano.webp",
+          "alt": "Portada: El sistema político y administrativo valenciano",
+          "fit": "contain"
+        }
       },
       {
         "type": "Capítol de llibre",
@@ -3004,7 +3023,12 @@
         "year": "2013",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7118790",
         "color": "green",
-        "editors": "Vicent Flor (ed.). Afers"
+        "editors": "Vicent Flor (ed.). Afers",
+        "photo": {
+          "src": "assets/img/investigacio/nacio-i-identitats.webp",
+          "alt": "Portada: Nació i identitats. Pensar el País Valencià",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
@@ -3012,7 +3036,13 @@
         "venue": "Afers, vol. 27, núm. 71-72",
         "year": "2012",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3958649",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/afers-71-72.webp",
+          "alt": "Portada: Afers, vol. 27, núm. 71-72",
+          "fit": "contain"
+        },
+        "editors": "«Nosaltres, els valencians», 50 anys després (1962-2012)"
       },
       {
         "type": "Article de revista",
@@ -3020,7 +3050,12 @@
         "venue": "L'Espill, núm. 42",
         "year": "2012",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4206629",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/espill-42.webp",
+          "alt": "Portada: L'Espill, núm. 42",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
@@ -3028,7 +3063,12 @@
         "venue": "Lengas, núm. 72",
         "year": "2012",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4353842",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/lengas.webp",
+          "alt": "Portada: Lengas, núm. 72",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
@@ -3036,7 +3076,12 @@
         "venue": "Caràcters, núm. 56",
         "year": "2011",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3768632",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/caracters-56.webp",
+          "alt": "Portada: Caràcters, núm. 56",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
@@ -3044,7 +3089,12 @@
         "venue": "Caràcters, núm. 54",
         "year": "2011",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3422323",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/caracters-54.webp",
+          "alt": "Portada: Caràcters, núm. 54",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
@@ -3052,7 +3102,12 @@
         "venue": "Nexe: debats valencians, núm. 8",
         "year": "2011",
         "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3606213",
-        "color": "blue"
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/nexe-8.webp",
+          "alt": "Portada: Nexe: debats valencians, núm. 8",
+          "fit": "contain"
+        }
       },
       {
         "type": "Article de revista",
