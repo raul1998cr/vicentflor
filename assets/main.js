@@ -126,3 +126,64 @@
     chips.forEach(function (c) { c.addEventListener('click', function () { apply(c.dataset.bookFilter); }); });
   });
 })();
+
+// Galeries de fotos (Actes): visor amb fletxes sense eixir de la pàgina.
+(function () {
+  var box, img, cap, list = [], idx = 0;
+  function build() {
+    box = document.createElement('div');
+    box.className = 'lightbox'; box.hidden = true;
+    box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
+    box.innerHTML = '<button type="button" class="lb-close" aria-label="Tanca">&times;</button>' +
+      '<button type="button" class="lb-prev" aria-label="Foto anterior">&#8249;</button>' +
+      '<figure><img alt=""><figcaption></figcaption></figure>' +
+      '<button type="button" class="lb-next" aria-label="Foto següent">&#8250;</button>';
+    document.body.appendChild(box);
+    img = box.querySelector('img'); cap = box.querySelector('figcaption');
+    box.querySelector('.lb-close').addEventListener('click', close);
+    box.querySelector('.lb-prev').addEventListener('click', function (ev) { ev.stopPropagation(); show(idx - 1); });
+    box.querySelector('.lb-next').addEventListener('click', function (ev) { ev.stopPropagation(); show(idx + 1); });
+    box.addEventListener('click', function (ev) { if (ev.target === box) close(); });
+    var x0 = null;
+    box.addEventListener('touchstart', function (ev) { x0 = ev.touches[0].clientX; }, { passive: true });
+    box.addEventListener('touchend', function (ev) {
+      if (x0 === null) return; var dx = ev.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) show(idx + (dx < 0 ? 1 : -1));
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (box.hidden) return;
+      if (ev.key === 'Escape') close();
+      else if (ev.key === 'ArrowLeft') show(idx - 1);
+      else if (ev.key === 'ArrowRight') show(idx + 1);
+    });
+  }
+  function show(i) {
+    idx = (i + list.length) % list.length;
+    img.src = list[idx].href; img.alt = list[idx].alt;
+    cap.textContent = (idx + 1) + ' / ' + list.length;
+    var multi = list.length > 1;
+    box.querySelector('.lb-prev').hidden = !multi; box.querySelector('.lb-next').hidden = !multi;
+  }
+  function open(links, i) {
+    if (!box) build();
+    list = links.map(function (a) { var im = a.querySelector('img'); return { href: a.getAttribute('href'), alt: im ? im.alt : '' }; });
+    box.hidden = false; document.body.style.overflow = 'hidden'; show(i);
+  }
+  function close() { box.hidden = true; document.body.style.overflow = ''; img.src = ''; }
+  [].forEach.call(document.querySelectorAll('.entry-gallery'), function (g) {
+    var links = [].slice.call(g.querySelectorAll('a'));
+    links.forEach(function (a, i) {
+      a.addEventListener('click', function (ev) { ev.preventDefault(); open(links, i); });
+    });
+    var card = g.closest('article');
+    var ph = card && card.querySelector('.entry-photo');
+    if (ph && !/^https?:/.test(ph.getAttribute('href') || '')) {
+      ph.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        var src = ph.querySelector('img').getAttribute('src');
+        var k = links.findIndex(function (a) { return a.getAttribute('href') === src; });
+        open(links, k < 0 ? 0 : k);
+      });
+    }
+  });
+})();
