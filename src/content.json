@@ -15,12 +15,12 @@
       {
         "icon": "graduation-cap",
         "title": "Què he estudiat?",
-        "text": "Soc llicenciat en ciències polítiques i en antropologia social i cultural (ambdues carreres per la UNED) i doctor en sociologia (Universitat de València)."
+        "text": "Soc llicenciat en ciències polítiques i en antropologia social i cultural, ambdues llicenciatures per la UNED, i doctor en sociologia per la Universitat de València."
       },
       {
         "icon": "briefcase",
         "title": "Què he fet i on treballe?",
-        "text": "Vaig ser durant més de quinze anys professor de sociologia a la Universitat de València i director de la Institució Alfons el Magnànim de 2015 a 2024. Soc conservador de museu i gestor cultural. Vaig guanyar una plaça de funcionari de carrera i vaig triar tornar al Museu Valencià de la Il·lustració i de la Modernitat (1998-2015 i 2024-2026), però, pel que siga, els actuals responsables polítics em van canviar a la secció de \"logística i búsqueda de recursos culturals\" de l'àrea de cultura de la Diputació de València."
+        "text": "Soc gestor cultural. He treballat al Museu Valencià de la Il·lustració i de la Modernitat de 1998 a 2015 i de 2024 a 2026. Funcionari de carrera amb plaça de conservador de museu des de 2024, l'abril de 2026 em traslladaren a la secció de \"logística i búsqueda de recursos culturals\" de la Diputació de València. Vaig exercir durant més de quinze anys de professor de sociologia a la Universitat de València i de director de la Institució Alfons el Magnànim de 2015 a 2024."
       },
       {
         "icon": "heart",
@@ -150,7 +150,7 @@
   },
   "site": {
     "name": "Vicent Flor",
-    "tagline": "Escriptor i sociòleg valencià. Una mirada crítica i rigorosa sobre la nostra societat, la cultura i la identitat col·lectiva.",
+    "tagline": "Escriptor i sociòleg. Mirades crítiques, rigoroses i fins i tot iròniques sobre la societat, la cultura i les identitats col·lectives.",
     "email": "vicent.flor@gmail.com",
     "domain": "vicentflor.com",
     "socials": [
