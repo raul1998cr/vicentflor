@@ -2714,6 +2714,31 @@
                 "alt": "Vídeo de la trobada amb el grup de lectura de Quart de Poblet"
               }
             ]
+          },
+          {
+            "date": "01/02/2023",
+            "book": "El carrer de baix",
+            "tag": "València (l'Horta)",
+            "title": "Dialogant sobre *El carrer de baix* a la biblioteca Eduard Escalante de València",
+            "summary": "Trobada amb el primer club de lectura en valencià de la ciutat de València, a la biblioteca Eduard Escalante d'Abastos. El club està coordinat pel poeta Pere Císcar i la sessió per la sociòloga Pepa García.",
+            "photo": {
+              "src": "assets/img/actes/abastos-2023-1.webp",
+              "alt": "Trobada del club de lectura a la biblioteca Eduard Escalante d'Abastos"
+            },
+            "images": [
+              {
+                "src": "assets/img/actes/abastos-2023-1.webp",
+                "alt": "Trobada del club de lectura a la biblioteca Eduard Escalante d'Abastos"
+              },
+              {
+                "src": "assets/img/actes/abastos-2023-2.webp",
+                "alt": "Vicent Flor parla amb el club de lectura d'Abastos"
+              },
+              {
+                "src": "assets/img/actes/abastos-2023-3.webp",
+                "alt": "Vicent Flor i Pepa García al club de lectura d'Abastos"
+              }
+            ]
           }
         ]
       },
@@ -4138,8 +4163,9 @@
             "summary": "Finalista del XXVII Premi Joaquim Amat-Piniella (Manresa) amb Terres bàrbares, juntament amb Martí Domínguez i Montse Virgili. El guanyador es coneixerà el 24 de febrer de 2027.",
             "link_label": "Llegir la notícia a elDiario.es",
             "photo": {
-              "src": "assets/img/en-parlen/amat-piniella-2026.webp",
-              "alt": "Cartell dels finalistes del XXVII Premi Joaquim Amat-Piniella"
+              "src": "assets/img/en-parlen/amat-piniella-finalistes.webp",
+              "alt": "Martí Domínguez, Vicent Flor i Montse Virgili, finalistes del XXVII Premi Joaquim Amat-Piniella",
+              "fit": "contain"
             },
             "book": "Terres bàrbares"
           },
