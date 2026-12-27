@@ -2716,20 +2716,65 @@
             ]
           },
           {
+            "date": "12/02/2024",
+            "book": "El carrer de baix",
+            "tag": "València (l'Horta)",
+            "title": "Dialogant sobre *El carrer de baix* a l'EOI de Saïdia",
+            "summary": "Trobada amb el grup de valencià C2-1 de la professora Lola Valero de l'Escola Oficial d'Idiomes de Saïdia de València.",
+            "photo": {
+              "src": "assets/img/actes/eoi-saidia-2024-1.webp",
+              "alt": "Foto de grup amb l'alumnat de valencià C2-1 de l'EOI de Saïdia"
+            },
+            "images": [
+              {
+                "src": "assets/img/actes/eoi-saidia-2024-1.webp",
+                "alt": "Foto de grup amb l'alumnat de valencià C2-1 de l'EOI de Saïdia"
+              },
+              {
+                "src": "assets/img/actes/eoi-saidia-2024-2.webp",
+                "alt": "Fulla amb un missatge d'una lectora sobre El carrer de baix"
+              },
+              {
+                "src": "assets/img/actes/eoi-saidia-2024-3.webp",
+                "alt": "Fulla amb una opinió escrita a mà sobre la novel·la"
+              },
+              {
+                "src": "assets/img/actes/eoi-saidia-2024-4.webp",
+                "alt": "Fulla amb una opinió escrita a mà sobre la novel·la"
+              },
+              {
+                "src": "assets/img/actes/eoi-saidia-2024-5.webp",
+                "alt": "Fulla amb una opinió escrita a mà sobre la novel·la"
+              },
+              {
+                "src": "assets/img/actes/eoi-saidia-2024-6.webp",
+                "alt": "Fulla amb una opinió escrita a mà sobre la novel·la"
+              },
+              {
+                "src": "assets/img/actes/eoi-saidia-2024-7.webp",
+                "alt": "Fulla amb una opinió escrita a mà sobre la novel·la"
+              },
+              {
+                "src": "assets/img/actes/eoi-saidia-2024-8.webp",
+                "alt": "Núvol de paraules «Una paraula per a El carrer de baix»"
+              },
+              {
+                "src": "assets/img/actes/eoi-saidia-2024-9.webp",
+                "alt": "Foto de grup amb l'alumnat de l'EOI de Saïdia"
+              }
+            ]
+          },
+          {
             "date": "31/03/2023",
             "book": "El carrer de baix",
             "tag": "Alginet (la Ribera Alta)",
             "title": "Dialogant sobre *El carrer de baix* a Alginet",
             "summary": "Trobada amb el club de lectura d'Alginet, a la biblioteca pública municipal.",
             "photo": {
-              "src": "assets/img/actes/alginet-2023-1.webp",
-              "alt": "Vicent Flor a la biblioteca d'Alginet amb el cartell de «Llegim als pobles»"
+              "src": "assets/img/actes/alginet-2023-2.webp",
+              "alt": "Foto de grup amb el club de lectura d'Alginet"
             },
             "images": [
-              {
-                "src": "assets/img/actes/alginet-2023-1.webp",
-                "alt": "Vicent Flor a la biblioteca d'Alginet amb el cartell de «Llegim als pobles»"
-              },
               {
                 "src": "assets/img/actes/alginet-2023-2.webp",
                 "alt": "Foto de grup amb el club de lectura d'Alginet"
@@ -2743,16 +2788,20 @@
                 "alt": "Vicent Flor escrivint una dedicatòria a Alginet"
               },
               {
-                "src": "assets/img/actes/alginet-2023-5.webp",
-                "alt": "Cartell de «Llegim als pobles» a Alginet"
+                "src": "assets/img/actes/alginet-2023-1.webp",
+                "alt": "Vicent Flor a la biblioteca d'Alginet amb el cartell de «Llegim als pobles»"
+              },
+              {
+                "src": "assets/img/actes/alginet-2023-7.webp",
+                "alt": "Entrada de la Biblioteca Municipal d'Alginet"
               },
               {
                 "src": "assets/img/actes/alginet-2023-6.webp",
                 "alt": "Cartell de l'acte a la porta de la biblioteca d'Alginet"
               },
               {
-                "src": "assets/img/actes/alginet-2023-7.webp",
-                "alt": "Entrada de la Biblioteca Municipal d'Alginet"
+                "src": "assets/img/actes/alginet-2023-5.webp",
+                "alt": "Cartell de «Llegim als pobles» a Alginet"
               }
             ]
           },
