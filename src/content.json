@@ -2971,6 +2971,20 @@
         }
       },
       {
+        "type": "Capítol de llibre",
+        "title": "El país imaginat i el país real: la societat valenciana en temps d’incerteses",
+        "venue": "País Valencià, present i futur",
+        "year": "2021",
+        "url": "https://www.editorialafers.cat/fr/els-llibres-del-contemporani/523-pais-valencia-present-i-futur-9788418618185.html",
+        "color": "green",
+        "editors": "Gustau Muñoz i Vicent Olmos (eds.). Afers",
+        "photo": {
+          "src": "assets/img/investigacio/pais-valencia-present-futur.webp",
+          "alt": "Coberta de País Valencià, present i futur",
+          "fit": "contain"
+        }
+      },
+      {
         "type": "Article de revista",
         "title": "La cultura com a pont entre Catalunya i el País Valencià",
         "venue": "Política & prosa, núm. 26",
@@ -2998,6 +3012,19 @@
       },
       {
         "type": "Article de revista",
+        "title": "Ministry of Cultural Re-Centralisation? Spanish cultural policy, from autonomous decentralization to Madrid's promotion of hegemonic cultural capital (1980-2020) (amb Joaquim Rius i Arturo Rubio)",
+        "venue": "The Journal of Arts Management, Law, and Society, vol. 51, núm. 1",
+        "year": "2020",
+        "url": "https://doi.org/10.1080/10632921.2020.1851838",
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/journal-arts-management.webp",
+          "alt": "The Journal of Arts Management, Law, and Society",
+          "fit": "contain"
+        }
+      },
+      {
+        "type": "Article de revista",
         "title": "Els reptes de la cultura com a professió",
         "venue": "Futura, núm. 36",
         "year": "2019",
@@ -3020,6 +3047,32 @@
           "src": "assets/img/investigacio/valencians-poble-europa.webp",
           "alt": "Coberta d'Els valencians, poble d'Europa",
           "fit": "contain"
+        }
+      },
+      {
+        "type": "Capítol de llibre",
+        "title": "La fractura horitzontal: una aproximació sociològica a les relacions entre Alacant i València",
+        "venue": "Identitat(s) a la cruïlla. Valencianitat i reptes territorials",
+        "year": "2019",
+        "url": "https://www.editorialafers.cat/ca/els-llibres-del-contemporani/462-identitats-a-la-cruilla-valencianitat-i-reptes-territorials-9788416260737.html",
+        "color": "green",
+        "editors": "Antoni Martínez i Bernat (ed.). Afers",
+        "photo": {
+          "src": "assets/img/investigacio/identitats-a-la-cruilla.webp",
+          "alt": "Coberta de Identitat(s) a la cruïlla",
+          "fit": "contain"
+        }
+      },
+      {
+        "type": "Article de revista",
+        "title": "The dark side of cultural policy: economic and political instrumentalisation, white elephants, and corruption in Valencian cultural institutions (amb Joaquim Rius i Gil-Manuel Hernàndez)",
+        "venue": "International Journal of Cultural Policy, vol. 25, núm. 3",
+        "year": "2019",
+        "url": "https://doi.org/10.1080/10286632.2017.1296434",
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/muvim-elefant-gris.webp",
+          "alt": "Edifici del MuVIM"
         }
       },
       {
@@ -3184,6 +3237,18 @@
           "src": "assets/img/investigacio/nacio-i-identitats.webp",
           "alt": "Portada: Nació i identitats. Pensar el País Valencià",
           "fit": "contain"
+        }
+      },
+      {
+        "type": "Article de revista",
+        "title": "Fare la Spagna dalla periferia. L'anticatalanismo e la regione valenzana",
+        "venue": "Nazioni e regioni. Studi e ricerche sulla comunità immaginata, núm. 1",
+        "year": "2013",
+        "url": "https://ojs.uniba.it/index.php/nazionieregioni/article/view/1645",
+        "color": "blue",
+        "photo": {
+          "src": "assets/img/investigacio/nazioni-regioni-manifestacio.webp",
+          "alt": "Manifestació amb senyeres a València"
         }
       },
       {
