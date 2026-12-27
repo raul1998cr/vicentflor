@@ -667,15 +667,6 @@
         "note": "Anàlisi social (#capaltard)",
         "items": [
           {
-            "date": "26/12/2026",
-            "tag": "elDiario.es",
-            "title": "Mitificar Almela i Vives",
-            "url": "https://www.eldiario.es/comunitat-valenciana/opinion/mitificar-almela-i-vives_129_13760185.html",
-            "summary": "Fou un dels principals instigadors de la campanya contra Joan Fuster de 1963 i el camisa vieja Rincón de Orellano l’exaltà com a cronista i fill predilecte de València",
-            "photo": "https://static.eldiario.es/clip/f9060133-1af7-48a0-ad9f-19a613057dcf_facebook-aspect-ratio-1200-675_default_0_x367y792.jpg",
-            "series": "capaltard"
-          },
-          {
             "date": "03/12/2026",
             "tag": "elDiario.es",
             "title": "Alacant i València, d’esquena",
@@ -794,6 +785,15 @@
         "series": "colpcultural",
         "note": "Anàlisi cultural (#colpcultural)",
         "items": [
+          {
+            "date": "26/12/2026",
+            "tag": "elDiario.es",
+            "title": "Mitificar Almela i Vives",
+            "url": "https://www.eldiario.es/comunitat-valenciana/opinion/mitificar-almela-i-vives_129_13760185.html",
+            "summary": "Fou un dels principals instigadors de la campanya contra Joan Fuster de 1963 i el camisa vieja Rincón de Orellano l’exaltà com a cronista i fill predilecte de València",
+            "photo": "https://static.eldiario.es/clip/f9060133-1af7-48a0-ad9f-19a613057dcf_facebook-aspect-ratio-1200-675_default_0_x367y792.jpg",
+            "series": "colpcultural"
+          },
           {
             "date": "27/11/2026",
             "tag": "elDiario.es",
