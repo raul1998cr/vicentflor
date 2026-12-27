@@ -2716,6 +2716,47 @@
             ]
           },
           {
+            "date": "31/03/2023",
+            "book": "El carrer de baix",
+            "tag": "Alginet (la Ribera Alta)",
+            "title": "Dialogant sobre *El carrer de baix* a Alginet",
+            "summary": "Trobada amb el club de lectura d'Alginet, a la biblioteca pública municipal.",
+            "photo": {
+              "src": "assets/img/actes/alginet-2023-1.webp",
+              "alt": "Vicent Flor a la biblioteca d'Alginet amb el cartell de «Llegim als pobles»"
+            },
+            "images": [
+              {
+                "src": "assets/img/actes/alginet-2023-1.webp",
+                "alt": "Vicent Flor a la biblioteca d'Alginet amb el cartell de «Llegim als pobles»"
+              },
+              {
+                "src": "assets/img/actes/alginet-2023-2.webp",
+                "alt": "Foto de grup amb el club de lectura d'Alginet"
+              },
+              {
+                "src": "assets/img/actes/alginet-2023-3.webp",
+                "alt": "Vicent Flor conversant amb lectors del club d'Alginet"
+              },
+              {
+                "src": "assets/img/actes/alginet-2023-4.webp",
+                "alt": "Vicent Flor escrivint una dedicatòria a Alginet"
+              },
+              {
+                "src": "assets/img/actes/alginet-2023-5.webp",
+                "alt": "Cartell de «Llegim als pobles» a Alginet"
+              },
+              {
+                "src": "assets/img/actes/alginet-2023-6.webp",
+                "alt": "Cartell de l'acte a la porta de la biblioteca d'Alginet"
+              },
+              {
+                "src": "assets/img/actes/alginet-2023-7.webp",
+                "alt": "Entrada de la Biblioteca Municipal d'Alginet"
+              }
+            ]
+          },
+          {
             "date": "01/02/2023",
             "book": "El carrer de baix",
             "tag": "València (l'Horta)",
@@ -2737,6 +2778,24 @@
               {
                 "src": "assets/img/actes/abastos-2023-3.webp",
                 "alt": "Vicent Flor i Pepa García al club de lectura d'Abastos"
+              }
+            ]
+          },
+          {
+            "date": "25/05/2022",
+            "book": "El carrer de baix",
+            "tag": "Xirivella (l'Horta Oest)",
+            "title": "Dialogant sobre *El carrer de baix* a Xirivella",
+            "summary": "Trobada amb el club de lectura en valencià de Xirivella, a la biblioteca pública central.",
+            "photo": {
+              "src": "assets/img/actes/xirivella-2022.webp",
+              "alt": "Cartell del club de lectura en valencià de Xirivella",
+              "fit": "contain"
+            },
+            "images": [
+              {
+                "src": "assets/img/actes/xirivella-2022.webp",
+                "alt": "Cartell del club de lectura en valencià de Xirivella"
               }
             ]
           }
