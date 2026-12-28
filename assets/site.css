@@ -267,3 +267,5 @@ mark.hl { background: #fed7aa; color: inherit; border-radius: 2px; padding: 0 1p
 @media (min-width: 768px) { article:has(.entry-body) .entry-photo { align-self: flex-start; height: 15rem; min-height: 0; } }
 
 .scroll-mt-24 { scroll-margin-top: 6rem; }
+
+@media (min-width:768px){ article:has(.entry-gallery > a:nth-child(7)) .entry-photo { align-self:flex-start; height:20rem; min-height:0; } }

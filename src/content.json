@@ -2832,6 +2832,92 @@
             ]
           },
           {
+            "date": "24/04/2023",
+            "book": "El carrer de baix",
+            "tag": "Dénia (la Marina Alta)",
+            "title": "Dialogant sobre *El carrer de baix* a l'Institut Roc Chabás de Dénia",
+            "summary": "Trobada amb professorat a l'Institut Roc Chabás de Dénia. Organitzat per Herme Femenia.",
+            "photo": {
+              "src": "assets/img/actes/denia-roc-chabas-2023.webp",
+              "alt": "Vicent Flor amb el professorat de l'Institut Roc Chabás de Dénia"
+            },
+            "images": [
+              {
+                "src": "assets/img/actes/denia-roc-chabas-2023.webp",
+                "alt": "Vicent Flor amb el professorat de l'Institut Roc Chabás de Dénia"
+              }
+            ]
+          },
+          {
+            "date": "23/04/2023",
+            "book": "El carrer de baix",
+            "tag": "Sella (la Marina Baixa)",
+            "title": "Dialogant sobre *El carrer de baix* a Sella",
+            "summary": "Trobada amb el club de lectura #Tastallibres de Sella amb motiu del dia de Sant Jordi. Fotografies de Jordi Tormo.",
+            "photo": {
+              "src": "assets/img/actes/sella-2023-1.webp",
+              "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+            },
+            "images": [
+              {
+                "src": "assets/img/actes/sella-2023-1.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-2.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-3.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-4.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-5.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-6.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-7.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-8.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-9.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-10.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-11.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-12.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-13.webp",
+                "alt": "Club de lectura #Tastallibres de Sella amb Vicent Flor. Foto de Jordi Tormo"
+              },
+              {
+                "src": "assets/img/actes/sella-2023-14.webp",
+                "alt": "Cartell del club de lectura #Tastallibres de Sella"
+              }
+            ]
+          },
+          {
             "date": "31/03/2023",
             "book": "El carrer de baix",
             "tag": "Alginet (la Ribera Alta)",
@@ -2873,6 +2959,24 @@
             ]
           },
           {
+            "date": "09/03/2023",
+            "book": "El carrer de baix",
+            "tag": "En línia",
+            "title": "Dialogant en línia sobre *El carrer de baix* amb catalans i valencians al Regne Unit",
+            "summary": "Trobada virtual amb catalans i valencians residents al Regne Unit.",
+            "photo": {
+              "src": "assets/img/actes/catalans-uk-2023.webp",
+              "alt": "Cartell del club de lectura de Catalans UK i Valencians UK",
+              "fit": "contain"
+            },
+            "images": [
+              {
+                "src": "assets/img/actes/catalans-uk-2023.webp",
+                "alt": "Cartell del club de lectura de Catalans UK i Valencians UK"
+              }
+            ]
+          },
+          {
             "date": "01/02/2023",
             "book": "El carrer de baix",
             "tag": "València (l'Horta)",
@@ -2894,6 +2998,35 @@
               {
                 "src": "assets/img/actes/abastos-2023-3.webp",
                 "alt": "Vicent Flor i Pepa García al club de lectura d'Abastos"
+              }
+            ]
+          },
+          {
+            "date": "29/11/2022",
+            "book": "El carrer de baix",
+            "tag": "València (l'Horta)",
+            "title": "Dialogant sobre *El carrer de baix* a la biblioteca Clara Santiró de València",
+            "summary": "Trobada amb el club de lectura de la biblioteca Clara Santiró, al barri de Sant Marcel·lí. Organitzada per les bibliotecàries.",
+            "photo": {
+              "src": "assets/img/actes/sant-marcelli-2022-1.webp",
+              "alt": "Club de lectura de la biblioteca Clara Santiró de Sant Marcel·lí amb Vicent Flor"
+            },
+            "images": [
+              {
+                "src": "assets/img/actes/sant-marcelli-2022-1.webp",
+                "alt": "Club de lectura de la biblioteca Clara Santiró de Sant Marcel·lí amb Vicent Flor"
+              },
+              {
+                "src": "assets/img/actes/sant-marcelli-2022-2.webp",
+                "alt": "Club de lectura de la biblioteca Clara Santiró de Sant Marcel·lí amb Vicent Flor"
+              },
+              {
+                "src": "assets/img/actes/sant-marcelli-2022-3.webp",
+                "alt": "Cartell del club de lectura sobre El carrer de baix a la biblioteca Clara Santiró"
+              },
+              {
+                "src": "assets/img/actes/sant-marcelli-2022-4.webp",
+                "alt": "Cartell del club de lectura sobre El carrer de baix a la biblioteca Clara Santiró"
               }
             ]
           },
