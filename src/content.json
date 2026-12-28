@@ -4347,12 +4347,24 @@
   },
   "premis": {
     "title": "Premis",
-    "intro": "Premis i reconeixements a l'obra de Vicent Flor",
+    "intro": "Premis, reconeixements i llistes de l'obra de Vicent Flor",
     "sections": [
       {
         "id": "premis",
         "title": "Premis",
         "items": [
+          {
+            "date": "2026",
+            "book": "Terres bàrbares",
+            "title": "*Terres bàrbares* entre els trenta llibres imprescindibles del 2026",
+            "url": "https://www.eltemps.cat/article/68425/trenta-llibres-imprescindibles-del-2026",
+            "summary": "Trenta títols originals en llengua catalana que han sacsejat el panorama editorial de Catalunya, Balears i el País Valencià el 2026, segons la revista El Temps i els periodistes Àlex Mlian i Xavier Aliaga.",
+            "link_label": "Llegir l'article a El Temps",
+            "photo": {
+              "src": "assets/img/en-parlen/eltemps-trenta-llibres-2026.webp",
+              "alt": "Prestatges de llibreria amb novetats en català"
+            }
+          },
           {
             "date": "2026",
             "title": "Finalista Premi Joaquim Amat-Piniella",
