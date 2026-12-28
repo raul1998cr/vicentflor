@@ -2302,12 +2302,25 @@
             "tag": "Alacant (l'Alacantí)",
             "title": "Presentació de *Terres bàrbares* a Alacant",
             "url": "",
-            "summary": "Llibreria 80 Mundos. Amb ACPV Alacant i Marinela Garcia.",
-            "photo": {
-              "src": "assets/img/llibre-terres-barbares.webp",
-              "alt": "Coberta de Terres bàrbares",
-              "fit": "contain"
-            }
+            "summary": "Presentació a la Llibreria 80 Mundos. Organitzat per ACPV Alacant i amb Marinela Garcia.",
+            "images": [
+              {
+                "src": "assets/img/actes/alacant-2026-1.webp",
+                "alt": "Públic a la presentació de Terres bàrbares a la Llibreria 80 Mundos d'Alacant"
+              },
+              {
+                "src": "assets/img/actes/alacant-2026-2.webp",
+                "alt": "Vicent Flor i Marinela Garcia durant la presentació a Alacant"
+              },
+              {
+                "src": "assets/img/actes/alacant-2026-3.webp",
+                "alt": "Un lector amb Terres bàrbares a la presentació d'Alacant"
+              },
+              {
+                "src": "assets/img/actes/alacant-2026-4.webp",
+                "alt": "Cartell de la presentació de Terres bàrbares a Alacant"
+              }
+            ]
           },
           {
             "book": "Terres bàrbares",
