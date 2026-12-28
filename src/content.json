@@ -2238,7 +2238,7 @@
           {
             "book": "Contra la llengua dels valencians",
             "date": "17/10/2026",
-            "tag": "la Vall de Gallinera (la Marina Alta)",
+            "tag": "La Vall de Gallinera (la Marina Alta)",
             "title": "Presentació de *Contra la llengua dels valencians* a la Vall de Gallinera",
             "url": "",
             "summary": "Presentació a l'Ajuntament de la Vall de Gallinera. Amb Joaquim Martínez Adam.",
@@ -2258,17 +2258,43 @@
             ]
           },
           {
+            "book": "Contra la llengua dels valencians",
+            "date": "08/10/2026",
+            "tag": "Pedreguer (la Marina Alta)",
+            "title": "Presentació de *Contra la llengua dels valencians* a Pedreguer",
+            "url": "",
+            "summary": "Debat sobre el llibre a la Casa Municipal de Cultura de Pedreguer.",
+            "photo": {
+              "src": "assets/img/actes/pedreguer-2026-cartell.webp",
+              "alt": "Cartell del debat sobre Contra la llengua dels valencians a Pedreguer",
+              "fit": "contain"
+            }
+          },
+          {
             "book": "Terres bàrbares",
             "date": "25/09/2026",
             "tag": "Ondara (la Marina Alta)",
             "title": "Presentació de *Terres bàrbares* a Ondara",
-            "url": "",
-            "summary": "Cal Gallinero. Amb Associació Ocell i Joanba Martí.",
-            "photo": {
-              "src": "assets/img/llibre-terres-barbares.webp",
-              "alt": "Coberta de Terres bàrbares",
-              "fit": "contain"
-            }
+            "url": "https://laveu.ondara.org/2026/09/28/lescriptor-vicent-flor-torna-de-nou-a-ondara-per-a-presentar-el-seu-darrer-treball/",
+            "summary": "Presentació a Cal Gallinero. Organitzat per l'Associació Ocell i amb Joanba Martí.",
+            "images": [
+              {
+                "src": "assets/img/actes/ondara-2026-1.webp",
+                "alt": "Públic a la presentació de Terres bàrbares a Cal Gallinero, Ondara"
+              },
+              {
+                "src": "assets/img/actes/ondara-2026-2.webp",
+                "alt": "Vicent Flor i Joanba Martí durant la presentació a Ondara"
+              },
+              {
+                "src": "assets/img/actes/ondara-2026-3.webp",
+                "alt": "Vicent Flor i Joanba Martí a Cal Gallinero"
+              },
+              {
+                "src": "assets/img/actes/ondara-2026-4.webp",
+                "alt": "Cartell de la presentació de Terres bàrbares a Ondara"
+              }
+            ]
           },
           {
             "book": "Terres bàrbares",
