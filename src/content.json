@@ -2213,7 +2213,7 @@
             "tag": "Silla (l'Horta Sud)",
             "title": "Presentació de *Terres bàrbares* a Silla",
             "url": "",
-            "summary": "Presentació de la novel·la a la Biblioteca Pública Xelo Carbonell i Company de Silla, dins de la 36a Setmana de les Lletres Valencianes.",
+            "summary": "Presentació a la Biblioteca Pública Xelo Carbonell i Company de Silla, dins de la 36a Setmana de les Lletres Valencianes. Amb Benjamí Doménech.",
             "images": [
               {
                 "src": "assets/img/actes/silla-2026-presentacio.webp",
@@ -2226,6 +2226,28 @@
               {
                 "src": "assets/img/actes/silla-2026-anunci.webp",
                 "alt": "Anunci de la presentació de Terres bàrbares a la Biblioteca Pública Xelo Carbonell i Company"
+              }
+            ]
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "17/10/2026",
+            "tag": "la Vall de Gallinera (la Marina Alta)",
+            "title": "Presentació de *Contra la llengua dels valencians* a la Vall de Gallinera",
+            "url": "",
+            "summary": "Presentació a l'Ajuntament de la Vall de Gallinera. Amb Joaquim Martínez Adam.",
+            "images": [
+              {
+                "src": "assets/img/actes/vall-de-gallinera-2026-1.webp",
+                "alt": "Públic a la presentació de Contra la llengua dels valencians a la Vall de Gallinera"
+              },
+              {
+                "src": "assets/img/actes/vall-de-gallinera-2026-2.webp",
+                "alt": "Vicent Flor i Joaquim Martínez Adam durant la presentació a la Vall de Gallinera"
+              },
+              {
+                "src": "assets/img/actes/vall-de-gallinera-2026-3.webp",
+                "alt": "Cartell de la presentació de Contra la llengua dels valencians a la Vall de Gallinera"
               }
             ]
           },
@@ -3019,7 +3041,7 @@
         "color": "blue",
         "photo": {
           "src": "assets/img/investigacio/journal-arts-management.webp",
-          "alt": "Revista de Taylor & Francis",
+          "alt": "The Journal of Arts Management, Law, and Society",
           "fit": "contain"
         }
       },
@@ -3071,8 +3093,9 @@
         "url": "https://doi.org/10.1080/10286632.2017.1296434",
         "color": "blue",
         "photo": {
-          "src": "assets/img/investigacio/muvim-elefant-gris.webp",
-          "alt": "Edifici del MuVIM"
+          "src": "assets/img/investigacio/international-journal-cultural-policy.webp",
+          "alt": "International Journal of Cultural Policy",
+          "fit": "contain"
         }
       },
       {
