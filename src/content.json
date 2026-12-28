@@ -3019,7 +3019,7 @@
         "color": "blue",
         "photo": {
           "src": "assets/img/investigacio/journal-arts-management.webp",
-          "alt": "The Journal of Arts Management, Law, and Society",
+          "alt": "Revista de Taylor & Francis",
           "fit": "contain"
         }
       },
@@ -3247,8 +3247,9 @@
         "url": "https://ojs.uniba.it/index.php/nazionieregioni/article/view/1645",
         "color": "blue",
         "photo": {
-          "src": "assets/img/investigacio/nazioni-regioni-manifestacio.webp",
-          "alt": "Manifestació amb senyeres a València"
+          "src": "assets/img/investigacio/nazioni-regioni-logo.webp",
+          "alt": "Nazioni e regioni",
+          "fit": "contain"
         }
       },
       {
