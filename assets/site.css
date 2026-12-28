@@ -265,3 +265,5 @@ mark.hl { background: #fed7aa; color: inherit; border-radius: 2px; padding: 0 1p
 .entry-body-text { margin-top: .75rem; font-size: .9375rem; line-height: 1.65; color: #404040; }
 .entry-body-text p + p { margin-top: .75rem; }
 @media (min-width: 768px) { article:has(.entry-body) .entry-photo { align-self: flex-start; height: 15rem; min-height: 0; } }
+
+.scroll-mt-24 { scroll-margin-top: 6rem; }

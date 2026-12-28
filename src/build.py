@@ -368,8 +368,9 @@ def books():
             if b.get("award"):
                 tags += f'<span class="px-3 py-1 bg-orange-100 text-orange-700 text-xs font-bold rounded-full border border-orange-300 uppercase tracking-wider flex items-center gap-1.5 shadow-sm">{icon("award", 14, "text-orange-600")}{e(b["award"])}</span>'
             sub = f'<p class="text-xl text-neutral-500 italic font-light">{e(b["subtitle"])}</p>' if b.get("subtitle") else ""
+            bid = f' id="{e(b["id"])}"' if b.get("id") else ""
             cards.append(f'''
-<div class="flex flex-col {row} gap-8 items-stretch bg-white rounded-2xl shadow-sm border border-neutral-200 hover:shadow-xl transition-all duration-500 overflow-hidden group" data-reveal>
+<div{bid} class="flex flex-col {row} gap-8 items-stretch scroll-mt-24 bg-white rounded-2xl shadow-sm border border-neutral-200 hover:shadow-xl transition-all duration-500 overflow-hidden group" data-reveal>
   <div class="w-full md:w-1/3 relative bg-neutral-50 flex items-center justify-center p-8 min-h-[400px]">
     <div class="relative w-60 md:w-72 shadow-2xl transform transition-transform duration-500 group-hover:scale-105">
       <img src="/{b["cover"]}" alt="{e(b["title"])}" class="w-full h-auto object-cover rounded-sm shadow-lg border border-neutral-200" loading="lazy">
