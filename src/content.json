@@ -1437,6 +1437,18 @@
             }
           },
           {
+            "book": "Terres bàrbares",
+            "date": "17/04/2026",
+            "tag": "La Vanguardia",
+            "title": "«Un Sant Jordi metacomputacional», per Julià Guillamon",
+            "url": "https://www.lavanguardia.com/cultura/culturas/20260417/11512992/sant-jordi-metacomputacional.html",
+            "summary": "*Terres bàrbares* en l’especial Sant Jordi del diari La Vanguardia, a càrrec de l’escriptor Julià Guillamon.",
+            "photo": {
+              "src": "assets/img/en-parlen/lavanguardia-sant-jordi-2026.webp",
+              "alt": "Retrats d’autors a l’especial Sant Jordi de La Vanguardia"
+            }
+          },
+          {
             "book": "Contra la llengua dels valencians",
             "date": "16/04/2026",
             "tag": "Revista de Llengua i Dret",
@@ -2338,26 +2350,68 @@
             "date": "11/06/2026",
             "tag": "Ontinyent (la Vall d'Albaida)",
             "title": "Presentació de *Terres bàrbares* a Ontinyent",
-            "url": "",
-            "summary": "Amb ACPV Vall d’Albaida i Francesc Mompó.",
-            "photo": {
-              "src": "assets/img/llibre-terres-barbares.webp",
-              "alt": "Coberta de Terres bàrbares",
-              "fit": "contain"
-            }
+            "url": "https://www.instagram.com/p/DZexzmjjRpj/",
+            "summary": "Presentació a la Fundació Caixa Ontinyent. Organitzat per ACPV de la Vall d'Albaida i amb l'escriptor Francesc Mompó.",
+            "images": [
+              {
+                "src": "assets/img/actes/ontinyent-2026-1.webp",
+                "alt": "Públic a la presentació de Terres bàrbares a la Fundació Caixa Ontinyent"
+              },
+              {
+                "src": "assets/img/actes/ontinyent-2026-2.webp",
+                "alt": "Vicent Flor i Francesc Mompó durant la presentació a Ontinyent"
+              },
+              {
+                "src": "assets/img/actes/ontinyent-2026-3.webp",
+                "alt": "Vista de la sala durant la presentació d'Ontinyent"
+              },
+              {
+                "src": "assets/img/actes/ontinyent-2026-4.webp",
+                "alt": "Vicent Flor signant llibres a Ontinyent"
+              },
+              {
+                "src": "assets/img/actes/ontinyent-2026-5.webp",
+                "alt": "Un lector amb Vicent Flor mentre signa Terres bàrbares a Ontinyent"
+              },
+              {
+                "src": "assets/img/actes/ontinyent-2026-6.webp",
+                "alt": "Vicent Flor parlant a la presentació d'Ontinyent"
+              },
+              {
+                "src": "assets/img/actes/ontinyent-2026-7.webp",
+                "alt": "Cartell de la presentació de Terres bàrbares a Ontinyent"
+              }
+            ]
           },
           {
             "book": "Contra la llengua dels valencians",
             "date": "04/06/2026",
             "tag": "Benicarló (el Baix Maestrat)",
             "title": "Presentació de *Contra la llengua dels valencians* a Benicarló",
-            "url": "",
-            "summary": "Amb ACV Tirant lo Blanc i Joan Raül Burriel.",
-            "photo": {
-              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
-              "alt": "Coberta de Contra la llengua dels valencians",
-              "fit": "contain"
-            }
+            "url": "https://diaridelmaestrat.com/benicarlo-acull-dijous-la-presentacio-del-llibre-de-vicent-flor-sobre-el-conflicte-linguistic-valencia/",
+            "summary": "Presentació a l'Edifici Gòtic. Organitzat per l'ACV Tirant Lo Blanc en col·laboració amb La Feram i Compromís Benicarló i amb Joan Raül Burriel Calvet i el regidor Jordi Maura.",
+            "images": [
+              {
+                "src": "assets/img/actes/benicarlo-2026-1.webp",
+                "alt": "Vicent Flor signant llibres a Benicarló"
+              },
+              {
+                "src": "assets/img/actes/benicarlo-2026-2.webp",
+                "alt": "Públic a la presentació a l'Edifici Gòtic de Benicarló"
+              },
+              {
+                "src": "assets/img/actes/benicarlo-2026-3.webp",
+                "alt": "Joan Raül Burriel i Vicent Flor durant la presentació a Benicarló"
+              },
+              {
+                "src": "assets/img/actes/benicarlo-2026-4.webp",
+                "alt": "La taula de la presentació de Contra la llengua dels valencians a Benicarló"
+              },
+              {
+                "src": "assets/img/actes/benicarlo-2026-5.webp",
+                "alt": "Cartell de la presentació de Contra la llengua dels valencians a Benicarló"
+              }
+            ]
           },
           {
             "book": "Terres bàrbares",
@@ -2397,6 +2451,28 @@
               "alt": "Coberta de Contra la llengua dels valencians",
               "fit": "contain"
             }
+          },
+          {
+            "book": "Terres bàrbares",
+            "date": "23/04/2026",
+            "tag": "Barcelona (el Barcelonès)",
+            "title": "Signatura de llibres a Sant Jordi a Barcelona",
+            "url": "https://www.vilaweb.cat/noticies/on-signaran-autors-sant-jordi-2026/",
+            "summary": "Signatura de llibres i trobada amb els lectors a les llibreries Esplai Llibres, El Corte Inglés, FNAC i Llibreria Libelista.",
+            "images": [
+              {
+                "src": "assets/img/actes/sant-jordi-bcn-2026-1.webp",
+                "alt": "Vicent Flor signant a la FNAC per Sant Jordi"
+              },
+              {
+                "src": "assets/img/actes/sant-jordi-bcn-2026-2.webp",
+                "alt": "Vicent Flor amb Terres bàrbares a la parada d'Esplai Llibres"
+              },
+              {
+                "src": "assets/img/actes/sant-jordi-bcn-2026-3.webp",
+                "alt": "Cartell de les signatures de Vicent Flor per Sant Jordi 2026"
+              }
+            ]
           },
           {
             "book": "Terres bàrbares",
