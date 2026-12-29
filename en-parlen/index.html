@@ -18,8 +18,8 @@
 <link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/styles.css?v=202612290657">
-<link rel="stylesheet" href="/assets/site.css?v=202612290657">
+<link rel="stylesheet" href="/assets/styles.css?v=202612290858">
+<link rel="stylesheet" href="/assets/site.css?v=202612290858">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Vicent Flor", "url": "https://vicentflor.com/", "email": "mailto:vicent.flor@gmail.com", "jobTitle": "Escriptor i sociòleg", "birthPlace": "València", "sameAs": ["https://bsky.app/profile/vicentflor.bsky.social", "https://www.linkedin.com/in/vicent-flor-a7b7a425/", "https://www.facebook.com/vicentflor/", "https://www.instagram.com/vicent.flor/"]}</script>
 </head>
@@ -763,12 +763,13 @@
   </div>
 </section>
 <section id="lectors" data-article-section>
-  <div class="flex items-center gap-4 mb-8 border-b border-neutral-200 pb-4" data-reveal>
-    <svg width="28" height="28" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>
-    <h2 class="text-3xl font-bold text-neutral-900 tracking-tight uppercase">Els lectors</h2>
+  <div class="flex flex-wrap items-end gap-x-6 gap-y-3 mb-8 border-b border-neutral-200 pb-4" data-reveal>
+    <div class="flex items-center gap-4"><svg width="28" height="28" class="text-orange-500" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>
+    <h2 class="text-3xl font-bold text-neutral-900 tracking-tight uppercase">Els lectors</h2></div>
+    <div class="book-chips" role="group" aria-label="Filtra per llibre"><button type="button" class="book-chip is-active" data-book-filter="">Tots</button><button type="button" class="book-chip" data-book-filter="terres barbares">Terres bàrbares</button><button type="button" class="book-chip" data-book-filter="contra la llengua dels valencians">Contra la llengua dels valencians</button><button type="button" class="book-chip" data-book-filter="el carrer de baix">El carrer de baix</button><button type="button" class="book-chip" data-book-filter="noves glories a espanya">Noves glòries a Espanya</button><button type="button" class="book-chip" data-book-filter="nosaltres som el valencia">Nosaltres som el València</button><button type="button" class="book-chip" data-book-filter="societat anonima">Societat anònima</button></div>
   </div>
   <p class="text-neutral-500 -mt-4 mb-8">Valoracions i comentaris dels lectors a Goodreads.</p>
-  <div class="flex flex-col gap-6">
+  <div class="flex flex-col gap-6" data-book-list data-keep-order data-empty="Encara no hi ha comentaris de lectors d’aquest llibre.">
 <article class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group border border-neutral-100" data-reveal data-book="terres barbares" data-sort="00000000">
   <div class="p-6 md:p-8">
     <div class="flex flex-wrap items-center gap-4 mb-3 text-sm text-neutral-500">
@@ -1183,6 +1184,6 @@
   </div>
 </footer>
 </div>
-<script src="/assets/main.js?v=202612290657" defer></script>
+<script src="/assets/main.js?v=202612290858" defer></script>
 </body>
 </html>

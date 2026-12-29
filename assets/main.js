@@ -116,7 +116,7 @@
     function apply(book) {
       chips.forEach(function (c) { c.classList.toggle('is-active', c.dataset.bookFilter === book); });
       var shown = book ? cards.filter(function (c) { return c.dataset.book === book; })
-        .sort(function (a, b) { return (b.dataset.sort || '').localeCompare(a.dataset.sort || ''); }) : cards;
+        .sort(function (a, b) { return list.hasAttribute('data-keep-order') ? 0 : (b.dataset.sort || '').localeCompare(a.dataset.sort || ''); }) : cards;
       cards.forEach(function (c) { c.hidden = shown.indexOf(c) < 0; });
       shown.forEach(function (c) { list.appendChild(c); });
       var note = list.querySelector('.book-empty');

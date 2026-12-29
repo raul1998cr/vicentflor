@@ -2201,7 +2201,18 @@
             "height": 1150,
             "alt": "Captura del comentari de Colton Walworth sobre Nosaltres som el València a Goodreads"
           }
-        ]
+        ],
+        "book_filter": [
+          "Terres bàrbares",
+          "Contra la llengua dels valencians",
+          "El carrer de baix",
+          "Noves glòries a Espanya",
+          "Nosaltres som el València",
+          "Societat anònima"
+        ],
+        "filter_all": "Tots",
+        "filter_empty": "Encara no hi ha comentaris de lectors d’aquest llibre.",
+        "keep_order": true
       }
     ]
   },
