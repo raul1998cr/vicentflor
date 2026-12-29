@@ -462,6 +462,8 @@ def entry_card(a, topics=None):
     more = ""
     if a.get("link_label"):
         more = f'\n    <p class="mt-3 text-sm"><a href="{e(a["url"])}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-medium text-orange-600 hover:text-orange-700 hover:underline">{e(a["link_label"])}{icon("arrow-right", 16, "ml-1")}</a></p>'
+    for l in a.get("links", []):
+        more += f'\n    <p class="mt-2 text-sm"><a href="{e(l["url"])}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-medium text-orange-600 hover:text-orange-700 hover:underline">{e(l["label"])}{icon("arrow-right", 16, "ml-1")}</a></p>'
     chips = ""
     if a.get("url"):
         title_html = f'<a {ext(a["url"])} class="outline-none focus:ring-2 focus:ring-amber-500 rounded-sm hover:underline decoration-amber-700 underline-offset-4 cursor-pointer">{rich(a["title"])}</a>'

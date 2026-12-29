@@ -4620,42 +4620,66 @@
         "title": "Premis",
         "items": [
           {
-            "date": "2026",
+            "date": "28/12/2026",
             "book": "Terres bàrbares",
             "title": "*Terres bàrbares* entre els trenta llibres imprescindibles del 2026",
             "url": "https://www.eltemps.cat/article/68425/trenta-llibres-imprescindibles-del-2026",
-            "summary": "Trenta títols originals en llengua catalana que han sacsejat el panorama editorial de Catalunya, Balears i el País Valencià el 2026, segons la revista El Temps i els periodistes Àlex Mlian i Xavier Aliaga.",
-            "link_label": "Llegir l'article a El Temps",
+            "summary": "Trenta títols originals en llengua catalana que han sacsejat el panorama editorial de Catalunya, Balears i el País Valencià el 2026, segons la revista El Temps i els periodistes Àlex Milian i Xavier Aliaga.",
             "photo": {
               "src": "assets/img/en-parlen/eltemps-trenta-llibres-2026.webp",
               "alt": "Prestatges de llibreria amb novetats en català"
-            }
+            },
+            "tag": "El Temps"
           },
           {
             "date": "2026",
             "title": "Finalista Premi Joaquim Amat-Piniella",
             "url": "https://www.eldiario.es/comunitat-valenciana/val/marti-dominguez-vicent-flor-i-montse-virgili-finalistes-xxviie-premi-joaquim-amat-piniella_1_13727212.html",
-            "summary": "Finalista del XXVII Premi Joaquim Amat-Piniella (Manresa) amb Terres bàrbares, juntament amb Martí Domínguez i Montse Virgili. El guanyador es coneixerà el 24 de febrer de 2027.",
-            "link_label": "Llegir la notícia a elDiario.es",
+            "summary": "*Terres bàrbares*, nomenat finalista del XXVII Premi Joaquim Amat-Piniella (Manresa), juntament amb *Ingrata pàtria*, de Martí Domínguez, i *Els moixons*, de Montse Virgili. El guanyador es coneixerà el 24 de febrer de 2027.",
             "photo": {
               "src": "assets/img/en-parlen/amat-piniella-finalistes.webp",
               "alt": "Martí Domínguez, Vicent Flor i Montse Virgili, finalistes del XXVII Premi Joaquim Amat-Piniella",
               "fit": "contain"
             },
-            "book": "Terres bàrbares"
+            "book": "Terres bàrbares",
+            "links": [
+              {
+                "url": "https://www.eldiario.es/comunitat-valenciana/val/marti-dominguez-vicent-flor-i-montse-virgili-finalistes-xxviie-premi-joaquim-amat-piniella_1_13727212.html",
+                "label": "Llegir la notícia a elDiario.es"
+              },
+              {
+                "url": "https://www.diarilaveu.cat/laveudelsllibres/actualitat/dominguez-flor-i-virgili-finalistes-del-premi-joaquim-amat-piniella-16631/",
+                "label": "Llegir la notícia a La Veu"
+              },
+              {
+                "url": "https://www.omnium.cat/ca/marti-dominguez-vicent-flor-i-montse-virgili-finalistes-del-xxviie-premi-joaquim-amat-piniella/",
+                "label": "Llegir la notícia a Òmnium"
+              },
+              {
+                "url": "https://naciodigital.cat/manresa/cultura-i-mitjans/marti-dominguez-vicent-flor-i-montse-virgili-opten-al-premi-amat-piniella-2027.html",
+                "label": "Llegir la notícia a Nació Digital"
+              },
+              {
+                "url": "https://www.regio7.cat/cultures/2026/12/09/marti-dominguez-montse-virgili-vicent-flor-finalistes-premi-amat-piniella-137305803.html",
+                "label": "Llegir la notícia a Regió 7"
+              },
+              {
+                "url": "https://www.central.canaltaronja.cat/marti-dominguez-vicent-flor-i-montse-virgili-opten-al-premi-joaquim-amat-piniella-2027/",
+                "label": "Llegir la notícia a Canal Taronja"
+              }
+            ]
           },
           {
             "book": "Terres bàrbares",
             "date": "17/04/2026",
             "title": "«Un Sant Jordi metacomputacional», per Julià Guillamon",
             "url": "https://www.lavanguardia.com/cultura/culturas/20260417/11512992/sant-jordi-metacomputacional.html",
-            "summary": "*Terres bàrbares* en l’especial Sant Jordi del diari La Vanguardia, a càrrec de l’escriptor Julià Guillamon.",
+            "summary": "«Aliens als cants de sirena de la IA, els lectors catalans segueixen buscant bons llibres». *Terres bàrbares* es cola en l’especial Sant Jordi del diari La Vanguardia.",
             "photo": {
               "src": "assets/img/en-parlen/lavanguardia-sant-jordi-2026.webp",
               "alt": "Retrats d’autors a l’especial Sant Jordi de La Vanguardia"
             },
-            "tag": "La Vanguardia",
-            "link_label": "Llegir l'article a La Vanguardia"
+            "tag": "La Vanguardia"
           },
           {
             "book": "Terres bàrbares",
@@ -4663,11 +4687,9 @@
             "title": "*Terres bàrbares* entre els trenta llibres escrits en català a regalar per Sant Jordi",
             "url": "https://www.vilaweb.cat/noticies/30-llibres-autors-catalans-regalar-sant-jordi-2026-novelles-relats/",
             "summary": "«El sociòleg i assagista Vicent Flor torna a la novel·la amb *Terres bàrbares*, una història de silencis intrafamiliars, de periodistes, de delators, de torturadors i de perdedors. La trama transcorre en l’actualitat, però retrata de manera duríssima alguns episodis de repressió ocorreguts a València durant la postguerra i el franquisme. A l’obra, que també s’interroga sobre la veritat, s’hi intercalen situacions i personatges reals amb uns altres de ficticis.»",
-            "link_label": "Llegir l'article a VilaWeb",
             "photo": {
-              "src": "assets/img/llibre-terres-barbares.webp",
-              "alt": "Coberta de Terres bàrbares",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/vilaweb-sant-jordi-2026.webp",
+              "alt": "Retrats d’autors de l’article de VilaWeb sobre llibres per a Sant Jordi"
             },
             "tag": "VilaWeb"
           },
@@ -4676,10 +4698,10 @@
             "date": "12/2025",
             "title": "*Contra la llengua dels valencians*, el més venut d’Afers de desembre de 2025",
             "url": "",
-            "summary": "L’assaig *Contra la llengua dels valencians* ha aconseguit, per segon mes consecutiu, ser el llibre més venut de l’editorial Afers durant el mes de desembre de 2025.",
+            "summary": "L’assaig *Contra la llengua dels valencians* ha aconseguit durant el mes de desembre de 2025, per segon mes consecutiu, ser el llibre més venut de l’editorial Afers.",
             "photo": {
-              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
-              "alt": "Coberta de Contra la llengua dels valencians",
+              "src": "assets/img/en-parlen/afers-mes-venuts-desembre-2025.webp",
+              "alt": "Llibres més venuts de l’editorial Afers el desembre de 2025",
               "fit": "contain"
             }
           },
@@ -4688,7 +4710,7 @@
             "date": "11/2025",
             "title": "*Contra la llengua dels valencians*, el més venut d’Afers de novembre de 2025",
             "url": "",
-            "summary": "L’assaig *Contra la llengua dels valencians* ha aconseguit ser el llibre més venut de l’editorial Afers durant el mes de novembre de 2025.",
+            "summary": "Un mes després d’arribar a les llibreries, l’assaig *Contra la llengua dels valencians* ha aconseguit ser el llibre més venut de l’editorial Afers durant el mes de novembre de 2025. En la llista també es cola l’edició de 2022 de *Noves glòries a Espanya*.",
             "photo": {
               "src": "assets/img/en-parlen/afers-mes-venuts-novembre-2025.webp",
               "alt": "Llibres més venuts de l’editorial Afers el novembre de 2025",
@@ -4699,7 +4721,7 @@
             "date": "2021",
             "title": "Premi Joanot Martorell",
             "url": "https://www.nuvol.com/llibres/vicent-flor-i-miquel-angel-llauger-premis-ciutat-de-gandia-2021-229699",
-            "summary": "Premi Joanot Martorell de narrativa (Premis Ciutat de Gandia 2021) per la novel·la El carrer de baix (Edicions 62, 2022).",
+            "summary": "*El carrer de baix* obté el XLIII Premi Joanot Martorell de narrativa (Premis Ciutat de Gandia 2021).",
             "photo": {
               "src": "assets/img/en-parlen/gala-joanot-martorell-2021.webp",
               "alt": "Vicent Flor recull el XLIII Premi Joanot Martorell a la gala de la Tardor Literària de Gandia 2021"
@@ -4710,8 +4732,8 @@
           {
             "date": "21/11/2021",
             "book": "El carrer de baix",
-            "title": "Parlament en el lliurament del XLIII Premi Joanot Martorell",
-            "summary": "Paraules de Vicent Flor en rebre el premi a la gala de la Tardor Literària de Gandia.",
+            "title": "Lliurament del Premi Joanot Martorell",
+            "summary": "Parlament de Vicent Flor en rebre el premi XLIII Joanot Martorell de la mà de Pilar Beltran en la gala de la Tardor Literària de Gandia de 2021.",
             "body": [
               "Bona nit.",
               "Estic molt content que la novel·la *El carrer de baix* haja guanyat un premi tan prestigiós com el Joanot Martorell, molt content. Per a mi és un orgull estar en una nòmina de guanyadors amb grans escriptors, com ara Josep Maria Castellet, Isabel Clara-Simó, Víctor Labrado, Xavier Aliaga, Joan Garí o els saforencs Enric Sòria, Ignasi Mora i Josep Piera.",
