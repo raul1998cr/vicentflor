@@ -1437,18 +1437,6 @@
             }
           },
           {
-            "book": "Terres bàrbares",
-            "date": "17/04/2026",
-            "tag": "La Vanguardia",
-            "title": "«Un Sant Jordi metacomputacional», per Julià Guillamon",
-            "url": "https://www.lavanguardia.com/cultura/culturas/20260417/11512992/sant-jordi-metacomputacional.html",
-            "summary": "*Terres bàrbares* en l’especial Sant Jordi del diari La Vanguardia, a càrrec de l’escriptor Julià Guillamon.",
-            "photo": {
-              "src": "assets/img/en-parlen/lavanguardia-sant-jordi-2026.webp",
-              "alt": "Retrats d’autors a l’especial Sant Jordi de La Vanguardia"
-            }
-          },
-          {
             "book": "Contra la llengua dels valencians",
             "date": "16/04/2026",
             "tag": "Revista de Llengua i Dret",
@@ -2733,6 +2721,19 @@
               "alt": "Cartell de la presentació de Contra la llengua dels valencians a la Llibreria Fan Set",
               "fit": "contain",
               "size": "large"
+            }
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "14/07/2023",
+            "tag": "Ontinyent (la Vall d'Albaida)",
+            "title": "Presentació de *El carrer de baix* a Ontinyent",
+            "url": "https://acpv.cat/2023/06/28/el-socioleg-vicent-flor-presenta-el-carrer-de-baix-a-la-vall-dalbaida/",
+            "summary": "Centre Cultural Caixa Ontinyent, sala La Previsora. Organitzat per ACPV de la Vall d'Albaida i amb l'historiador i escriptor Abel Soler.",
+            "photo": {
+              "src": "assets/img/actes/ontinyent-2023-cartell.webp",
+              "alt": "Cartell de la presentació d'El carrer de baix a Ontinyent",
+              "fit": "contain"
             }
           },
           {
@@ -4644,6 +4645,57 @@
             "book": "Terres bàrbares"
           },
           {
+            "book": "Terres bàrbares",
+            "date": "17/04/2026",
+            "title": "«Un Sant Jordi metacomputacional», per Julià Guillamon",
+            "url": "https://www.lavanguardia.com/cultura/culturas/20260417/11512992/sant-jordi-metacomputacional.html",
+            "summary": "*Terres bàrbares* en l’especial Sant Jordi del diari La Vanguardia, a càrrec de l’escriptor Julià Guillamon.",
+            "photo": {
+              "src": "assets/img/en-parlen/lavanguardia-sant-jordi-2026.webp",
+              "alt": "Retrats d’autors a l’especial Sant Jordi de La Vanguardia"
+            },
+            "tag": "La Vanguardia",
+            "link_label": "Llegir l'article a La Vanguardia"
+          },
+          {
+            "book": "Terres bàrbares",
+            "date": "16/04/2026",
+            "title": "*Terres bàrbares* entre els trenta llibres escrits en català a regalar per Sant Jordi",
+            "url": "https://www.vilaweb.cat/noticies/30-llibres-autors-catalans-regalar-sant-jordi-2026-novelles-relats/",
+            "summary": "«El sociòleg i assagista Vicent Flor torna a la novel·la amb *Terres bàrbares*, una història de silencis intrafamiliars, de periodistes, de delators, de torturadors i de perdedors. La trama transcorre en l’actualitat, però retrata de manera duríssima alguns episodis de repressió ocorreguts a València durant la postguerra i el franquisme. A l’obra, que també s’interroga sobre la veritat, s’hi intercalen situacions i personatges reals amb uns altres de ficticis.»",
+            "link_label": "Llegir l'article a VilaWeb",
+            "photo": {
+              "src": "assets/img/llibre-terres-barbares.webp",
+              "alt": "Coberta de Terres bàrbares",
+              "fit": "contain"
+            },
+            "tag": "VilaWeb"
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "12/2025",
+            "title": "*Contra la llengua dels valencians*, el més venut d’Afers de desembre de 2025",
+            "url": "",
+            "summary": "L’assaig *Contra la llengua dels valencians* ha aconseguit, per segon mes consecutiu, ser el llibre més venut de l’editorial Afers durant el mes de desembre de 2025.",
+            "photo": {
+              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
+              "alt": "Coberta de Contra la llengua dels valencians",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "11/2025",
+            "title": "*Contra la llengua dels valencians*, el més venut d’Afers de novembre de 2025",
+            "url": "",
+            "summary": "L’assaig *Contra la llengua dels valencians* ha aconseguit ser el llibre més venut de l’editorial Afers durant el mes de novembre de 2025.",
+            "photo": {
+              "src": "assets/img/en-parlen/afers-mes-venuts-novembre-2025.webp",
+              "alt": "Llibres més venuts de l’editorial Afers el novembre de 2025",
+              "fit": "contain"
+            }
+          },
+          {
             "date": "2021",
             "title": "Premi Joanot Martorell",
             "url": "https://www.nuvol.com/llibres/vicent-flor-i-miquel-angel-llauger-premis-ciutat-de-gandia-2021-229699",
@@ -4682,7 +4734,18 @@
               "alt": "Vicent Flor fent el parlament en el lliurament del XLIII Premi Joanot Martorell"
             }
           }
-        ]
+        ],
+        "book_filter": [
+          "Terres bàrbares",
+          "Contra la llengua dels valencians",
+          "El carrer de baix",
+          "Noves glòries a Espanya",
+          "Nosaltres som el València",
+          "Societat anònima"
+        ],
+        "filter_all": "Tots",
+        "filter_empty": "Encara no hi ha premis d’aquest llibre.",
+        "keep_order": true
       }
     ]
   }

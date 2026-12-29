@@ -675,7 +675,7 @@ def sectioned_page(key, path, icons, empty=None, footer_html=""):
             inner = f'<p class="text-neutral-600 text-lg bg-white rounded-xl border border-neutral-100 p-8 text-center" data-reveal>{e(empty or "")}</p>'
         secs.append(f'''
 <section id="{sec["id"]}" data-article-section>
-  {(book_filter(sec, icons.get(sec["id"], "feather") if key == "en_parlen" else icons.get(sec["id"], "book-open")) if sec.get("book_filter") else section_title(sec, icons.get(sec["id"], "book-open"))) if len(P["sections"]) > 1 else ""}
+  {(book_filter(sec, icons.get(sec["id"], "feather") if key == "en_parlen" else icons.get(sec["id"], "book-open")) if sec.get("book_filter") else section_title(sec, icons.get(sec["id"], "book-open"))) if len(P["sections"]) > 1 or sec.get("book_filter") else ""}
   {note}
   <div class="flex flex-col gap-6"{(' data-book-list' + (' data-keep-order' if sec.get("keep_order") else '') + ' data-empty="' + (sec.get("filter_empty") or ("Encara no hi ha entrevistes d’aquest tema." if key == "entrevistes" else "Encara no hi ha ressenyes d’aquest llibre.")) + '"') if sec.get("book_filter") else ""}>{inner}
   </div>
