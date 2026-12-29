@@ -500,8 +500,12 @@ def entry_card(a, topics=None):
         fit = (" is-contain" if ph.get("fit") == "contain" else "") + (" is-large" if ph.get("size") == "large" else "")
         src_url = ph["src"] if ph["src"].startswith("http") else "/" + ph["src"]
         link = ext(a["url"]) if a.get("url") else f'href="{e(src_url)}"'
+        img2 = ""
+        if ph.get("src2"):
+            fit += " is-stack"
+            img2 = f'<img src="/{e(ph["src2"])}" alt="{e(ph.get("alt2", ""))}" loading="lazy" decoding="async">'
         photo = (f'\n  <a {link} class="entry-photo{fit}" tabindex="-1" aria-hidden="true">'
-                 f'<img src="{e(src_url)}" alt="{e(ph["alt"])}" loading="lazy" decoding="async"></a>')
+                 f'<img src="{e(src_url)}" alt="{e(ph["alt"])}" loading="lazy" decoding="async">{img2}</a>')
     if topics is not None:
         labels = {t["id"]: t["label"] for t in C["articles"]["topics"]}
         search = fold(" ".join([a["title"], a["summary"], a.get("tag", "")] + [labels[t] for t in topics]))

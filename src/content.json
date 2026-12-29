@@ -4637,9 +4637,11 @@
             "url": "https://www.eldiario.es/comunitat-valenciana/val/marti-dominguez-vicent-flor-i-montse-virgili-finalistes-xxviie-premi-joaquim-amat-piniella_1_13727212.html",
             "summary": "*Terres bàrbares*, nomenat finalista del XXVII Premi Joaquim Amat-Piniella (Manresa), juntament amb *Ingrata pàtria*, de Martí Domínguez, i *Els moixons*, de Montse Virgili. El guanyador es coneixerà el 24 de febrer de 2027.",
             "photo": {
-              "src": "assets/img/en-parlen/amat-piniella-finalistes.webp",
-              "alt": "Martí Domínguez, Vicent Flor i Montse Virgili, finalistes del XXVII Premi Joaquim Amat-Piniella",
-              "fit": "contain"
+              "src": "assets/img/en-parlen/amat-piniella-llibres-finalistes.webp",
+              "alt": "Cobertes d’Ingrata pàtria, Terres bàrbares i Els moixons, llibres finalistes del XXVII Premi Joaquim Amat-Piniella",
+              "fit": "contain",
+              "src2": "assets/img/en-parlen/amat-piniella-finalistes.webp",
+              "alt2": "Martí Domínguez, Vicent Flor i Montse Virgili, finalistes del XXVII Premi Joaquim Amat-Piniella"
             },
             "book": "Terres bàrbares",
             "links": [
