@@ -4673,6 +4673,32 @@
           },
           {
             "book": "Terres bàrbares",
+            "date": "19/06/2026",
+            "title": "*Terres bàrbares*, entre els més venuts a La Llibreria d’Ontinyent",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/els-mes/els-mes-venuts-a-la-llibreria-a-ontinyent-2-14435/",
+            "summary": "*Terres bàrbares* és el sisé llibre més venut a La Llibreria, a Ontinyent.",
+            "tag": "La Veu dels Llibres",
+            "photo": {
+              "src": "assets/img/llibre-terres-barbares.webp",
+              "alt": "Coberta de Terres bàrbares",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "Terres bàrbares",
+            "date": "12/06/2026",
+            "title": "*Terres bàrbares*, entre els més venuts a la llibreria Abacus de València",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/els-mes/els-mes-venuts-a-abacus-a-valencia-5-14350/",
+            "summary": "*Terres bàrbares* és el tercer llibre més venut a la llibreria Abacus de València, per darrere de *La llotja de la seda*, de Juan Francisco Ferrándiz, i *La Fúmiga. 10 anys de música, festa i consciència*.",
+            "tag": "La Veu dels Llibres",
+            "photo": {
+              "src": "assets/img/llibre-terres-barbares.webp",
+              "alt": "Coberta de Terres bàrbares",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "Terres bàrbares",
             "date": "17/04/2026",
             "title": "«Un Sant Jordi metacomputacional», per Julià Guillamon",
             "url": "https://www.lavanguardia.com/cultura/culturas/20260417/11512992/sant-jordi-metacomputacional.html",
@@ -4685,6 +4711,19 @@
           },
           {
             "book": "Terres bàrbares",
+            "date": "17/04/2026",
+            "title": "*Terres bàrbares*, entre els més venuts a la llibreria La Vila Llibres, de la Vila Joiosa",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/els-mes/els-mes-venuts-a-vila-llibres-a-la-vila-joiosa-2-13607/",
+            "summary": "*Terres bàrbares* és el segon llibre més venut en la llibreria La Vila Llibres, de la Vila Joiosa, per darrere de *Breviari d’amors nobles*, de Joan Borja.",
+            "tag": "La Veu dels Llibres",
+            "photo": {
+              "src": "assets/img/llibre-terres-barbares.webp",
+              "alt": "Coberta de Terres bàrbares",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "Terres bàrbares",
             "date": "16/04/2026",
             "title": "*Terres bàrbares* entre els trenta llibres escrits en català a regalar per Sant Jordi",
             "url": "https://www.vilaweb.cat/noticies/30-llibres-autors-catalans-regalar-sant-jordi-2026-novelles-relats/",
@@ -4694,6 +4733,19 @@
               "alt": "Retrats d’autors de l’article de VilaWeb sobre llibres per a Sant Jordi"
             },
             "tag": "VilaWeb"
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "26/12/2025",
+            "title": "*Contra la llengua dels valencians*, entre els més venuts a la llibreria 80 Mundos d’Alacant",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/els-mes/els-mes-venuts-a-la-llibreria-80-mundos-a-alacant-12330/",
+            "summary": "*Contra la llengua dels valencians* és el tercer llibre més venut en la llibreria 80 Mundos d’Alacant, per darrere de *Crits*, de Francesc Pastor, i *El silenci de les pedres*, de Juli Martínez Amorós.",
+            "tag": "La Veu dels Llibres",
+            "photo": {
+              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
+              "alt": "Coberta de Contra la llengua dels valencians",
+              "fit": "contain"
+            }
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -4756,6 +4808,19 @@
             "photo": {
               "src": "assets/img/en-parlen/parlament-joanot-martorell-2021.webp",
               "alt": "Vicent Flor fent el parlament en el lliurament del XLIII Premi Joanot Martorell"
+            }
+          },
+          {
+            "book": "Societat anònima",
+            "date": "14/11/2015",
+            "title": "*Societat anònima*, entre els més venuts de no ficció a la llibreria Fan Set de València",
+            "url": "https://www.vilaweb.cat/noticies/els-llibres-mes-venuts-de-la-setmana/",
+            "summary": "*Societat anònima* és el quart llibre de no ficció més venut a la llibreria Fan Set de València, per darrere de *La nació dels valencians*, de Joan F. Mira, *Botiflers!!*, d’Ignacio Blanco, i *Temps de segona mà*, d’Svetlana Aleksiévitx.",
+            "tag": "VilaWeb",
+            "photo": {
+              "src": "assets/img/en-parlen/vilaweb-mes-venuts-societat-anonima-2015.webp",
+              "alt": "Llibres de no ficció més venuts de la setmana, amb Societat anònima en quart lloc",
+              "fit": "contain"
             }
           }
         ],
