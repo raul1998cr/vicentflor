@@ -2559,12 +2559,17 @@
             "tag": "Bonrepòs i Mirambell (l'Horta Nord)",
             "title": "Presentació de *Contra la llengua dels valencians* a Bonrepòs i Mirambell",
             "url": "",
-            "summary": "Amb Mjosep Amigó i Carmen Montesinos.",
-            "photo": {
-              "src": "assets/img/llibre-contra-la-llengua-dels-valencians.webp",
-              "alt": "Coberta de Contra la llengua dels valencians",
-              "fit": "contain"
-            }
+            "summary": "Presentació a l'Ajuntament de Bonrepòs i Mirambell. Amb Maria Josep Amigó i Carmen Montesinos.",
+            "images": [
+              {
+                "src": "assets/img/actes/bonrepos-2026-1.webp",
+                "alt": "Vicent Flor i Carmen Montesinos durant la presentació a Bonrepòs i Mirambell"
+              },
+              {
+                "src": "assets/img/actes/bonrepos-2026-2.webp",
+                "alt": "Un exemplar de Contra la llengua dels valencians a la presentació de Bonrepòs i Mirambell"
+              }
+            ]
           },
           {
             "book": "Contra la llengua dels valencians",
@@ -2733,6 +2738,19 @@
             "photo": {
               "src": "assets/img/actes/ontinyent-2023-cartell.webp",
               "alt": "Cartell de la presentació d'El carrer de baix a Ontinyent",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "27/01/2023",
+            "tag": "Alcoi (l'Alcoià)",
+            "title": "Presentació de *El carrer de baix* a Alcoi",
+            "url": "https://www.lesmuntanyes.com/2023/01/26/vicent-flor-presenta-el-carrer-de-baix/",
+            "summary": "Presentació al Centre Ovidi Montllor. Amb Jordi Davó.",
+            "photo": {
+              "src": "assets/img/llibre-el-carrer-de-baix.webp",
+              "alt": "Coberta de El carrer de baix",
               "fit": "contain"
             }
           },
