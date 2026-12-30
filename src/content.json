@@ -4733,6 +4733,18 @@
           },
           {
             "book": "Contra la llengua dels valencians",
+            "date": "06/02/2026",
+            "title": "*Contra la llengua dels valencians*, entre els més venuts a la llibreria Públics de Dénia",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/els-mes/els-mes-venuts-a-publics-de-denia-10-12524/",
+            "summary": "*Contra la llengua dels valencians* és el vuité llibre més venut en la llibreria Públics de Dénia.",
+            "tag": "La Veu dels Llibres",
+            "photo": {
+              "src": "assets/img/en-parlen/llibreria-publics-denia.webp",
+              "alt": "Interior de la llibreria Públics de Dénia"
+            }
+          },
+          {
+            "book": "Contra la llengua dels valencians",
             "date": "26/12/2025",
             "title": "*Contra la llengua dels valencians*, entre els més venuts a la llibreria 80 Mundos d’Alacant",
             "url": "https://www.diarilaveu.cat/laveudelsllibres/els-mes/els-mes-venuts-a-la-llibreria-80-mundos-a-alacant-12330/",
@@ -4777,7 +4789,13 @@
               "alt": "Vicent Flor recull el XLIII Premi Joanot Martorell a la gala de la Tardor Literària de Gandia 2021"
             },
             "link_label": "Llegir la notícia a Núvol",
-            "book": "El carrer de baix"
+            "book": "El carrer de baix",
+            "links": [
+              {
+                "url": "https://www.diarilaveu.cat/infocultura/vicent-flor-segueix-la-historia-dun-menor-tutelat-en-la-novella-el-carrer-de-baix-90909/",
+                "label": "Llegir la notícia a Diari La Veu"
+              }
+            ]
           },
           {
             "date": "21/11/2021",
