@@ -275,3 +275,6 @@ mark.hl { background: #fed7aa; color: inherit; border-radius: 2px; padding: 0 1p
 .entry-photo.is-stack img { position: static; width: 100%; height: 100%; min-height: 0; object-fit: contain; padding: .25rem; }
 @media (max-width: 767px) { .entry-photo.is-stack img { height: 12rem; } }
 @media (min-width: 768px) { .entry-photo.is-stack { flex-basis: 20rem; } }
+
+a.a-outlet { text-decoration: none; }
+a.a-outlet:hover { text-decoration: underline; text-underline-offset: 3px; }

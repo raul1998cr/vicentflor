@@ -636,7 +636,7 @@ def articles_page():
                       if it.get("photo") else "")
         cards.append(f"""
 <article class="a-card outlet-{sec["id"]}" data-article data-outlet="{sec["id"]}" data-topics="{" ".join(tops)}" data-search="{e(search)}">
-  {photo_html}<div class="a-meta"><span class="a-outlet">{e(sec.get("note") or sec["title"])}</span><span class="a-medium">{e(it.get("medium") or sec["title"])}</span><time>{e(nice_date(it["date"]))}</time></div>
+  {photo_html}<div class="a-meta"><a class="a-outlet" href="/articles?mitja={sec["id"]}" data-outlet-link="{sec["id"]}">{e(sec.get("note") or sec["title"])}</a><span class="a-medium">{e(it.get("medium") or sec["title"])}</span><time>{e(nice_date(it["date"]))}</time></div>
   <h4 class="a-title"><a {ext(it["url"])}>{e(it["title"])}</a></h4>
   <p class="a-summary">{rich(it["summary"])}</p>
   {'<div class="topic-chips">' + chips + '</div>' if chips else ''}

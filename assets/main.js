@@ -104,6 +104,13 @@
     outlet = h;
     setTimeout(function () { document.getElementById('filtres').scrollIntoView(); }, 50);
   }
+  // L'etiqueta de secció de cada article filtra la llista per eixe mitjà.
+  document.querySelectorAll('[data-outlet-link]').forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      ev.preventDefault(); outlet = a.dataset.outletLink; apply(true);
+      document.getElementById('filtres').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
   apply(false);
 })();
 
