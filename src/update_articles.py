@@ -100,8 +100,13 @@ def tkey(title):
 
 
 def norm(url):
+    """Clau per a detectar duplicats: el slug de l'article, sense l'id numèric.
+    La Veu publica el mateix article a laveudelsllibres.cat/noticia/<id>/<slug>
+    i a diarilaveu.cat/laveudelsllibres/.../<slug>-<id>/."""
     url = url.split("#")[0].split("?")[0].rstrip("/").lower()
-    return re.sub(r"^https?://(www\.)?", "", url)
+    slug = url.rsplit("/", 1)[-1]
+    slug = re.sub(r"-\d+$", "", re.sub(r"\.html?$", "", slug))
+    return slug if len(slug) > 15 else re.sub(r"^https?://(www\.)?", "", url)
 
 
 def first_paragraph(page):
