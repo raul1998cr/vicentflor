@@ -900,11 +900,19 @@
         "note": "Ressenyes de llibres (#elsmeusllibres)",
         "items": [
           {
+            "date": "01/01/2027",
+            "tag": "La Veu dels Llibres",
+            "title": "Entre la serenitat i la passió",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/entre-la-serenitat-i-la-passio-1-16948/",
+            "summary": "Ressenya sobre *L’amor*, de Theodor Kallifatides. El 2026, gràcies de nou a Galàxia Gutenberg, hem tingut també traducció de llibre de Theodor Kallifatides. En van onze.",
+            "photo": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2027/01/nova-portada-lvl-2.jpg"
+          },
+          {
             "date": "18/12/2026",
             "tag": "La Veu dels Llibres",
             "title": "El segle XX com a al·legoria",
             "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/el-segle-xx-com-a-allegoria-16752/",
-            "summary": "Ressenya sobre *Lázár*, de Nelio Biedermann.",
+            "summary": "Ressenya sobre *Lázár*, de Nelio Biedermann. Un escriptor de vint-i-dos anys que publica una segona novel·la que es tradueix a quasi trenta llengües? Arrufe les celles, incrèdul. Però, tants editors de tants països s’equivoquen alhora?",
             "photo": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2026/12/nova-portada-lvl-1-2.jpg"
           },
           {
@@ -1001,7 +1009,7 @@
             "medium": "Núvol",
             "title": "Viure per la venjança",
             "url": "https://www.nuvol.com/llibres/viure-per-la-venjanca-493242",
-            "summary": "Les pues de garota, que uns altres coneixen per eriçó de mar, bogamarí, bogo, castanya de mar, garoina, capellà, olleta o paparinell, entre altres, traspassen la pell i fan mal.",
+            "summary": "Ressenya sobre *Pues de garota*, d’Helena Carreras. Les pues de garota, que uns altres coneixen per eriçó de mar, bogamarí, bogo, castanya de mar, garoina, capellà, olleta o paparinell, entre altres, traspassen la pell i fan mal.",
             "photo": "assets/img/articles/nuvol-viure-per-la-venjanca.webp"
           },
           {
@@ -4701,7 +4709,7 @@
           },
           {
             "book": "Terres bàrbares",
-            "date": "2026",
+            "date": "30/12/2026",
             "title": "*Terres bàrbares*, entre els cinc llibres de ficció més venuts a Abacus Castelló de 2026",
             "url": "https://www.instagram.com/p/DhlHWXdDcpG/",
             "summary": "*Terres bàrbares* ha sigut una de les cinc novel·les en valencià més venudes a la llibreria Abacus Castelló durant 2026, conjuntament amb *La mare*, *Relíquia*, *Crispetes de matinada* i *El joc del silenci*.",
