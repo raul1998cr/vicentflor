@@ -584,6 +584,13 @@
             "photo": "assets/img/articles/laveu-la-infelicitat-dels-joves.webp"
           },
           {
+            "date": "25/07/2025",
+            "tag": "Diari La Veu",
+            "title": "“Senior Service. Biografia d’un editor”, de Carlo Feltrinelli",
+            "url": "https://www.laveudelsllibres.cat/noticia/102541/senior-service-biografia-dun-editor-de-carlo-feltrinelli",
+            "summary": "Hi ha vides anodines i altres extraordinàries. Aquestes són les escaients per a les bones biografies. La de Giangiacomo Feltrinelli fou apoteòsica, la d’un empresari comunista fill d’un home molt ric, editor d’El doctor Givago contra les pretensions…"
+          },
+          {
             "date": "23/07/2025",
             "tag": "Diari La Veu",
             "title": "Desprestigiar les institucions culturals",
@@ -1094,6 +1101,14 @@
             "photo": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2026/02/portada-lvl-197.jpg"
           },
           {
+            "date": "06/02/2026",
+            "tag": "La Veu dels Llibres",
+            "title": "‘Eileen. Retrat d’un matrimoni’, de Miquel Berga",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/eileen-retrat-dun-matrimoni-de-miquel-berga-12498/",
+            "summary": "Uns se’n van de lluna de mel a destins de sol i de platja. Uns altres opten per la muntanya. I n’hi ha qui, després de vendre la coberteria de plata regalada per la boda, se’n va al front d’Aragó.",
+            "photo": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2026/02/portada-lvl-197.jpg"
+          },
+          {
             "date": "23/01/2026",
             "tag": "La Veu dels Llibres",
             "title": "Callar és morir-nos una mica",
@@ -1118,6 +1133,14 @@
             "photo": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2025/12/27351.jpeg"
           },
           {
+            "date": "26/12/2025",
+            "tag": "La Veu dels Llibres",
+            "title": "‘Qui salva una vida’, de Núria Cadenes",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/qui-salva-una-vida-de-nuria-cadenes-12306/",
+            "summary": "Presta atenció a segons quins detalls, ara la descripció d’una portella, ara la degollada d’una gallina. Els punts necessaris per a recrear l’atmosfera. Només els necessaris. No hi ha res sobrer.",
+            "photo": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2025/12/27351.jpeg"
+          },
+          {
             "date": "31/10/2025",
             "tag": "La Veu dels Llibres",
             "title": "Un orangutan a l’espill",
@@ -1131,6 +1154,14 @@
             "title": "El segrest carrincló a un empresari paternalista",
             "url": "https://www.laveudelsllibres.cat/noticia/102820/operacio-apolo-el-segrest-de-luis-suner-a-mans-deta-pm-de-sergi-moyano",
             "summary": "Ressenya sobre *Operació Apolo. El segrest de Luis Suñer a mans d’ETA-pm*, de Sergi Moyano. Ressenya d'un llibre sobre el segrest de l'empresari Luis Suñer per ETA-pm. El text contextualitza el fet dins la història recent del País Valencià.",
+            "photo": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2025/09/portada-lvl-117.jpg"
+          },
+          {
+            "date": "05/09/2025",
+            "tag": "La Veu dels Llibres",
+            "title": "‘Operació Apolo. El segrest de Luis Suñer a mans d’ETA-pm’, de Sergi Moyano",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/infollibres/operacio-apolo-el-segrest-de-luis-suner-a-mans-deta-pm-de-sergi-moyano-11784/",
+            "summary": "L’accés al sumari i al testimoni d’un dels membres del comando d’ETA politicomilitar, Xavi –nom fictici–, un madrileny que vingué a actuar al País Valencià. Unes altres entrevistes, incloses les d’alguns d’exdirigents polimilis, i la premsa d’aleshores li han…",
             "photo": "https://www.diarilaveu.cat/laveudelsllibres/app/uploads/sites/37/2025/09/portada-lvl-117.jpg"
           },
           {
