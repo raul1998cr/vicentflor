@@ -1734,7 +1734,7 @@
               "alt": "Vicent Flor",
               "fit": "contain"
             },
-            "summary": "«*Societat Anònima* destaca per estar farcit de dades, xifres i referències a treballs precedents. L’autor mostra i demostra el seu coneixement especialitzat sobre l’estructura social valenciana.»"
+            "summary": "«*Societat anònima* destaca per estar farcit de dades, xifres i referències a treballs precedents. L’autor mostra i demostra el seu coneixement especialitzat sobre l’estructura social valenciana.»"
           },
           {
             "book": "Societat Anònima",
@@ -2805,7 +2805,7 @@
             "book": "Societat anònima",
             "date": "21/12/2015",
             "tag": "el Campello (l'Alacantí)",
-            "title": "Presentació de *Societat Anònima* al Campello",
+            "title": "Presentació de *Societat anònima* al Campello",
             "url": "https://www.diarilaveu.cat/cultura/vicent-flor-explica-al-campello-lespoli-del-pais-valencia-251396/",
             "summary": "Amb l'alcalde Benjamí Soler i l'editor Vicent Olmos.",
             "photo": {
@@ -2827,12 +2827,24 @@
             "book": "Societat anònima",
             "date": "05/11/2015",
             "tag": "Sagunt (el Camp de Morvedre)",
-            "title": "Presentació de *Societat Anònima* a Sagunt",
+            "title": "Presentació de *Societat anònima* a Sagunt",
             "url": "https://aytosagunto.es/va/actualitat/vicent-flor-presentara-el-seu-llibre-societat-anonima-els-valencians-els-diners-i-la-politica-hui-dijous-en-la-biblioteca-cronista-chabret/",
             "summary": "Biblioteca Cronista Chabret.",
             "photo": {
               "src": "assets/img/llibre-societat-anonima.webp",
               "alt": "Coberta de Societat Anònima",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "Noves glòries a Espanya",
+            "date": "2011-2013",
+            "title": "44 presentacions de *Noves glòries a Espanya*",
+            "url": "",
+            "summary": "Durant més de dos anys, entre el 16 de juny de 2011, a València, i el 5 de juliol de 2013, a Cocentaina (el Comtat), es feren quaranta-quatre presentacions de l’assaig *Noves glòries a Espanya* gràcies a la iniciativa de moltes associacions i persones a les quals agraïsc el temps i la dedicació.",
+            "photo": {
+              "src": "assets/img/actes/presentacions-noves-glories.webp",
+              "alt": "Llista de les 44 presentacions de Noves glòries a Espanya i coberta del llibre",
               "fit": "contain"
             }
           },
@@ -4962,6 +4974,43 @@
               "src": "assets/img/en-parlen/afers-mes-venuts-octubre-2025.webp",
               "alt": "Llibres més venuts de l’editorial Afers l’octubre de 2025",
               "fit": "contain"
+            }
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "2022",
+            "tag": "Fan Set",
+            "title": "*El carrer de baix*, el llibre més venut en la llibreria Fan Set en 2022",
+            "url": "https://www.facebook.com/reel/1245084882782737",
+            "summary": "La novel·la *El carrer de baix* ha sigut el llibre més venut en la llibreria Fan Set durant l’any 2022.",
+            "photo": {
+              "src": "assets/img/en-parlen/fan-set-mes-venuts-2022.webp",
+              "alt": "Els dotze llibres més venuts a Fan Set el 2022",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "19/03/2022",
+            "tag": "La Veu dels Llibres",
+            "title": "*El carrer de baix*, el llibre més venut a la llibreria Fan Set de València",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/els-mes-venuts/els-mes-venuts-a-fan-set-valencia-3-3556/",
+            "summary": "Dos mesos després de la distribució, la novel·la *El carrer de baix* és el llibre més venut a la llibreria Fan Set de València.",
+            "photo": {
+              "src": "assets/img/en-parlen/llibreria-fan-set-valencia.webp",
+              "alt": "Interior de la llibreria Fan Set de València"
+            }
+          },
+          {
+            "book": "El carrer de baix",
+            "date": "26/02/2022",
+            "tag": "La Veu dels Llibres",
+            "title": "*El carrer de baix*, entre els més venuts a la llibreria Públics de Dénia",
+            "url": "https://www.diarilaveu.cat/laveudelsllibres/els-mes-venuts/els-mes-venuts-a-publics-de-denia-3-3459/",
+            "summary": "Un mes després de la distribució, la novel·la *El carrer de baix* és el quart llibre més venut a la llibreria Públics de Dénia.",
+            "photo": {
+              "src": "assets/img/en-parlen/llibreria-publics-denia.webp",
+              "alt": "Interior de la llibreria Públics de Dénia"
             }
           },
           {
