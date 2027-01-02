@@ -598,8 +598,8 @@ def articles_page():
   </a>
   <a {ext(it["url"])} class="feat-body">
     <span class="feat-date"><span class="feat-last">Darrer article</span> · <time>{e(nice_date(it["date"]))}</time></span>
-    <h3 class="feat-title">{e(it["title"])}</h3>
-    <p class="feat-summary">{e(it["summary"])}</p>
+    <h3 class="feat-title">{rich(it["title"])}</h3>
+    <p class="feat-summary">{rich(it["summary"])}</p>
     <div class="feat-foot"><div class="feat-topics">{tags}</div></div>
   </a>
 </div>""")

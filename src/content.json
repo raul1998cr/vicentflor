@@ -4696,16 +4696,17 @@
             ]
           },
           {
-            "date": "28/12/2026",
             "book": "Terres bàrbares",
-            "title": "*Terres bàrbares*, entre els trenta llibres imprescindibles del 2026",
-            "url": "https://www.eltemps.cat/article/68425/trenta-llibres-imprescindibles-del-2026",
-            "summary": "Trenta títols originals en llengua catalana que han sacsejat el panorama editorial de Catalunya, Balears i el País Valencià el 2026, segons la revista El Temps i els periodistes Àlex Milian i Xavier Aliaga.",
+            "date": "31/12/2026",
+            "tag": "Lletraferit",
+            "title": "*Terres bàrbares*, el sisé en la llista Lletraferit",
+            "url": "https://lletraferit.com/literatura/la-mare-demma-zafon-la-millor-novella-valenciana-de-2026/",
+            "summary": "*Terres bàrbares*, el sisé en la llista Lletraferit 2026, en què figura *La mare*, d’Emma Zafón, com «la millor novel·la valenciana» de l’any.",
             "photo": {
-              "src": "assets/img/en-parlen/eltemps-trenta-llibres-2026.webp",
-              "alt": "Prestatges de llibreria amb novetats en català"
-            },
-            "tag": "El Temps"
+              "src": "assets/img/en-parlen/lletraferit-llista-2026.webp",
+              "alt": "Cobertes de les novel·les de la llista Lletraferit 2026",
+              "fit": "contain"
+            }
           },
           {
             "book": "Terres bàrbares",
@@ -4719,6 +4720,18 @@
               "alt": "Llibres de ficció en valencià més venuts a Abacus Castelló el 2026",
               "fit": "contain"
             }
+          },
+          {
+            "date": "28/12/2026",
+            "book": "Terres bàrbares",
+            "title": "*Terres bàrbares*, entre els trenta llibres imprescindibles del 2026",
+            "url": "https://www.eltemps.cat/article/68425/trenta-llibres-imprescindibles-del-2026",
+            "summary": "Trenta títols originals en llengua catalana que han sacsejat el panorama editorial de Catalunya, Balears i el País Valencià el 2026, segons la revista El Temps i els periodistes Àlex Milian i Xavier Aliaga.",
+            "photo": {
+              "src": "assets/img/en-parlen/eltemps-trenta-llibres-2026.webp",
+              "alt": "Prestatges de llibreria amb novetats en català"
+            },
+            "tag": "El Temps"
           },
           {
             "book": "Terres bàrbares",
@@ -4742,6 +4755,30 @@
             "photo": {
               "src": "assets/img/en-parlen/llibreria-abacus-valencia.webp",
               "alt": "Prestatges de la llibreria Abacus de València"
+            }
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "06/2026",
+            "title": "*Contra la llengua dels valencians*, entre els més venuts d’Afers de juny de 2026",
+            "url": "",
+            "summary": "L’assaig *Contra la llengua dels valencians* ha aconseguit durant el mes de juny de 2026, per vuité mes consecutiu, ser un dels llibres més venuts de l’editorial Afers.",
+            "photo": {
+              "src": "assets/img/en-parlen/afers-mes-venuts-juny-2026.webp",
+              "alt": "Llibres més venuts de l’editorial Afers de juny de 2026",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "05/2026",
+            "title": "*Contra la llengua dels valencians*, entre els més venuts d’Afers de maig de 2026",
+            "url": "",
+            "summary": "L’assaig *Contra la llengua dels valencians* ha aconseguit durant el mes de maig de 2026, per seté mes consecutiu, ser un dels llibres més venuts de l’editorial Afers.",
+            "photo": {
+              "src": "assets/img/en-parlen/afers-mes-venuts-maig-2026.webp",
+              "alt": "Llibres més venuts de l’editorial Afers de maig de 2026",
+              "fit": "contain"
             }
           },
           {
@@ -4782,6 +4819,30 @@
           },
           {
             "book": "Contra la llengua dels valencians",
+            "date": "04/2026",
+            "title": "*Contra la llengua dels valencians*, entre els més venuts d’Afers d’abril de 2026",
+            "url": "",
+            "summary": "L’assaig *Contra la llengua dels valencians* ha aconseguit durant el mes d’abril de 2026, per sisé mes consecutiu, ser un dels llibres més venuts de l’editorial Afers.",
+            "photo": {
+              "src": "assets/img/en-parlen/afers-mes-venuts-abril-2026.webp",
+              "alt": "Llibres més venuts de l’editorial Afers d’abril de 2026",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "03/2026",
+            "title": "*Contra la llengua dels valencians*, entre els més venuts d’Afers de març de 2026",
+            "url": "",
+            "summary": "L’assaig *Contra la llengua dels valencians* ha aconseguit durant el mes de març de 2026, per cinqué mes consecutiu, ser un dels llibres més venuts de l’editorial Afers.",
+            "photo": {
+              "src": "assets/img/en-parlen/afers-mes-venuts-marc-2026.webp",
+              "alt": "Llibres més venuts de l’editorial Afers de març de 2026",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "Contra la llengua dels valencians",
             "date": "06/02/2026",
             "title": "*Contra la llengua dels valencians*, entre els més venuts a la llibreria Públics de Dénia",
             "url": "https://www.diarilaveu.cat/laveudelsllibres/els-mes/els-mes-venuts-a-publics-de-denia-10-12524/",
@@ -4790,6 +4851,30 @@
             "photo": {
               "src": "assets/img/en-parlen/llibreria-publics-denia.webp",
               "alt": "Interior de la llibreria Públics de Dénia"
+            }
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "02/2026",
+            "title": "*Contra la llengua dels valencians*, entre els més venuts d’Afers de febrer de 2026",
+            "url": "",
+            "summary": "L’assaig *Contra la llengua dels valencians* ha aconseguit durant el mes de febrer de 2026, per quart mes consecutiu, ser un dels llibres més venuts de l’editorial Afers.",
+            "photo": {
+              "src": "assets/img/en-parlen/afers-mes-venuts-febrer-2026.webp",
+              "alt": "Llibres més venuts de l’editorial Afers de febrer de 2026",
+              "fit": "contain"
+            }
+          },
+          {
+            "book": "Contra la llengua dels valencians",
+            "date": "01/2026",
+            "title": "*Contra la llengua dels valencians*, entre els més venuts d’Afers de gener de 2026",
+            "url": "",
+            "summary": "L’assaig *Contra la llengua dels valencians* ha aconseguit durant el mes de gener de 2026, per tercer mes consecutiu, ser un dels llibres més venuts de l’editorial Afers.",
+            "photo": {
+              "src": "assets/img/en-parlen/afers-mes-venuts-gener-2026.webp",
+              "alt": "Llibres més venuts de l’editorial Afers de gener de 2026",
+              "fit": "contain"
             }
           },
           {
